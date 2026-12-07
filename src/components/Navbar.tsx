@@ -9,7 +9,8 @@ import './Navbar.css';
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [theme, setTheme] = useState(typeof window !== 'undefined' ? localStorage.getItem('theme') || 'light' : 'light');
+  // Always open in light (white) theme on every page load
+  const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const location = useLocation();
 
   useEffect(() => {
@@ -26,12 +27,17 @@ const Navbar = () => {
   }, []);
 
   useEffect(() => {
+    if (typeof window !== 'undefined') {
+      localStorage.removeItem('theme');
+    }
+  }, []);
+
+  useEffect(() => {
     if (theme === 'dark') {
       document.documentElement.setAttribute('data-theme', 'dark');
     } else {
       document.documentElement.setAttribute('data-theme', 'light');
     }
-    localStorage.setItem('theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {

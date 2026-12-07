@@ -17,6 +17,7 @@ html {
 }
 
 :root {
+  color-scheme: light;
   --primary-color: #2d2dbf; /* Shiprocket blue/purple */
   --secondary-color: #1a1a9e; /* Slightly darker for hover/accents */
   --accent-color: #6366f1; /* Indigo accent */
