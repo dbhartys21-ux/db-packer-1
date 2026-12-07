@@ -20,7 +20,7 @@ const SEOHead = ({
   title,
   description,
   canonicalPath = '/',
-  ogImage = 'https://adbpack.com/assets/hero-corrugated-boxes.png',
+  ogImage = `${SITE_URL}/assets/hero-corrugated-boxes.png`,
   ogType = 'website',
   keywords,
   schema,

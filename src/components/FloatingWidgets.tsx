@@ -55,6 +55,10 @@ const FloatingWidgets = () => {
     ? `Hi ADBPack, I'm viewing ${location.pathname.replace('/product/', '').replace(/-/g, ' ')} on adbpack.com and would like a quote.`
     : location.pathname.startsWith('/industries/')
     ? `Hi ADBPack, I'm viewing ${location.pathname.replace('/industries/', '').replace(/-/g, ' ')} on adbpack.com and would like a quote.`
+    : location.pathname.startsWith('/locations/')
+    ? `Hi ADBPack Export Desk, I'm viewing ${location.pathname.replace('/locations/', '').replace(/-/g, ' ')} on adbpack.com and would like a quote.`
+    : location.pathname.startsWith('/resources')
+    ? `Hi ADBPack, I was using your packaging resources/calculator on adbpack.com and would like a quote.`
     : location.pathname === '/export'
     ? `Hi ADBPack Export Desk, I'm looking to import custom printed packaging from India.`
     : `Hi ADBPack, I visited adbpack.com and would like a custom packaging quote.`;

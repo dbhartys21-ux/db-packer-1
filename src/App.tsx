@@ -11,6 +11,10 @@ import ProductDetails from './pages/ProductDetails';
 import Industries from './pages/Industries';
 import IndustryDetails from './pages/IndustryDetails';
 import ExportPage from './pages/ExportPage';
+import LocationDetails from './pages/LocationDetails';
+import Resources from './pages/Resources';
+import GuideDetails from './pages/GuideDetails';
+import NotFound from './pages/NotFound';
 import ScrollToTop from './components/ScrollToTop';
 import FloatingWidgets from './components/FloatingWidgets';
 import { Analytics } from '@vercel/analytics/react';
@@ -30,8 +34,12 @@ export function AppRoutes() {
           <Route path="/industries" element={<Industries />} />
           <Route path="/industries/:slug" element={<IndustryDetails />} />
           <Route path="/export" element={<ExportPage />} />
+          <Route path="/locations/:slug" element={<LocationDetails />} />
+          <Route path="/resources" element={<Resources />} />
+          <Route path="/resources/:slug" element={<GuideDetails />} />
           <Route path="/quote" element={<RequestQuote />} />
           <Route path="/contact" element={<ContactUs />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <FloatingWidgets />

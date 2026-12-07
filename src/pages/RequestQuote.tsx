@@ -3,7 +3,8 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ShieldCheck, CheckCircle2, Factory, Calendar, Settings, AlertCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { supabase } from '../utils/supabaseClient';
-import { SITE_CONFIG } from '../config/site';
+import { SITE_CONFIG, SITE_URL } from '../config/site';
+import { organizationSchema, breadcrumbSchema } from '../config/schema';
 import SEOHead from '../components/SEOHead';
 import './RequestQuote.css';
 
@@ -50,7 +51,9 @@ const RequestQuote = () => {
     phone: '',
     product: mapParamToProduct(searchParams.get('product')),
     quantity: '',
-    dimensions: '',
+    dimensions: searchParams.get('dimensions') || '',
+    country: searchParams.get('country') || '',
+    artworkLink: '',
     customPrinting: 'Yes, custom logo/design',
     additionalInfo: ''
   });
@@ -58,11 +61,15 @@ const RequestQuote = () => {
   useEffect(() => {
     const p = searchParams.get('product');
     const ind = searchParams.get('industry');
-    if (p || ind) {
+    const dim = searchParams.get('dimensions');
+    const ctry = searchParams.get('country');
+    if (p || ind || dim || ctry) {
       setFormData((prev) => ({
         ...prev,
         ...(p ? { product: mapParamToProduct(p) } : {}),
-        ...(ind ? { industry: mapParamToIndustry(ind) } : {})
+        ...(ind ? { industry: mapParamToIndustry(ind) } : {}),
+        ...(dim ? { dimensions: dim } : {}),
+        ...(ctry ? { country: ctry } : {})
       }));
     }
   }, [searchParams]);
@@ -121,6 +128,12 @@ const RequestQuote = () => {
     setSubmitError(null);
     setIsSubmitting(true);
 
+    const compiledNotes = [
+      formData.country ? `Delivery Destination: ${formData.country}` : '',
+      formData.artworkLink ? `Artwork/Dieline Link: ${formData.artworkLink}` : '',
+      formData.additionalInfo ? formData.additionalInfo : ''
+    ].filter(Boolean).join('\n');
+
     try {
       const { error } = await supabase
         .from('quote_requests')
@@ -136,7 +149,7 @@ const RequestQuote = () => {
             quantity: formData.quantity,
             dimensions: formData.dimensions,
             custom_printing: formData.customPrinting,
-            additional_info: formData.additionalInfo,
+            additional_info: compiledNotes,
           }
         ]);
 
@@ -166,10 +179,24 @@ const RequestQuote = () => {
   return (
     <div className="quote-page-wrapper">
       <SEOHead
-        title="Request a Free Packaging Quote — Custom Boxes & Cartons | ADBPack"
-        description="Get a free custom packaging quote from ADBPack. ISO 9001:2015 certified. Wholesale B2B pricing on corrugated boxes, mono cartons, rigid boxes, pouches, blister packaging & more."
+        title="Request a Free 24h Custom Packaging Quote | ADBPack"
+        description="Get factory-direct B2B & export pricing for mono cartons, rigid boxes, corrugated shippers, pouches & labels. Free dieline review & digital mockup in 24h."
         canonicalPath="/quote"
-        keywords="packaging quote, custom packaging price, bulk packaging order, wholesale packaging quote India, B2B packaging pricing, custom box quote"
+        keywords="packaging quote, custom packaging price India, bulk packaging order, export packaging RFQ India, custom box quote, free dieline review"
+        schema={[
+          organizationSchema(),
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Request a Custom Packaging Quote — ADBPack",
+            "url": `${SITE_URL}/quote`,
+            "description": "Submit packaging specifications, target destination, and dieline links for a custom factory quotation from ADBPack."
+          },
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Request Quote", path: "/quote" }
+          ])
+        ]}
       />
       
       {/* Left Column: Premium Graphics Sidebar */}
@@ -181,10 +208,10 @@ const RequestQuote = () => {
             Engage with our industrial manufacturing team. We supply ISO 9001 certified mono cartons, custom corrugated shippers, blisters, and pouches direct-from-factory.
           </p>
           <ul className="sidebar-benefits-list">
-            <li><ShieldCheck size={18} className="sidebar-icon" /> ISO 9001 Certified Quality Standards</li>
-            <li><Factory size={18} className="sidebar-icon" /> High-volume automated capacity</li>
-            <li><Calendar size={18} className="sidebar-icon" /> Fast design and sample turnarounds</li>
-            <li><Settings size={18} className="sidebar-icon" /> Engineered product specs</li>
+            <li><ShieldCheck size={18} className="sidebar-icon" /> ISO 9001:2015 Certified Quality Standards</li>
+            <li><Factory size={18} className="sidebar-icon" /> 50,000 sq.ft Plant • 10M+ Units/Month</li>
+            <li><Calendar size={18} className="sidebar-icon" /> Free Dieline Review &amp; Digital Mockup in 24h</li>
+            <li><Settings size={18} className="sidebar-icon" /> Physical Sample Kit Available (Pan-India &amp; Global)</li>
           </ul>
         </div>
       </div>
@@ -227,7 +254,7 @@ const RequestQuote = () => {
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', justifyContent: 'center', marginTop: '18px' }}>
                 <a
                   href={`https://wa.me/${SITE_CONFIG.contact.whatsapp}?text=${encodeURIComponent(
-                    `Hi ADBPack, I just submitted a quote request on adbpack.com:\n• Name: ${formData.firstName} ${formData.lastName}\n• Company: ${formData.company} (${formData.industry})\n• Product: ${formData.product}\n• Quantity: ${formData.quantity}\n• Dimensions: ${formData.dimensions || 'To be discussed'}\n• Printing: ${formData.customPrinting}\n• Notes: ${formData.additionalInfo || 'None'}`
+                    `Hi ADBPack, I just submitted a quote request on adbpack.com:\n• Name: ${formData.firstName} ${formData.lastName}\n• Company: ${formData.company} (${formData.industry})\n• Product: ${formData.product}\n• Quantity: ${formData.quantity}\n• Dimensions: ${formData.dimensions || 'To be discussed'}\n• Delivery Country/Port: ${formData.country || 'India'}\n• Artwork/Dieline: ${formData.artworkLink || 'Not attached'}\n• Printing: ${formData.customPrinting}\n• Notes: ${formData.additionalInfo || 'None'}`
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -435,6 +462,33 @@ const RequestQuote = () => {
                         <option>No, plain packaging</option>
                         <option>Not sure yet</option>
                       </select>
+                    </div>
+                  </div>
+
+                  <div className="dq-row">
+                    <div className="dq-group">
+                      <label htmlFor="quote-country">Delivery Country / City or Destination Port</label>
+                      <input 
+                        type="text" 
+                        id="quote-country"
+                        name="country"
+                        value={formData.country}
+                        onChange={handleInputChange}
+                        className="dq-input" 
+                        placeholder="e.g. Delhi NCR, Dubai (Jebel Ali), New York, London, Kathmandu" 
+                      />
+                    </div>
+                    <div className="dq-group">
+                      <label htmlFor="quote-artwork">Artwork / Dieline Link (Optional)</label>
+                      <input 
+                        type="url" 
+                        id="quote-artwork"
+                        name="artworkLink"
+                        value={formData.artworkLink}
+                        onChange={handleInputChange}
+                        className="dq-input" 
+                        placeholder="Google Drive / Dropbox / WeTransfer URL" 
+                      />
                     </div>
                   </div>
 

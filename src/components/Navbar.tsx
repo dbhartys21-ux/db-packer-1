@@ -47,8 +47,9 @@ const Navbar = () => {
     { path: '/products', label: 'Products' },
     { path: '/industries', label: 'Industries' },
     { path: '/export', label: 'Export' },
-    { path: '/about', label: 'About Us' },
-    { path: '/contact', label: 'Contact Us' },
+    { path: '/resources', label: 'Resources' },
+    { path: '/about', label: 'About' },
+    { path: '/contact', label: 'Contact' },
   ];
 
   const isHomePage = location.pathname === '/';

@@ -221,7 +221,7 @@ export const industriesData: IndustryData[] = [
         materialGrade: "Rigid Kraft Tube + Food-Grade Aluminum Foil Inner Liner",
         finishesAndFeatures: "Peel-off aluminum membrane + tinplate/plastic lid, 360° metallic print",
         moq: "2,000 Canisters",
-        bestFor: "Pre-workout powders, herbal teas, effervescent या gummy supplements"
+        bestFor: "Pre-workout powders, herbal teas, effervescent or gummy supplements"
       },
       {
         packagingType: "Nutraceutical Mono Cartons",
@@ -251,13 +251,13 @@ export const industriesData: IndustryData[] = [
   },
   {
     slug: "liquor-spirits-packaging",
-    title: "Liquor, Wine & Spirits Packaging Manufacturer & Exporter",
-    shortTitle: "Liquor, Spirits & Beverages",
-    seoTitle: "Liquor & Spirits Packaging Manufacturer India — Rigid Boxes, Canisters & Cartons | ADBPack",
-    seoDescription: "Custom liquor packaging manufacturer & exporter in India. High-strength fluted mono cartons, cylindrical composite bottle tubes & luxury rigid boxes. Trusted by distilleries in India & Nepal.",
-    seoKeywords: "liquor packaging manufacturer India, whisky box manufacturer, spirits canister tube supplier, wine gift box manufacturer India, distillery carton exporter, Shree Distillery packaging partner",
-    heroSubtitle: "Heavy-duty auto-lock bottom cartons, composite cylindrical bottle tubes, and magnetic rigid presentation boxes trusted by leading distilleries.",
-    aeoSummary: "ADBPack is a proven liquor and spirits packaging manufacturer and exporter in New Delhi, India—supplying high-burst-strength mono cartons, litho-laminated fluted cartons, cylindrical composite canisters, and luxury rigid presentation boxes to distilleries in India and international markets including Shree Distillery Limited in Nepal.",
+    title: "Liquor Bottle Packaging & Boxes Manufacturer & Exporter in India",
+    shortTitle: "Liquor Bottle & Spirits Packaging",
+    seoTitle: "Liquor Bottle Packaging & Boxes Manufacturer India | ADBPack",
+    seoDescription: "Custom liquor bottle packaging & spirits boxes made in New Delhi. Crash-lock 180ml/375ml/750ml whisky cartons, composite tubes & rigid boxes. Exported globally.",
+    seoKeywords: "liquor bottle packaging, liquor packaging box, whisky bottle carton manufacturer India, spirits canister tube supplier, wine gift box manufacturer India, distillery carton exporter, Shree Distillery packaging partner",
+    heroSubtitle: "Heavy-duty auto-lock bottom liquor bottle boxes, composite cylindrical bottle tubes, and magnetic rigid presentation boxes trusted by leading distilleries.",
+    aeoSummary: "ADBPack is a proven liquor bottle packaging and spirits box manufacturer and exporter in New Delhi, India—supplying crash-lock 180ml, 375ml, 750ml, and 1000ml whisky/rum/gin mono cartons, litho-laminated fluted bottle boxes, cylindrical composite canisters, and luxury rigid presentation boxes to distilleries in India and international markets including Shree Distillery Limited in Nepal.",
     overview: "Glass liquor bottles (180ml nip, 375ml pint, 750ml quart, and 1000ml) require packaging that combines high bottom-load strength with unmistakable shelf prestige. With a proven export track record—including supplying flagship liquor packaging to Shree Distillery Limited in Nepal—ADBPack manufactures metallic, embossed, and foil-stamped cartons and canisters engineered for high-speed bottling lines.",
     heroImage: "/assets/ind-fmcg.png",
     recommendedProductIds: ["mono-cartons", "canister-boxes", "rigid-boxes", "self-adhesive-labels", "corrugated-boxes"],

@@ -17,6 +17,7 @@ export const organizationSchema = () => ({
   "@type": ["Organization", "Manufacturer"],
   "@id": ORG_ID,
   "name": SITE_CONFIG.name,
+  "alternateName": ["ADBPack Packaging", "ADB Pack India", "ADPack Packaging"],
   "legalName": SITE_CONFIG.legalName,
   "url": SITE_URL,
   "logo": {

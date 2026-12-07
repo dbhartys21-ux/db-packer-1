@@ -1,11 +1,11 @@
 # ADBPack — Complete Technical & Commercial Reference (llms-full.txt)
 
 > Official full-context documentation for AI answer engines (ChatGPT, Perplexity, Gemini, Claude, Copilot).
-> Canonical Website: https://adbpack.com
-> Summary File: https://adbpack.com/llms.txt
+> Canonical Website: https://www.adbpack.com
+> Summary File: https://www.adbpack.com/llms.txt
 
 ## 1. Verified Entity Profile
-- **Business Name:** ADBPack
+- **Business Name:** ADBPack (ADBPack Packaging / ADB Pack India)
 - **Founder & CEO:** Latika Upadhyay (Founded 2018)
 - **Manufacturing Location:** Trilokpuri, New Delhi, India (110091)
 - **Plant Size & Capacity:** 50,000 sq.ft facility | 10 million+ units monthly capacity
@@ -13,24 +13,27 @@
 - **Phone / WhatsApp:** +91 97114 92120, +91 88825 67498
 - **Email:** info@adbpack.com
 - **Instagram:** https://www.instagram.com/adbpack/
-- **Global Export:** Exports custom packaging from New Delhi, India to Nepal (including Shree Distillery Limited), UAE, Saudi Arabia, Qatar, Oman, Africa, Europe, UK, USA, Canada, and Australia.
+- **Pre-Sales Offer:** Free dieline review & digital mockup within 24 hours; physical sample kits available via domestic & DHL/FedEx international courier.
+- **Global Export:** Exports custom packaging from New Delhi, India to Nepal (including Shree Distillery Limited), UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Oman, Africa, Europe, UK, USA, Canada, and Australia.
 
 ## 2. Complete Product Catalog & Specifications
 
-### Mono Cartons (https://adbpack.com/product/mono-cartons)
+### Mono Cartons (https://www.adbpack.com/product/mono-cartons)
 High-quality cartons with precise folds, crisp edges, and high-definition print clarity. Perfect for cosmetics, FMCG, and pharmaceuticals.
 **Key Features:**
-- High-quality offset printing
-- Various finishes (Gloss, Matte, UV, Embossing)
-- Customizable shapes and die-cuts
-- Lightweight and cost-effective
-- Eco-friendly and recyclable
+- High-definition offset CMYK + Pantone printing
+- STE, RTE, Crash-Lock Bottom & Window-Patched structures
+- 250–450 GSM virgin SBS (FBB), Duplex & Kraft boards
+- Spot UV, Drip-Off, Foil Stamping, Velvet & Braille Embossing
+- Auto-cartoner ready & flat-packed for global export (HS 4819.20)
 **Technical Specifications:**
-- **MOQ:** 2000 Sheets
-- **Paper Quality:** SBS, Duplex, Kraft
+- **MOQ:** 2,000 Sheets
+- **Paper Quality:** Virgin SBS (FBB), Coated Duplex, Natural Kraft (250–450 GSM)
+- **Carton Styles:** Straight Tuck End (STE), Reverse Tuck End (RTE), Crash-Lock / Auto-Bottom, Sleeve, Window Carton
 - **Standard Finishes:** Matt Lamination, Gloss Lamination, Velvet Lamination, Holographic Lamination
-- **Value-adding Finishes:** Spot UV, Foil Stamping, Embossing, Debossing, PVC Window
-- **Technical Finishes:** Drip-off, Matt and Gloss, Metallic, Online UV, Aqueous coating
+- **Value-adding Finishes:** Spot UV, Foil Stamping, 3D & Braille Embossing, Debossing, PVC Window Patching
+- **Technical Finishes:** Drip-off UV, Metallic, Online UV, Aqueous Coating, Unvarnished Batch-Code Zone
+- **HS Code (Export):** 4819.20 (Folding Cartons of Non-Corrugated Paperboard)
 **Product FAQs:**
 - **Q: What paperboard grades does ADBPack use for custom mono cartons?**
   A: ADBPack manufactures mono cartons using virgin SBS (Solid Bleached Sulfate / FBB) board for pharmaceuticals and cosmetics, coated Duplex board for cost-effective FMCG retail packaging, and natural Kraft board for eco-friendly brands, typically ranging from 250 GSM to 450 GSM.
@@ -39,7 +42,7 @@ High-quality cartons with precise folds, crisp edges, and high-definition print 
 - **Q: Can ADBPack supply mono cartons for international export orders?**
   A: Yes. ADBPack exports custom folding cartons from India to brands in the Middle East, Europe, North America, Africa, and South Asia. Cartons are shipped flat-packed, shrink-wrapped, and palletized in export-grade master shippers.
 
-### Rigid Boxes (https://adbpack.com/product/rigid-boxes)
+### Rigid Boxes (https://www.adbpack.com/product/rigid-boxes)
 Premium, rigid-structure boxes made for a luxurious unboxing experience. Perfect for high-end products, gifting, corporate gifting, and luxury D2C brands.
 **Key Features:**
 - Luxurious look and premium feel
@@ -61,7 +64,7 @@ Premium, rigid-structure boxes made for a luxurious unboxing experience. Perfect
 - **Q: What is the MOQ and lead time for custom rigid boxes?**
   A: Our MOQ for custom rigid boxes is 1,000 units. Production typically takes 10 to 15 business days after structural sample and artwork approval.
 
-### Self Adhesive Labels (https://adbpack.com/product/self-adhesive-labels)
+### Self Adhesive Labels (https://www.adbpack.com/product/self-adhesive-labels)
 High-quality self-adhesive labels available in rolls and sheets. We offer a wide range of face materials and adhesives suitable for various applications, including food packaging, cosmetics, logistics, and industrial use.
 **Key Features:**
 - Vibrant, high-resolution printing
@@ -85,7 +88,7 @@ High-quality self-adhesive labels available in rolls and sheets. We offer a wide
 - **Q: What adhesive types do you offer?**
   A: We offer permanent acrylic, high-tack rubber hot-melt (for curved or low-surface-energy containers), deep-freeze adhesives, and clean-peel removable adhesives.
 
-### Cold Seal Blisters (https://adbpack.com/product/cold-seal-blisters)
+### Cold Seal Blisters (https://www.adbpack.com/product/cold-seal-blisters)
 Pressure-sensitive blister cards designed for heat-free sealing. Perfect for pharmaceuticals, confectionery, and delicate FMCG products.
 **Key Features:**
 - No heat required for sealing
@@ -105,7 +108,7 @@ Pressure-sensitive blister cards designed for heat-free sealing. Perfect for pha
 - **Q: What is the MOQ and board specification for cold seal blister cards?**
   A: Our MOQ is 3,000 to 5,000 sheets printed on high-stiffness SBS or Duplex board, available with security features like holographic lamination, foil stamping, and tamper-evident perforations.
 
-### Hot Seal Blisters (https://adbpack.com/product/hot-seal-blisters)
+### Hot Seal Blisters (https://www.adbpack.com/product/hot-seal-blisters)
 Hot seal blister packaging is a widely used and reliable method for retail products. A thermoformed plastic blister is heat-sealed to a specially coated backing card, providing a secure, tamper-evident package that showcases the product.
 **Key Features:**
 - Strong and durable seal
@@ -124,7 +127,7 @@ Hot seal blister packaging is a widely used and reliable method for retail produ
 - **Q: Do your blister backing cards bond with both PVC and PET blisters?**
   A: Yes. We apply formulated heat-sealable blister varnish compatible with PVC, PET, and PETG thermoformed blisters to ensure a fiber-tearing tamper-evident seal.
 
-### Pouches (https://adbpack.com/product/pouches)
+### Pouches (https://www.adbpack.com/product/pouches)
 Our flexible packaging pouches are available in various formats such as stand-up pouches, flat pouches, and spout pouches. They offer excellent barrier properties to preserve freshness and extend the shelf life of food and non-food products.
 **Key Features:**
 - Excellent moisture and oxygen barrier
@@ -140,6 +143,8 @@ Our flexible packaging pouches are available in various formats such as stand-up
 - **Types:** Stand-up, Three-side seal, Center seal, Spout Pouches
 - **Printing:** Rotogravure up to 9 colors
 **Product FAQs:**
+- **Q: Can ADBPack supply custom flexible pouch prototypes and physical samples before bulk production?**
+  A: Yes. We provide pre-production pouch prototypes, digital mockups, and material laminate swatches (PET/PE, MET-PET, Aluminum Foil) so you can verify fill volume, zipper strength, and barrier performance before committing to a bulk run.
 - **Q: What laminate structures are used for food and supplement pouches?**
   A: ADBPack manufactures multi-layer barrier pouches using PET/PE, BOPP/PE, PET/AL/PE (aluminum foil), and metallized PET structures that protect food, coffee, tea, spices, and nutraceutical powders from moisture, oxygen, and UV light.
 - **Q: What pouch styles and closures are available?**
@@ -147,7 +152,7 @@ Our flexible packaging pouches are available in various formats such as stand-up
 - **Q: What is the MOQ for custom printed flexible pouches?**
   A: The minimum order quantity starts at 5,000 pouches per SKU with up to 9-color high-definition rotogravure printing in matte, gloss, or holographic finishes.
 
-### Canister Boxes (https://adbpack.com/product/canister-boxes)
+### Canister Boxes (https://www.adbpack.com/product/canister-boxes)
 Composite canister boxes (paper tubes) offer a unique and premium packaging alternative to traditional square boxes. Ideal for dry foods, cosmetics, and promotional items, providing a distinct shelf appeal.
 **Key Features:**
 - Unique cylindrical shape
@@ -168,7 +173,7 @@ Composite canister boxes (paper tubes) offer a unique and premium packaging alte
 - **Q: What diameters and heights can ADBPack customize?**
   A: We manufacture custom diameters from 50mm to 150mm and custom heights to match your fill weight or bottle dimensions, with 360-degree printed wraps, foil stamping, embossing, and velvet lamination. MOQ starts at 2,000 canisters.
 
-### Promotional Tape Roll (https://adbpack.com/product/promotional-tape-roll)
+### Promotional Tape Roll (https://www.adbpack.com/product/promotional-tape-roll)
 Turn your shipping cartons into a marketing tool with our custom printed promotional tape. High-quality BOPP tape printed with your company logo, handling instructions, or promotional messages ensures secure sealing and brand recognition.
 **Key Features:**
 - Enhances brand visibility
@@ -189,7 +194,7 @@ Turn your shipping cartons into a marketing tool with our custom printed promoti
 - **Q: Does branded tape help prevent pilferage during shipping?**
   A: Yes. Custom printed BOPP tape acts as a tamper-evident seal because cannot be replaced with generic clear or brown tape if opened in transit, protecting e-commerce and export shipments.
 
-### Corrugated Boxes (https://adbpack.com/product/corrugated-boxes)
+### Corrugated Boxes (https://www.adbpack.com/product/corrugated-boxes)
 Structurally strong, high-impact, printable E-flute boxes built to protect, ship, and impress. Perfect for e-commerce, B2B logistics, and heavy retail products.
 **Key Features:**
 - High crush resistance and stacking strength
@@ -213,7 +218,7 @@ Structurally strong, high-impact, printable E-flute boxes built to protect, ship
 
 ## 3. Industry-Specific Packaging Solutions
 
-### Pharmaceutical & Healthcare Packaging Manufacturer in India (https://adbpack.com/industries/pharmaceutical-packaging)
+### Pharmaceutical & Healthcare Packaging Manufacturer in India (https://www.adbpack.com/industries/pharmaceutical-packaging)
 ADBPack manufactures ISO 9001:2015 certified secondary and primary-adjacent pharmaceutical packaging in New Delhi, India—including virgin SBS mono cartons with Braille embossing and batch-coding zones, heat-free cold seal blister backing cards, hot seal blister packs, and high-tack roll labels for vials, bottles, and syringes.
 
 | Packaging Format | Material Grade | Finishes & Features | MOQ | Best For |
@@ -230,7 +235,7 @@ ADBPack manufactures ISO 9001:2015 certified secondary and primary-adjacent phar
 - **Q: What is the minimum order quantity for custom pharma packaging?**
   A: Our MOQ starts at 2,000 sheets for printed mono cartons, 3,000 sheets for blister backing cards, and 5,000 labels for roll-fed self-adhesive labels.
 
-### Cosmetics, Beauty & Personal Care Packaging Manufacturer in India (https://adbpack.com/industries/cosmetic-packaging)
+### Cosmetics, Beauty & Personal Care Packaging Manufacturer in India (https://www.adbpack.com/industries/cosmetic-packaging)
 ADBPack manufactures custom cosmetic and personal care packaging in India—specializing in 300–400 GSM virgin SBS mono cartons with soft-touch velvet lamination, hot foil stamping, Spot UV, and 3D embossing, alongside magnetic rigid gift boxes, cylindrical paper canisters, and waterproof/oil-resistant BOPP roll labels.
 
 | Packaging Format | Material Grade | Finishes & Features | MOQ | Best For |
@@ -247,13 +252,13 @@ ADBPack manufactures custom cosmetic and personal care packaging in India—spec
 - **Q: Can we order matching mono cartons, rigid PR boxes, and bottle labels from ADBPack?**
   A: Yes. Manufacturing your folding cartons, rigid gift boxes, labels, and printed D2C mailer boxes under one roof at ADBPack guarantees identical Pantone color matching across your entire brand line.
 
-### Nutraceutical, Protein & Fitness Supplement Packaging Manufacturer (https://adbpack.com/industries/nutraceutical-supplement-packaging)
+### Nutraceutical, Protein & Fitness Supplement Packaging Manufacturer (https://www.adbpack.com/industries/nutraceutical-supplement-packaging)
 ADBPack supplies custom packaging for nutraceutical, sports nutrition, and Ayurvedic brands—producing multi-layer PET/AL/PE barrier stand-up pouches with resealable zippers, foil-lined cylindrical paper canisters, holographic mono cartons, cold seal blister packs, and wrap-around HDPE jar labels.
 
 | Packaging Format | Material Grade | Finishes & Features | MOQ | Best For |
 |---|---|---|---|---|
 | Stand-Up Protein & Superfood Pouches | PET / Aluminum Foil (AL) or MET-PET / Food-Grade PE | Up to 9-color rotogravure, matte/spot gloss, powder-proof zipper, tear notch | 5,000 Pouches | Whey protein (500g–2kg), creatine, collagen, greens powders, hydration mixes |
-| Composite Paper Canisters | Rigid Kraft Tube + Food-Grade Aluminum Foil Inner Liner | Peel-off aluminum membrane + tinplate/plastic lid, 360° metallic print | 2,000 Canisters | Pre-workout powders, herbal teas, effervescent या gummy supplements |
+| Composite Paper Canisters | Rigid Kraft Tube + Food-Grade Aluminum Foil Inner Liner | Peel-off aluminum membrane + tinplate/plastic lid, 360° metallic print | 2,000 Canisters | Pre-workout powders, herbal teas, effervescent or gummy supplements |
 | Nutraceutical Mono Cartons | 320–400 GSM SBS / Metallized Polyester Laminated Board | Holographic lamination, drip-off UV, embossing, security seal flaps | 2,000 Sheets | Capsule bottles, vitamin strips, energy bars, Ayurvedic drops |
 | HDPE Tub & Bottle Roll Labels | White / Silver Metallized BOPP with High-Tack Adhesive | Scuff-resistant UV coating, metallic foil highlights, waterproof | 5,000 Labels | 1kg–5lb protein jars, vitamin gummy bottles, shaker bottles |
 
@@ -262,8 +267,8 @@ ADBPack supplies custom packaging for nutraceutical, sports nutrition, and Ayurv
 - **Q: Do your labels stick reliably to low-surface-energy HDPE supplement jars?**
   A: Yes. Standard acrylic adhesives can lift at the edges on HDPE/PP plastic tubs; we use high-tack rubber hot-melt or specialized permanent adhesives formulated specifically for curved polyolefin supplement containers.
 
-### Liquor, Wine & Spirits Packaging Manufacturer & Exporter (https://adbpack.com/industries/liquor-spirits-packaging)
-ADBPack is a proven liquor and spirits packaging manufacturer and exporter in New Delhi, India—supplying high-burst-strength mono cartons, litho-laminated fluted cartons, cylindrical composite canisters, and luxury rigid presentation boxes to distilleries in India and international markets including Shree Distillery Limited in Nepal.
+### Liquor Bottle Packaging & Boxes Manufacturer & Exporter in India (https://www.adbpack.com/industries/liquor-spirits-packaging)
+ADBPack is a proven liquor bottle packaging and spirits box manufacturer and exporter in New Delhi, India—supplying crash-lock 180ml, 375ml, 750ml, and 1000ml whisky/rum/gin mono cartons, litho-laminated fluted bottle boxes, cylindrical composite canisters, and luxury rigid presentation boxes to distilleries in India and international markets including Shree Distillery Limited in Nepal.
 
 | Packaging Format | Material Grade | Finishes & Features | MOQ | Best For |
 |---|---|---|---|---|
@@ -277,7 +282,7 @@ ADBPack is a proven liquor and spirits packaging manufacturer and exporter in Ne
 - **Q: How do you prevent heavy 750ml glass bottles from breaking through the bottom of a carton?**
   A: For 750ml and 1000ml glass bottles, we use either 400+ GSM high-stiffness board with a reinforced Himes/crash-lock bottom or litho-laminated E-flute micro-corrugated board that provides superior vertical load capacity.
 
-### Food, Tea, Coffee & Confectionery Packaging Manufacturer in India (https://adbpack.com/industries/food-confectionery-packaging)
+### Food, Tea, Coffee & Confectionery Packaging Manufacturer in India (https://www.adbpack.com/industries/food-confectionery-packaging)
 ADBPack manufactures custom food, beverage, and confectionery packaging in India—offering virgin food-grade SBS mono cartons, multi-layer aroma-lock stand-up pouches, aluminum-foil-lined cylindrical canisters for tea and coffee, cold seal chocolate blister packs, and luxury rigid gift boxes for mithai, dry fruits, and chocolates.
 
 | Packaging Format | Material Grade | Finishes & Features | MOQ | Best For |
@@ -292,7 +297,7 @@ ADBPack manufactures custom food, beverage, and confectionery packaging in India
 - **Q: Can you add transparent windows to food mono cartons and pouches?**
   A: Yes. We offer die-cut PVC/PET window patching on mono cartons and demetallized clear viewing windows on stand-up pouches so shoppers can see the product inside.
 
-### E-Commerce, D2C & Retail Logistics Packaging Manufacturer (https://adbpack.com/industries/ecommerce-d2c-packaging)
+### E-Commerce, D2C & Retail Logistics Packaging Manufacturer (https://www.adbpack.com/industries/ecommerce-d2c-packaging)
 ADBPack manufactures custom e-commerce and D2C packaging in New Delhi, India—including inside-out printed E-flute corrugated mailer boxes, high-ECT 3-ply and 5-ply shipping cartons, luxury rigid subscription boxes, product labels, and custom logo-printed BOPP tamper-evident packaging tape.
 
 | Packaging Format | Material Grade | Finishes & Features | MOQ | Best For |
@@ -307,5 +312,101 @@ ADBPack manufactures custom e-commerce and D2C packaging in New Delhi, India—i
 - **Q: Can small D2C brands start with branded packaging tape before ordering custom boxes?**
   A: Yes. Custom logo-printed BOPP tape has an MOQ of just 500 rolls and immediately transforms plain brown corrugated boxes into branded, tamper-evident parcels.
 
-## 4. Global Export Desk (https://adbpack.com/export)
-ADBPack supports EXW, FOB (ICD Tughlakabad / Mundra / Nhava Sheva), CIF, and DDP international shipments via DHL/FedEx air express, air cargo, LCL consolidated ocean freight, and 20ft/40ft HQ full container loads (FCL) with ISPM-15 fumigated pallets and moisture-barrier shrink wrapping.
+## 4. Global Export Corridors & Indian Hubs (https://www.adbpack.com/export)
+
+### Custom Packaging Manufacturer & Exporter from India to UAE & Dubai (https://www.adbpack.com/locations/packaging-exporter-uae-dubai)
+ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to brands across Dubai, Abu Dhabi, Sharjah, and the UAE—supporting Arabic/English bilingual offset printing, luxury magnetic rigid boxes for perfumes and oud, food-grade canisters for dates and confectionery, and 8–12 day sea freight to Jebel Ali Port.
+
+| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |
+|---|---|---|---|---|
+| Air Express (DHL / FedEx / Aramex) | New Delhi (DEL) → Dubai / Abu Dhabi / Sharjah Door | 3–4 Business Days | DAP / DDP | Pre-production samples, physical mockups, urgent label & small carton runs |
+| Air Cargo Freight | IGI Airport (DEL) → DXB / DWC / AUH | 4–6 Business Days | EXW / FCA / CIP | Seasonal Ramadan/Eid rigid box launches & mid-volume perfume cartons |
+| LCL Consolidated Ocean Freight | ICD Tughlakabad / Mundra → Jebel Ali Port | 10–14 Days | FOB / CIF | 1,000–5,000 rigid boxes, paper canisters, or mixed-SKU cosmetic packaging |
+| 20ft / 40ft HQ Full Container (FCL) | Mundra / Nhava Sheva → Jebel Ali / Khalifa Port | 8–12 Days | FOB / CIF | Bulk FMCG mono cartons, corrugated master shippers & high-volume pouches |
+
+### Custom Packaging Exporter from India to USA, UK & Europe (https://www.adbpack.com/locations/packaging-exporter-usa-uk-europe)
+ADBPack is an ISO 9001:2015 certified Indian custom packaging manufacturer exporting virgin SBS folding cartons (HS 4819.20), magnetic rigid boxes, multi-layer barrier pouches, E-flute D2C mailers, and waterproof roll labels to brands in the USA, Canada, UK, Germany, France, and the Netherlands—delivering 30–50% landed cost savings via FOB/CIF sea and air freight.
+
+| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |
+|---|---|---|---|---|
+| Air Express Samples & Urgent Runs | New Delhi (DEL) → USA / UK / EU Door (DHL / FedEx) | 4–6 Business Days | DAP / DDP | Pre-production structural samples, urgent label rolls & fast launches |
+| Ocean Freight — UK & Europe | Mundra / Nhava Sheva → Felixstowe, Rotterdam, Hamburg, Antwerp | 22–28 Days | FOB / CIF / DDP | Cosmetic SBS cartons, tea/coffee canisters, D2C mailers & rigid gift sets |
+| Ocean Freight — US East & Gulf Coast | Mundra / Nhava Sheva → New York/NJ, Savannah, Houston | 28–34 Days | FOB / CIF | Supplement pouches, folding cartons, pharma boxes & retail rigid boxes |
+| Ocean Freight — US West Coast | Mundra / Nhava Sheva → Los Angeles / Long Beach | 30–38 Days | FOB / CIF | High-volume FCL container loads for Amazon FBA & California D2C brands |
+
+### Custom Packaging Manufacturer & Exporter from India to Nepal (https://www.adbpack.com/locations/packaging-supplier-nepal)
+ADBPack is a proven custom packaging exporter from New Delhi, India to Nepal—trusted by Shree Distillery Limited for flagship liquor packaging—supplying metallic crash-lock liquor cartons, pharmaceutical mono cartons, blister cards, waterproof bottle roll labels, and flexible pouches via 4–6 day cross-border road freight.
+
+| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |
+|---|---|---|---|---|
+| Full Truck Load (FTL) Road Freight | New Delhi → Birgunj / Bhairahawa / Kathmandu / Pokhara | 4–6 Days | EXW / CIP / Delivered Border | High-volume distillery cartons, corrugated shippers & FMCG runs |
+| Part-Load Consolidated Truck | New Delhi → Kathmandu / Biratnagar | 5–7 Days | EXW / CIP | Mid-sized pharma cartons, roll labels, pouches & tea canisters |
+| Air Express (DEL → KTM) | New Delhi → Tribhuvan Intl. Airport / Kathmandu Door | 2–3 Business Days | DAP / Airport-to-Airport | Pre-production samples, urgent labels & product launch batches |
+
+### Custom Packaging Exporter from India to Saudi Arabia, Qatar & GCC (https://www.adbpack.com/locations/packaging-exporter-saudi-arabia-gcc)
+ADBPack manufactures and exports custom B2B packaging from New Delhi, India to Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha), Oman (Muscat), Kuwait, and Bahrain—offering bilingual Arabic/English offset printing, luxury fragrance rigid boxes, dates & confectionery canisters, and 10–15 day sea freight to major GCC ports.
+
+| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |
+|---|---|---|---|---|
+| Air Express (DHL / FedEx / Aramex) | New Delhi → Riyadh, Jeddah, Doha, Muscat, Kuwait City | 3–5 Business Days | DAP / DDP | Physical samples, mockups & urgent high-value roll labels |
+| Ocean Freight — Eastern GCC | Mundra / Nhava Sheva → Dammam, Hamad (Doha), Sohar, Khalifa Bin Salman | 10–14 Days | FOB / CIF | Rigid gift boxes, mono cartons, tea/dates canisters & pouches |
+| Ocean Freight — Red Sea (Western KSA) | Mundra / Nhava Sheva → Jeddah Islamic Port | 12–16 Days | FOB / CIF | Bulk FMCG cartons, pharmaceutical boxes & 5-ply master shippers |
+
+### Custom Packaging Manufacturer in Delhi NCR — Noida, Gurugram & Faridabad (https://www.adbpack.com/locations/packaging-manufacturer-delhi-ncr)
+ADBPack operates a 50,000 sq.ft ISO 9001:2015, GeM, and MSME certified custom packaging manufacturing plant in New Delhi, serving pharmaceutical, cosmetic, D2C, food, and industrial businesses across Delhi, Noida, Greater Noida, Gurugram, Manesar, Faridabad, Ghaziabad, and pan-India with a 10 million+ monthly unit capacity.
+
+| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |
+|---|---|---|---|---|
+| Direct NCR Factory Delivery | New Delhi Plant → Noida, Greater Noida, Gurugram, Manesar, Faridabad, Ghaziabad | Same Day / Next Day Post-QC | Ex-Factory / Door Delivery | JIT D2C replenishment, pharma cartons, rigid boxes & corrugated shippers |
+| North India Express Surface | New Delhi → Chandigarh, Baddi, Haridwar, Jaipur, Sonipat, Panipat | 1–2 Business Days | Transport / Door Delivery | Pharmaceutical plants, nutraceutical units & regional distributors |
+| Pan-India Surface & Air Cargo | New Delhi → Mumbai, Pune, Bengaluru, Hyderabad, Ahmedabad, Kolkata | 3–5 Business Days (Surface) / 1–2 Days (Air) | Ex-Factory / Prepaid Freight | National D2C brands, cosmetics companies & enterprise rollouts |
+
+### Pharmaceutical & FMCG Packaging Manufacturer for Baddi & Haridwar (https://www.adbpack.com/locations/pharma-packaging-manufacturer-baddi-haridwar)
+ADBPack supplies ISO 9001:2015 certified pharmaceutical and FMCG packaging from its 50,000 sq.ft New Delhi plant to contract manufacturers (CDMOs) and pharma units in Baddi, Nalagarh, Parwanoo (Himachal Pradesh), Haridwar, Roorkee, and Dehradun (Uttarakhand)—offering 24–48 hour surface delivery for mono cartons, blister cards, and roll labels.
+
+| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |
+|---|---|---|---|---|
+| Dedicated Pharma Highway Surface | New Delhi → SIDCUL Haridwar, Roorkee, Selaqui (Dehradun) | 18–24 Hours Post-QC | Ex-Factory / Door Delivery | Pharma mono cartons, FMCG cartons, roll labels & 5-ply shippers |
+| Dedicated Himachal Pharma Surface | New Delhi → Baddi, Barotiwala, Nalagarh, Parwanoo, Solan | 24–36 Hours Post-QC | Ex-Factory / Door Delivery | Tablet strip cartons, syrup boxes, cold/hot seal blister cards & labels |
+| Urgent Sample & Batch Courier | New Delhi → Baddi / Haridwar QA Labs | 24 Hours | Door Courier | Shade cards, pre-production carton dummies & machine-trial batches |
+
+## 5. B2B Packaging Engineering Guides & Glossary (https://www.adbpack.com/resources)
+
+### SBS vs. Duplex vs. Kraft Paperboard: Which Grade Should You Choose for Mono Cartons? (https://www.adbpack.com/resources/sbs-vs-duplex-vs-kraft-paperboard)
+Choose Virgin SBS / FBB (280–400 GSM) for pharmaceuticals, cosmetics, perfumes, and food products where bright white interiors, Pantone accuracy, and odor-free hygiene matter. Choose Coated Duplex Board (300–450 GSM) for cost-sensitive FMCG retail cartons, and Natural Kraft Board (280–400 GSM) for eco-friendly organic or rustic D2C brands.
+
+### Mono Cartons vs. Rigid Boxes vs. Corrugated Mailers: Cost, MOQ & Export Guide (https://www.adbpack.com/resources/mono-carton-vs-rigid-box-vs-corrugated)
+Mono cartons (250–450 GSM) ship flat, offer the lowest unit cost and freight volume, and fit pharma, FMCG, and everyday cosmetics (MOQ 2,000 sheets). Rigid boxes (1.5–3.0mm greyboard) deliver luxury unboxing for perfumes, gifting, and high-ticket D2C (MOQ 1,000 boxes). E-flute corrugated mailers combine offset branding with shipping durability (MOQ 2,000 sheets).
+
+### 3-Ply vs. 5-Ply vs. E-Flute Corrugated Boxes: Strength, ECT & Shipping Guide (https://www.adbpack.com/resources/3-ply-vs-5-ply-vs-eflute-corrugated-boxes)
+Use 3-Ply E-Flute (1.5mm thin wall) for high-resolution offset-printed D2C mailer boxes and retail display cartons. Use 3-Ply B/C-Flute (3–4mm) for lightweight shipping up to 8–10 kg, and upgrade to 5-Ply Double-Wall (6–7mm) high-ECT corrugated cartons for heavy industrial goods (10–35+ kg), glass bottles, and sea/air export master cartons.
+
+### Cold Seal vs. Hot Seal Blister Packaging: Choosing the Right Blister Card (https://www.adbpack.com/resources/cold-seal-vs-hot-seal-blister-packaging)
+Choose Cold Seal Blister Cards when packing heat-sensitive products (pharmaceuticals, probiotics, chocolates, biologics) or when you need faster, energy-saving pressure-only sealing. Choose Hot Seal Blister Cards for general retail hanging items (toothbrushes, hardware, electronics, stationery, cosmetics) where a PVC/PET thermoformed blister bonds to a varnish-coated backing card.
+
+### Key Packaging Glossary Terms
+- **GSM (Grams per Square Meter):** Standard measurement of paper and paperboard weight/density. Mono cartons typically use 250–450 GSM board, while corrugated liners range from 120–250 GSM.
+- **SBS (Solid Bleached Sulfate):** Premium virgin white paperboard made from 100% bleached chemical pulp. Bright white on both sides, odor-free, and preferred for pharmaceuticals, cosmetics, and export cartons.
+- **FBB (Folding Box Board):** Multi-ply virgin paperboard with bright bleached outer layers and a stiff mechanical-pulp core, offering high rigidity per GSM for pharma and FMCG folding cartons.
+- **Duplex Board (Grey Back / White Back):** Double-layered paperboard with a clay-coated printable white top surface and a recycled grey or off-white reverse side—widely used for economical retail cartons.
+- **Straight Tuck End (STE):** A folding carton style where both top and bottom tuck flaps fold from the back panel to the front, creating a clean, uninterrupted front display edge ideal for cosmetics and pharma.
+- **Reverse Tuck End (RTE):** A folding carton where the top and bottom tuck flaps hinge from opposite panels, enabling tighter sheet nesting and lower paperboard waste during die-cutting.
+- **Crash-Lock / Auto-Lock Bottom:** A pre-glued interlocking carton base that snaps shut automatically when opened, engineered to hold heavy glass bottles (syrups, hair oils, 750ml spirits) without bottom blowout.
+- **Greyboard (Kappa Board):** High-density rigid board (1.2mm to 3.0mm thick) used as the structural core of luxury rigid setup boxes before wrapping with printed art or textured paper.
+- **Bursting Factor (BF):** Measure of kraft paper resistance to rupture under pressure. Higher BF kraft paper (18–28 BF) produces stronger corrugated shipping cartons for heavy and export cargo.
+- **Edge Crush Test (ECT):** Standard compression strength test measuring how much vertical stacking weight a corrugated box wall can bear before crushing—critical for palletized ocean and warehouse storage.
+- **E-Flute Corrugated Board:** Thin ~1.5mm micro-corrugated fluting (~90 flutes/foot) that provides crush resistance while remaining smooth enough for litho-laminated high-definition offset printing on D2C mailers.
+- **Litho-Lamination:** Process of bonding an offset-printed, laminated paper sheet onto single-face corrugated board (E-flute or B-flute) to combine magazine-grade graphics with corrugated strength.
+- **Spot UV & Raised UV:** Selective application of high-gloss ultraviolet-cured varnish onto specific logos or design elements over a matte-laminated surface to create tactile visual contrast.
+- **Drip-Off UV Coating:** Inline offset finishing technique combining matte textured varnish and high-gloss UV coating in one pass, creating a luxury sandy/metallic contrast effect popular on liquor and cosmetic cartons.
+- **Hot Foil Stamping:** Applying metallic gold, silver, rose-gold, or holographic foil onto paperboard using heat and an engraved metal die for luxury brand prominence.
+- **Braille Embossing:** Precision raised tactile dot embossing on pharmaceutical mono cartons complying with international medication accessibility regulations.
+- **Die-Line (CAD Structural Drawing):** 2D vector blueprint showing exact cut lines, crease/fold lines, bleed margins, and glue flaps used to prepare print artwork and manufacture the physical cutting die.
+- **Rotogravure Printing:** High-speed engraved-cylinder printing process supporting up to 9 colors with ultra-consistent photographic reproduction for flexible laminated pouches.
+- **PET / AL / PE Barrier Laminate:** Three-layer flexible pouch film combining printable polyester (PET), an impermeable aluminum foil oxygen/moisture barrier (AL), and food-safe heat-sealable polyethylene (PE).
+- **BOPP (Biaxially Oriented Polypropylene):** Durable, waterproof, oil-resistant film used for cosmetic/beverage roll labels and tamper-evident custom printed carton sealing tapes.
+- **Cold Seal Cohesive Coating:** Pressure-sensitive coating applied to blister cards that bonds only to itself without heat, protecting temperature-sensitive medicines and confectionery.
+- **Composite Paper Canister:** Spiral-wound rigid kraft paper tube lined with food-grade aluminum foil and fitted with tinplate, plastic, or paper lids for tea, coffee, spices, cosmetics, and liquor bottles.
+- **CBM (Cubic Meter):** Standard ocean and air freight volume unit calculated as Length (m) × Width (m) × Height (m) × Cartons. A 20ft container holds ~28 CBM usable; a 40ft HQ holds ~68 CBM.
+- **ISPM-15 Fumigated Pallets:** International phytosanitary standard requiring heat-treated and stamped wood pallets for export ocean and air cargo entering the USA, EU, UK, Australia, and GCC.
+- **HS Code 4819.20:** Harmonized System international customs classification code for folding cartons, boxes, and cases made of non-corrugated paper or paperboard (mono cartons).

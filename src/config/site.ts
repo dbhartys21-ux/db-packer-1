@@ -3,7 +3,7 @@
  * Keep this identical to Google Business Profile, IndiaMART, LinkedIn, etc.
  * Search engines and AI answer engines cross-check these details across the web.
  */
-export const SITE_URL = "https://adbpack.com";
+export const SITE_URL = "https://www.adbpack.com";
 
 export const SITE_CONFIG = {
   name: "ADBPack",

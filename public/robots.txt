@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://adbpack.com/sitemap.xml
+Sitemap: https://www.adbpack.com/sitemap.xml
 
 # Explicitly allow AI search & answer engine crawlers (GEO)
 User-agent: GPTBot

@@ -28,24 +28,27 @@ const clientLogos = [
   { name: 'HairSmart', src: hairsmartLogo }
 ];
 
-// Counter component for animated stats
-const StatCounter = ({ value, label, children }: { value: string; label: string; children: React.ReactNode }) => {
+// Counter component for animated stats (renders real final number in SSR/HTML for SEO & AI crawlers)
+const StatCounter = ({ value, label, formatCommas = true, suffix = '', children }: { value: string; label: string; formatCommas?: boolean; suffix?: string; children: React.ReactNode }) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
-  const [count, setCount] = useState(0);
+  const targetVal = parseInt(value.replace(/[^0-9]/g, ''), 10) || 0;
+  const [count, setCount] = useState(targetVal);
+  const hasAnimated = useRef(false);
 
   useEffect(() => {
-    if (!isInView) return;
-    const numericVal = parseInt(value.replace(/[^0-9]/g, ''));
-    if (isNaN(numericVal)) return;
+    if (!isInView || hasAnimated.current || targetVal <= 0) return;
+    hasAnimated.current = true;
 
-    let start = 0;
-    const end = numericVal;
-    const duration = 1500;
-    const stepTime = Math.max(Math.floor(duration / end), 15);
+    let start = Math.floor(targetVal * 0.65);
+    const end = targetVal;
+    const duration = 900;
+    const step = Math.max(Math.ceil((end - start) / 45), 1);
+    const stepTime = Math.max(Math.floor(duration / 45), 16);
 
+    setCount(start);
     const timer = setInterval(() => {
-      start += Math.ceil(end / 100);
+      start += step;
       if (start >= end) {
         setCount(end);
         clearInterval(timer);
@@ -55,7 +58,9 @@ const StatCounter = ({ value, label, children }: { value: string; label: string;
     }, stepTime);
 
     return () => clearInterval(timer);
-  }, [isInView, value]);
+  }, [isInView, targetVal]);
+
+  const formatted = formatCommas ? count.toLocaleString('en-US') : String(count);
 
   return (
     <div className="cap-stat-item" ref={ref}>
@@ -63,7 +68,7 @@ const StatCounter = ({ value, label, children }: { value: string; label: string;
         {children}
       </div>
       <h3 className="cap-stat-number">
-        {count.toLocaleString()}{value.includes('+') ? '+' : ''}
+        {formatted}{value.includes('+') ? '+' : ''}{suffix}
       </h3>
       <p className="cap-stat-label">{label}</p>
     </div>
@@ -154,8 +159,8 @@ const Home = () => {
   return (
     <div className="home-page">
       <SEOHead
-        title="ADBPack | Custom Packaging Manufacturer & Exporter in India | ISO 9001:2015"
-        description="ISO 9001:2015 certified custom packaging manufacturer & exporter from New Delhi, India. Mono cartons, rigid boxes, corrugated boxes, pouches, blisters & labels for pharma, cosmetics, FMCG & D2C brands worldwide. Get a free quote."
+        title="ADBPack | Custom Packaging Manufacturer & Exporter India"
+        description="ISO 9001:2015 custom packaging manufacturer & exporter in New Delhi. Mono cartons, rigid boxes, corrugated shippers, pouches & labels. Free 24h quote."
         canonicalPath="/"
         keywords="custom packaging manufacturer India, packaging exporter India, packaging supplier from India, mono carton manufacturer, rigid box manufacturer, corrugated box manufacturer, pharmaceutical packaging India, cosmetic packaging manufacturer, private label packaging, packaging company Delhi"
         schema={[organizationSchema(), websiteSchema(), localBusinessSchema(), faqSchema(faqs)]}
@@ -238,15 +243,8 @@ const Home = () => {
           </button>
 
           <div className="products-grid" ref={carouselRef}>
-            {products.map((p, i) => (
-              <motion.div
-                key={p.id}
-                className="product-card-wrapper"
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
-                transition={{ duration: 0.5, delay: i * 0.05 }}
-              >
+            {products.map((p) => (
+              <div key={p.id} className="product-card-wrapper">
                 <Link to={`/product/${p.id}`} className="product-card">
                   <div className="product-img-mock">
                     <img src={p.img} alt={p.title} loading="lazy" />
@@ -258,7 +256,7 @@ const Home = () => {
                     <span className="view-details">View specifications →</span>
                   </div>
                 </Link>
-              </motion.div>
+              </div>
             ))}
           </div>
 
@@ -366,19 +364,19 @@ const Home = () => {
           </div>
 
           <div className="capabilities-stats-grid">
-            <StatCounter value="50000" label="Sq.Ft Facility">
+            <StatCounter value="50000+" label="Sq.Ft Facility">
               <Factory size={36} strokeWidth={1.5} />
             </StatCounter>
             <div className="cap-stat-divider" role="separator"></div>
-            <StatCounter value="9001" label="ISO certified">
+            <StatCounter value="9001" label="ISO Certified" formatCommas={false}>
               <ShieldCheck size={36} strokeWidth={1.5} />
             </StatCounter>
             <div className="cap-stat-divider" role="separator"></div>
-            <StatCounter value="10000000" label="Units Monthly">
+            <StatCounter value="10000000+" label="Units Monthly">
               <Trophy size={36} strokeWidth={1.5} />
             </StatCounter>
             <div className="cap-stat-divider" role="separator"></div>
-            <StatCounter value="100" label="Quality Inspected">
+            <StatCounter value="100" label="Quality Inspected" suffix="%">
               <CheckCircle size={36} strokeWidth={1.5} />
             </StatCounter>
           </div>
@@ -479,19 +477,19 @@ const Home = () => {
                       {openFaq === i ? <Minus size={18} strokeWidth={2.5} /> : <Plus size={18} strokeWidth={2.5} />}
                     </div>
                   </button>
-                  {/* Answer is always in the DOM so crawlers & AI engines can read it; collapsed visually */}
-                  <motion.div
-                    className="faq-answer-wrapper"
-                    initial={false}
-                    animate={{ height: openFaq === i ? 'auto' : 0, opacity: openFaq === i ? 1 : 0 }}
-                    transition={{ duration: 0.3, ease: 'easeInOut' }}
-                    style={{ overflow: 'hidden' }}
-                    aria-hidden={openFaq !== i}
+                  {/* Answer stays readable in DOM without aria-hidden so crawlers & AI engines extract it */}
+                  <div
+                    className={`faq-answer-wrapper ${openFaq === i ? 'open' : ''}`}
+                    style={{
+                      maxHeight: openFaq === i ? '500px' : '0px',
+                      overflow: 'hidden',
+                      transition: 'max-height 0.3s ease'
+                    }}
                   >
                     <div className="faq-answer-content">
                       <p>{faq.a}</p>
                     </div>
-                  </motion.div>
+                  </div>
                 </div>
               ))}
             </div>

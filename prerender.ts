@@ -3,22 +3,27 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { products } from './src/data/products.ts';
 import { industriesData } from './src/data/industries.ts';
+import { locationsData } from './src/data/locations.ts';
+import { resourceGuides, glossaryTerms } from './src/data/resources.ts';
 import { productSEO } from './src/config/productSEO.ts';
 import { SITE_CONFIG, SITE_URL } from './src/config/site.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-// Dynamic routes to pre-render (22 pages)
+// Dynamic routes to pre-render (33 indexable pages)
 const routes = [
   '/',
   '/about',
   '/products',
   '/industries',
   '/export',
+  '/resources',
   '/quote',
   '/contact',
   ...products.map((p) => `/product/${p.id}`),
-  ...industriesData.map((i) => `/industries/${i.slug}`)
+  ...industriesData.map((i) => `/industries/${i.slug}`),
+  ...locationsData.map((l) => `/locations/${l.slug}`),
+  ...resourceGuides.map((g) => `/resources/${g.slug}`)
 ];
 
 function buildLlmsFullTxt(): string {
@@ -30,7 +35,7 @@ function buildLlmsFullTxt(): string {
   lines.push(`> Summary File: ${SITE_URL}/llms.txt`);
   lines.push('');
   lines.push('## 1. Verified Entity Profile');
-  lines.push(`- **Business Name:** ${SITE_CONFIG.name}`);
+  lines.push(`- **Business Name:** ${SITE_CONFIG.name} (ADBPack Packaging / ADB Pack India)`);
   lines.push(`- **Founder & CEO:** ${SITE_CONFIG.founder} (Founded ${SITE_CONFIG.foundingYear})`);
   lines.push(`- **Manufacturing Location:** ${SITE_CONFIG.contact.address.join(' ')} (${SITE_CONFIG.contact.postalCode})`);
   lines.push(`- **Plant Size & Capacity:** ${SITE_CONFIG.stats.facility} facility | ${SITE_CONFIG.stats.monthlyCapacity} monthly capacity`);
@@ -38,7 +43,8 @@ function buildLlmsFullTxt(): string {
   lines.push(`- **Phone / WhatsApp:** ${SITE_CONFIG.contact.phone}`);
   lines.push(`- **Email:** ${SITE_CONFIG.contact.email}`);
   lines.push(`- **Instagram:** ${SITE_CONFIG.social.instagram}`);
-  lines.push(`- **Global Export:** Exports custom packaging from New Delhi, India to Nepal (including Shree Distillery Limited), UAE, Saudi Arabia, Qatar, Oman, Africa, Europe, UK, USA, Canada, and Australia.`);
+  lines.push(`- **Pre-Sales Offer:** Free dieline review & digital mockup within 24 hours; physical sample kits available via domestic & DHL/FedEx international courier.`);
+  lines.push(`- **Global Export:** Exports custom packaging from New Delhi, India to Nepal (including Shree Distillery Limited), UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Oman, Africa, Europe, UK, USA, Canada, and Australia.`);
   lines.push('');
   lines.push('## 2. Complete Product Catalog & Specifications');
   for (const p of products) {
@@ -81,8 +87,30 @@ function buildLlmsFullTxt(): string {
     }
   }
   lines.push('');
-  lines.push(`## 4. Global Export Desk (${SITE_URL}/export)`);
-  lines.push(`ADBPack supports EXW, FOB (ICD Tughlakabad / Mundra / Nhava Sheva), CIF, and DDP international shipments via DHL/FedEx air express, air cargo, LCL consolidated ocean freight, and 20ft/40ft HQ full container loads (FCL) with ISPM-15 fumigated pallets and moisture-barrier shrink wrapping.`);
+  lines.push(`## 4. Global Export Corridors & Indian Hubs (${SITE_URL}/export)`);
+  for (const loc of locationsData) {
+    lines.push('');
+    lines.push(`### ${loc.title} (${SITE_URL}/locations/${loc.slug})`);
+    lines.push(loc.aeoSummary);
+    lines.push('');
+    lines.push(`| Shipping Mode | Route / Port | Transit Time | Incoterms | Best For |`);
+    lines.push(`|---|---|---|---|---|`);
+    for (const row of loc.transitTable) {
+      lines.push(`| ${row.mode} | ${row.originAndDestination} | ${row.transitTime} | ${row.incoterms} | ${row.idealFor} |`);
+    }
+  }
+  lines.push('');
+  lines.push(`## 5. B2B Packaging Engineering Guides & Glossary (${SITE_URL}/resources)`);
+  for (const g of resourceGuides) {
+    lines.push('');
+    lines.push(`### ${g.title} (${SITE_URL}/resources/${g.slug})`);
+    lines.push(g.directAnswer);
+  }
+  lines.push('');
+  lines.push('### Key Packaging Glossary Terms');
+  for (const t of glossaryTerms) {
+    lines.push(`- **${t.term}:** ${t.definition}`);
+  }
   lines.push('');
   return lines.join('\n');
 }
@@ -106,10 +134,12 @@ async function prerender() {
       ${helmet.script.toString()}
     ` : '';
 
-    const html = template
-      .replace('<!--ssr-head-->', helmetTags)
-      .replace('</head>', `${helmetTags}</head>`)
-      .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
+    // Safe single-pass head injection (never duplicates helmet tags)
+    const withHead = template.includes('<!--ssr-head-->')
+      ? template.replace('<!--ssr-head-->', helmetTags)
+      : template.replace('</head>', `${helmetTags}</head>`);
+
+    const html = withHead.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
 
     const isIndex = url === '/';
     const filePath = isIndex
@@ -128,22 +158,24 @@ async function prerender() {
     console.log(`pre-rendered ${url}`);
   }
 
-  // Auto-generate sitemap.xml with today's lastmod date for all 22 routes
+  // Auto-generate sitemap.xml with today's lastmod date for all routes
   const today = new Date().toISOString().split('T')[0];
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${routes
   .map((url) => {
-    const loc = url === '/' ? 'https://adbpack.com/' : `https://adbpack.com${url}`;
+    const loc = url === '/' ? `${SITE_URL}/` : `${SITE_URL}${url}`;
     const priority =
       url === '/'
         ? '1.0'
-        : url === '/products' || url === '/industries' || url === '/export'
+        : url === '/products' || url === '/industries' || url === '/export' || url === '/resources'
         ? '0.9'
-        : url.startsWith('/product/') || url.startsWith('/industries/')
+        : url.startsWith('/product/') || url.startsWith('/industries/') || url.startsWith('/locations/')
         ? '0.85'
+        : url.startsWith('/resources/')
+        ? '0.8'
         : '0.7';
-    const changefreq = url === '/' || url === '/products' || url === '/industries' ? 'weekly' : 'monthly';
+    const changefreq = url === '/' || url === '/products' || url === '/industries' || url === '/resources' ? 'weekly' : 'monthly';
     return `  <url>
     <loc>${loc}</loc>
     <lastmod>${today}</lastmod>
@@ -156,7 +188,7 @@ ${routes
 `;
   await fs.writeFile(path.resolve(__dirname, 'public/sitemap.xml'), sitemapXml);
   await fs.writeFile(path.resolve(__dirname, 'dist/sitemap.xml'), sitemapXml);
-  console.log('Generated sitemap.xml (22 URLs)');
+  console.log(`Generated sitemap.xml (${routes.length} URLs)`);
 
   // Auto-generate llms-full.txt for deep AI ingestion
   const llmsFull = buildLlmsFullTxt();

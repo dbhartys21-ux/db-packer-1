@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Globe, ShieldCheck, CheckCircle2, Truck, FileCheck, PackageCheck } from 'lucide-react';
 import { products } from '../data/products';
 import { industriesData } from '../data/industries';
+import { locationsData } from '../data/locations';
 import { SITE_CONFIG, SITE_URL, ORG_ID } from '../config/site';
 import { EXPORT_MARKETS, faqSchema, breadcrumbSchema } from '../config/schema';
 import SEOHead from '../components/SEOHead';
@@ -282,6 +283,33 @@ const ExportPage = () => {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+
+          {/* Regional Export Corridors & Indian Hubs */}
+          <div style={{ marginTop: '56px' }}>
+            <h2>Country Export Corridors &amp; Indian Hub Guides</h2>
+            <p style={{ color: 'var(--text-light)', marginBottom: '14px' }}>
+              Explore port-to-port transit times, Incoterms, and regional packaging specifications:
+            </p>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+              {locationsData.map((loc) => (
+                <Link
+                  key={loc.slug}
+                  to={`/locations/${loc.slug}`}
+                  className="btn btn-secondary"
+                  style={{ padding: '10px 18px', fontSize: '0.9rem' }}
+                >
+                  {loc.shortTitle} →
+                </Link>
+              ))}
+              <Link
+                to="/resources#cbm-calculator"
+                className="btn btn-primary"
+                style={{ padding: '10px 18px', fontSize: '0.9rem' }}
+              >
+                Box CBM &amp; Container Calculator →
+              </Link>
             </div>
           </div>
 

@@ -9,8 +9,8 @@ export const productSEO: Record<string, {
   faqs: { q: string; a: string }[];
 }> = {
   "mono-cartons": {
-    title: "Custom Mono Cartons Manufacturer & Exporter India — Pharma, FMCG & Cosmetics | ADBPack",
-    description: "ISO 9001:2015 certified custom mono carton manufacturer & exporter in New Delhi, India. High-definition offset printing on SBS, Duplex & Kraft board with Spot UV, foil stamping & embossing. MOQ 2,000 sheets. Request a B2B quote.",
+    title: "Mono Carton Manufacturer & Exporter in India | ADBPack",
+    description: "ISO 9001:2015 mono carton manufacturer in New Delhi. Custom SBS, Duplex & Kraft folding cartons (MOQ 2,000 sheets). Free 24h dieline review & quote.",
     keywords: "mono carton manufacturer India, mono carton exporter, custom printed mono cartons, pharmaceutical carton manufacturer India, cosmetic box manufacturer, FMCG carton packaging, folding carton supplier India, mono carton printing Delhi",
     faqs: [
       {
@@ -47,9 +47,9 @@ export const productSEO: Record<string, {
     ]
   },
   "corrugated-boxes": {
-    title: "Corrugated Box Manufacturer & Exporter India — 3-Ply, 5-Ply & E-Flute Boxes | ADBPack",
-    description: "High-strength custom corrugated box manufacturer in New Delhi, India. 3-ply, 4-ply, 5-ply & E-flute printed mailer boxes and master shipping cartons. 100% recyclable. MOQ 2,000 sheets. Factory-direct B2B quotes.",
-    keywords: "corrugated box manufacturer India, printed E-flute mailer boxes, 3 ply 5 ply corrugated cartons, e-commerce packaging manufacturer India, export master cartons, custom shipping boxes Delhi, corrugated box exporter",
+    title: "E-Flute Corrugated Box & Mailer Manufacturer India | ADBPack",
+    description: "Custom printed E-flute corrugated boxes, D2C mailer boxes & 3-ply/5-ply export shipping cartons. High ECT/BF, 100% recyclable (MOQ 2,000 sheets). Free 24h quote.",
+    keywords: "e flute corrugated box, e flute mailer box, e flute boxes India, corrugated box manufacturer India, 3 ply 5 ply corrugated cartons, e-commerce packaging manufacturer India, export master cartons, custom shipping boxes Delhi",
     faqs: [
       {
         q: "Should I choose 3-ply, 5-ply, or E-flute corrugated boxes?",
@@ -66,10 +66,14 @@ export const productSEO: Record<string, {
     ]
   },
   "pouches": {
-    title: "Custom Printed Pouches Manufacturer & Exporter India — Stand-Up & Barrier Pouches | ADBPack",
-    description: "Flexible packaging pouch manufacturer in India. Stand-up zipper pouches, 3-side seal, center-seal & spout pouches in multi-layer PET/PE, BOPP & foil laminates. Up to 9-color rotogravure printing. MOQ 5,000 pouches.",
-    keywords: "stand up pouch manufacturer India, custom printed pouches exporter, flexible packaging manufacturer India, food grade laminated pouches, coffee tea protein pouch supplier, resealable zipper pouches India, rotogravure printed pouches",
+    title: "Custom Printed Pouches & Prototype Supplier India | ADBPack",
+    description: "Custom stand-up zipper, flat & spout pouches in PET/AL/PE & BOPP laminates (up to 9-color rotogravure). Pre-production pouch prototypes & samples. MOQ 5,000.",
+    keywords: "custom flexible pouch prototype suppliers, pre-fabricated pouches, stand up pouch manufacturer India, custom printed pouches exporter, flexible packaging manufacturer India, food grade laminated pouches, coffee tea protein pouch supplier",
     faqs: [
+      {
+        q: "Can ADBPack supply custom flexible pouch prototypes and physical samples before bulk production?",
+        a: "Yes. We provide pre-production pouch prototypes, digital mockups, and material laminate swatches (PET/PE, MET-PET, Aluminum Foil) so you can verify fill volume, zipper strength, and barrier performance before committing to a bulk run."
+      },
       {
         q: "What laminate structures are used for food and supplement pouches?",
         a: "ADBPack manufactures multi-layer barrier pouches using PET/PE, BOPP/PE, PET/AL/PE (aluminum foil), and metallized PET structures that protect food, coffee, tea, spices, and nutraceutical powders from moisture, oxygen, and UV light."
@@ -134,9 +138,9 @@ export const productSEO: Record<string, {
     ]
   },
   "canister-boxes": {
-    title: "Paper Tube & Canister Box Manufacturer India — Cylindrical Packaging Exporter | ADBPack",
-    description: "Custom composite paper tube & cylindrical canister box manufacturer in India. Food-grade foil-lined canisters with tinplate, plastic or paper lids for tea, coffee, matcha, spices, cosmetics & liquor tubes. MOQ 2,000 canisters.",
-    keywords: "canister box manufacturer India, paper tube packaging exporter, composite can manufacturer India, tea coffee canister packaging, cosmetic paper tube supplier, cylindrical gift box manufacturer",
+    title: "Canister Box Packaging & Eco Paper Tubes India | ADBPack",
+    description: "Custom cylindrical canister box packaging & eco-friendly paper tubes for tea, coffee, spices, cosmetics & liquor bottles. Airtight foil-lined (MOQ 2,000).",
+    keywords: "canister box, canister box packaging, eco friendly tube packaging, paper tube packaging exporter, composite can manufacturer India, tea coffee canister packaging, cosmetic paper tube supplier, cylindrical gift box manufacturer",
     faqs: [
       {
         q: "Are paper tube canisters airtight and food-safe?",

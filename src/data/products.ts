@@ -32,19 +32,51 @@ export const products: Product[] = [
       "/assets/adb_mono_3.png",
       "/assets/adb_mono_4.png"
     ],
+    showcaseImages: ["/assets/adb_mono_1.png", "/assets/adb_mono_2.png", "/assets/adb_mono_3.png"],
+    showcaseFeatures: [
+      {
+        title: "High-Definition Offset & Pantone Precision",
+        description: "Multi-color offset printing on virgin SBS (FBB), coated Duplex, and natural Kraft paperboards (250–450 GSM) engineered for pharmaceutical, cosmetic, nutraceutical, and FMCG retail shelves.",
+        highlights: [
+          "Crisp 4-point pharmaceutical dosage & GS1 barcode clarity",
+          "CMYK + custom Pantone spot color matching across reorders",
+          "Unvarnished reserve zones for batch, expiry & MRP coding"
+        ]
+      },
+      {
+        title: "Engineered Folding Carton Structures",
+        description: "Precision flatbed die-cutting and automated folder-gluing deliver jam-free crease recovery on high-speed horizontal and vertical auto-cartoning lines.",
+        highlights: [
+          "Straight Tuck End (STE) & Reverse Tuck End (RTE) structures",
+          "Reinforced Crash-Lock / Auto-Lock bottoms for heavy bottles",
+          "Custom PVC/PET window patching & internal bottle partitions"
+        ]
+      },
+      {
+        title: "Luxury & Anti-Counterfeit Finishing",
+        description: "Stand out on domestic and international retail shelves while protecting your brand with tactile luxury finishes and tamper-evident security features.",
+        highlights: [
+          "Spot UV, Drip-Off UV, Hot Foil Stamping & 3D / Braille Embossing",
+          "Matte, Gloss, Soft-Touch Velvet & Holographic Lamination",
+          "Flat-packed, moisture-protected export shippers (HS Code 4819.20)"
+        ]
+      }
+    ],
     features: [
-      "High-quality offset printing",
-      "Various finishes (Gloss, Matte, UV, Embossing)",
-      "Customizable shapes and die-cuts",
-      "Lightweight and cost-effective",
-      "Eco-friendly and recyclable"
+      "High-definition offset CMYK + Pantone printing",
+      "STE, RTE, Crash-Lock Bottom & Window-Patched structures",
+      "250–450 GSM virgin SBS (FBB), Duplex & Kraft boards",
+      "Spot UV, Drip-Off, Foil Stamping, Velvet & Braille Embossing",
+      "Auto-cartoner ready & flat-packed for global export (HS 4819.20)"
     ],
     specifications: {
-      "MOQ": "2000 Sheets",
-      "Paper Quality": "SBS, Duplex, Kraft",
+      "MOQ": "2,000 Sheets",
+      "Paper Quality": "Virgin SBS (FBB), Coated Duplex, Natural Kraft (250–450 GSM)",
+      "Carton Styles": "Straight Tuck End (STE), Reverse Tuck End (RTE), Crash-Lock / Auto-Bottom, Sleeve, Window Carton",
       "Standard Finishes": "Matt Lamination, Gloss Lamination, Velvet Lamination, Holographic Lamination",
-      "Value-adding Finishes": "Spot UV, Foil Stamping, Embossing, Debossing, PVC Window",
-      "Technical Finishes": "Drip-off, Matt and Gloss, Metallic, Online UV, Aqueous coating"
+      "Value-adding Finishes": "Spot UV, Foil Stamping, 3D & Braille Embossing, Debossing, PVC Window Patching",
+      "Technical Finishes": "Drip-off UV, Metallic, Online UV, Aqueous Coating, Unvarnished Batch-Code Zone",
+      "HS Code (Export)": "4819.20 (Folding Cartons of Non-Corrugated Paperboard)"
     }
   },
 
