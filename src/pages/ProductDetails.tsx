@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { getProductById, products } from '../data/products';
 import { productSEO } from '../config/productSEO';
 import { ORG_ID, SITE_URL, SITE_CONFIG } from '../config/site';
-import { faqSchema, breadcrumbSchema as buildBreadcrumbs } from '../config/schema';
+import { organizationSchema, faqSchema, breadcrumbSchema as buildBreadcrumbs } from '../config/schema';
 import SEOHead from '../components/SEOHead';
 import './ProductDetails.css';
 
@@ -80,7 +80,7 @@ const ProductDetails = () => {
     { name: product.title, path: `/product/${product.id}` }
   ]);
 
-  const schemas: object[] = [schemaMarkup, breadcrumbSchema];
+  const schemas: object[] = [organizationSchema(), schemaMarkup, breadcrumbSchema];
   if (seo.faqs && seo.faqs.length > 0) {
     schemas.push(faqSchema(seo.faqs));
   }

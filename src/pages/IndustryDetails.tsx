@@ -3,7 +3,7 @@ import { ArrowRight, ShieldCheck, CheckCircle2, ArrowLeft } from 'lucide-react';
 import { getIndustryBySlug, industriesData } from '../data/industries';
 import { products } from '../data/products';
 import { SITE_CONFIG, SITE_URL, ORG_ID } from '../config/site';
-import { faqSchema, breadcrumbSchema } from '../config/schema';
+import { organizationSchema, faqSchema, breadcrumbSchema } from '../config/schema';
 import SEOHead from '../components/SEOHead';
 import './Industries.css';
 
@@ -44,6 +44,7 @@ const IndustryDetails = () => {
         ogImage={`${SITE_URL}${industry.heroImage}`}
         keywords={industry.seoKeywords}
         schema={[
+          organizationSchema(),
           serviceSchema,
           faqSchema(industry.faqs),
           breadcrumbSchema([

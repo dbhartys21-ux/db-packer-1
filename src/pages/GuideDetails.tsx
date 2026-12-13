@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, BookOpen } from 'lucide-react';
 import { getGuideBySlug, resourceGuides } from '../data/resources';
 import { products } from '../data/products';
 import { SITE_CONFIG, SITE_URL, ORG_ID } from '../config/site';
-import { faqSchema, breadcrumbSchema } from '../config/schema';
+import { organizationSchema, faqSchema, breadcrumbSchema } from '../config/schema';
 import SEOHead from '../components/SEOHead';
 import './Industries.css';
 import './Resources.css';
@@ -51,6 +51,7 @@ const GuideDetails = () => {
         ogType="article"
         keywords={guide.seoKeywords}
         schema={[
+          organizationSchema(),
           articleSchema,
           faqSchema(guide.faqs),
           breadcrumbSchema([

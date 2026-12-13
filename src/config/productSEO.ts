@@ -28,13 +28,17 @@ export const productSEO: Record<string, {
     ]
   },
   "rigid-boxes": {
-    title: "Luxury Rigid Box Manufacturer & Exporter India — Magnetic & Gift Boxes | ADBPack",
-    description: "Premium rigid box manufacturer & exporter in India. Custom magnetic closure boxes, shoulder-neck boxes, drawer boxes & EVA foam/velvet inserts for cosmetics, perfumes, liquor, jewelry & corporate gifting. MOQ 1,000 boxes.",
-    keywords: "rigid box manufacturer India, luxury rigid boxes exporter, magnetic closure box supplier, custom gift box manufacturer India, perfume box manufacturer, liquor presentation box, corporate gifting boxes Delhi, luxury packaging India",
+    title: "Luxury Rigid Box Manufacturer in New Delhi, India | ADBPack",
+    description: "ISO 9001:2015 luxury rigid box manufacturer in New Delhi, India. Magnetic, drawer, perfume, liquor & corporate gift boxes with EVA/velvet inserts. MOQ 1,000.",
+    keywords: "luxury rigid box manufacturer New Delhi, rigid box manufacturer Delhi NCR, rigid box manufacturer India, luxury rigid boxes exporter, magnetic closure box supplier Delhi, custom gift box manufacturer India, perfume box manufacturer, liquor presentation box, corporate gifting boxes Delhi, luxury packaging India",
     faqs: [
       {
         q: "What types of luxury rigid boxes does ADBPack manufacture?",
-        a: "ADBPack produces magnetic flap closure boxes, collapsible rigid boxes, two-piece lift-off lid (telescope) boxes, shoulder-neck boxes, and slide drawer boxes using 1.5mm to 3mm greyboard wrapped in specialty art or textured papers."
+        a: "ADBPack produces magnetic flap closure boxes, collapsible rigid boxes, two-piece lift-off lid (telescope) boxes, shoulder-neck boxes, and slide drawer boxes using 1.5mm to 3mm Kappa greyboard wrapped in specialty art, linen, or textured papers."
+      },
+      {
+        q: "Does ADBPack supply custom luxury rigid boxes across New Delhi NCR and worldwide?",
+        a: "Yes. From our 50,000 sq.ft ISO 9001:2015 plant in New Delhi, we supply direct factory rigid gift and cosmetic boxes across Delhi NCR (Okhla, Noida, Gurugram, Faridabad, Ghaziabad), pan-India, and export flat-collapsible and assembled rigid boxes to UAE, UK, Europe, USA, and Nepal."
       },
       {
         q: "Do you provide custom inserts inside rigid boxes?",

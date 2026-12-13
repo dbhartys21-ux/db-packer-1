@@ -3,7 +3,7 @@ import { ArrowRight, Globe, CheckCircle2, ArrowLeft } from 'lucide-react';
 import { getLocationBySlug, locationsData } from '../data/locations';
 import { products } from '../data/products';
 import { SITE_CONFIG, SITE_URL, ORG_ID } from '../config/site';
-import { faqSchema, breadcrumbSchema } from '../config/schema';
+import { organizationSchema, faqSchema, breadcrumbSchema } from '../config/schema';
 import SEOHead from '../components/SEOHead';
 import './Industries.css';
 
@@ -43,6 +43,7 @@ const LocationDetails = () => {
         canonicalPath={`/locations/${loc.slug}`}
         keywords={loc.seoKeywords}
         schema={[
+          organizationSchema(),
           serviceSchema,
           faqSchema(loc.faqs),
           breadcrumbSchema([

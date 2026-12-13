@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import MobileImageSlider from '../components/MobileImageSlider';
 import SEOHead from '../components/SEOHead';
 import { SITE_URL, ORG_ID } from '../config/site';
-import { breadcrumbSchema } from '../config/schema';
+import { organizationSchema, breadcrumbSchema } from '../config/schema';
 import './Products.css';
 
 const Products = () => {
@@ -41,6 +41,7 @@ const Products = () => {
         canonicalPath="/products"
         keywords="packaging products India, custom packaging catalog, wholesale packaging manufacturer India, mono cartons, rigid boxes, corrugated boxes, stand up pouches, blister cards, self adhesive labels, paper canisters"
         schema={[
+          organizationSchema(),
           {
             "@context": "https://schema.org",
             "@type": "ItemList",
