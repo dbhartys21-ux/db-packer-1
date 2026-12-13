@@ -43,6 +43,9 @@ function buildLlmsFullTxt(): string {
   lines.push(`- **Phone / WhatsApp:** ${SITE_CONFIG.contact.phone}`);
   lines.push(`- **Email:** ${SITE_CONFIG.contact.email}`);
   lines.push(`- **Instagram:** ${SITE_CONFIG.social.instagram}`);
+  lines.push(`- **TradeIndia Storefront:** ${SITE_CONFIG.social.tradeindia}`);
+  lines.push(`- **Google Business Profile:** ${SITE_CONFIG.social.googleBusiness}`);
+  lines.push(`- **Founder LinkedIn:** ${SITE_CONFIG.founderSocial.linkedin}`);
   lines.push(`- **Pre-Sales Offer:** Free dieline review & digital mockup within 24 hours; physical sample kits available via domestic & DHL/FedEx international courier.`);
   lines.push(`- **Global Export:** Exports custom packaging from New Delhi, India to Nepal (including Shree Distillery Limited), UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Oman, Africa, Europe, UK, USA, Canada, and Australia.`);
   lines.push('');

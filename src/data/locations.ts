@@ -380,7 +380,7 @@ export const locationsData: LocationData[] = [
       },
       {
         q: "How quickly can I get a written quote for custom boxes in Delhi NCR?",
-        a: "Share your box dimensions, material preference, and quantity via our quote form or WhatsApp (+91 97114 92120) to receive a detailed factory quotation within 2–4 business hours."
+        a: "Share your box dimensions, material preference, and quantity via our quote form or WhatsApp (+91 88825 67498) to receive a detailed factory quotation within 2–4 business hours."
       }
     ]
   },

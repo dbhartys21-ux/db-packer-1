@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import founderImg from '../assets/Products images/latika1.jpeg';
 import SEOHead from '../components/SEOHead';
 import { organizationSchema, breadcrumbSchema } from '../config/schema';
-import { SITE_URL, ORG_ID } from '../config/site';
+import { SITE_CONFIG, SITE_URL, ORG_ID } from '../config/site';
 import './AboutUs.css';
 
 const AboutUs = () => {
@@ -30,7 +30,8 @@ const AboutUs = () => {
             "name": "Latika Upadhyay",
             "jobTitle": "Founder & CEO",
             "worksFor": { "@id": ORG_ID },
-            "image": `${SITE_URL}/founder.png`
+            "image": `${SITE_URL}/founder.png`,
+            "sameAs": [SITE_CONFIG.founderSocial.linkedin]
           },
           breadcrumbSchema([
             { name: "Home", path: "/" },

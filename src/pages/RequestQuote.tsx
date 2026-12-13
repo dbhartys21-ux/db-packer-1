@@ -374,7 +374,7 @@ const RequestQuote = () => {
                         value={formData.phone}
                         onChange={handleInputChange}
                         className={`dq-input ${errors.phone ? 'error' : ''}`} 
-                        placeholder="e.g. +91 97114 92120 or +1 / +971 / +44"
+                        placeholder="e.g. +91 88825 67498 or +1 / +971 / +44"
                         required 
                       />
                       {errors.phone && <span className="dq-error">{errors.phone}</span>}

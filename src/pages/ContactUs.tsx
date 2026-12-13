@@ -108,7 +108,7 @@ const ContactUs = () => {
     <div className="contact-page-container">
       <SEOHead
         title="Contact ADBPack — Custom Packaging Manufacturer & Exporter | New Delhi, India"
-        description="Contact ADBPack for custom B2B & export packaging quotes. Mono cartons, rigid boxes, corrugated boxes, pouches, blisters & labels. Call/WhatsApp +91 97114 92120 or +91 88825 67498, or email info@adbpack.com."
+        description="Contact ADBPack for custom B2B & export packaging quotes. Mono cartons, rigid boxes, corrugated boxes, pouches, blisters & labels. Call/WhatsApp +91 88825 67498 or +91 97114 92120, or email info@adbpack.com."
         canonicalPath="/contact"
         keywords="contact packaging manufacturer India, custom packaging inquiry, export packaging supplier India, ADBPack contact, packaging manufacturer Delhi phone number"
         schema={[

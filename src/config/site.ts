@@ -24,22 +24,27 @@ export const SITE_CONFIG = {
     postalCode: "110091",
     country: "IN",
     // Comma-separated display string (kept for existing components)
-    phone: "+91 97114 92120, +91 88825 67498",
+    phone: "+91 88825 67498, +91 97114 92120",
     phones: [
-      { display: "+91 97114 92120", e164: "+919711492120" },
-      { display: "+91 88825 67498", e164: "+918882567498" }
+      { display: "+91 88825 67498", e164: "+918882567498" },
+      { display: "+91 97114 92120", e164: "+919711492120" }
     ],
-    whatsapp: "919711492120",
+    whatsapp: "918882567498",
     email: "info@adbpack.com",
     hours: "Mon - Sat: 9:00 AM - 6:00 PM IST"
   },
   social: {
     instagram: "https://www.instagram.com/adbpack/",
-    // Add real URLs when profiles are created; empty strings are hidden in UI & schema
+    tradeindia: "https://www.tradeindia.com/adb-pack-178761538/",
+    googleBusiness: "https://www.google.com/maps/place/ADB+PACK/data=!4m2!3m1!1s0x0:0x596769f31e604316",
+    // Add real URLs when profiles are activated; empty strings are hidden in UI & schema
     facebook: "",
     linkedin: "",
     youtube: "",
     indiamart: ""
+  },
+  founderSocial: {
+    linkedin: "https://www.linkedin.com/in/latika-upadhyay-475349456/"
   },
   stats: {
     facility: "50,000 sq.ft",

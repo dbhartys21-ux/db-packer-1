@@ -30,7 +30,8 @@ export const organizationSchema = () => ({
   "founder": {
     "@type": "Person",
     "name": SITE_CONFIG.founder,
-    "jobTitle": "Founder & CEO"
+    "jobTitle": "Founder & CEO",
+    "sameAs": [SITE_CONFIG.founderSocial.linkedin]
   },
   "address": {
     "@type": "PostalAddress",
