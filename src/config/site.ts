@@ -41,7 +41,7 @@ export const SITE_CONFIG = {
     facebook: "",
     linkedin: "",
     youtube: "",
-    indiamart: ""
+    indiamart: "https://www.indiamart.com/company/121830926/"
   },
   founderSocial: {
     linkedin: "https://www.linkedin.com/in/latika-upadhyay-475349456/"
