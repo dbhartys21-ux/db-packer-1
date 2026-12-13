@@ -42,8 +42,8 @@ const ComingSoon = () => {
               <Phone className="contact-icon" />
             </div>
             <h3>Call Us</h3>
-            <p><a href="tel:+918882567498">+91 88825 67498</a></p>
             <p><a href="tel:+919711492120">+91 97114 92120</a></p>
+            <p><a href="tel:+918882567498">+91 88825 67498</a></p>
           </div>
           
           <div className="contact-card">

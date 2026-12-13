@@ -34,7 +34,7 @@ const exportFaqs = [
 const exportSteps = [
   {
     name: "Step 1: Share Specifications or Dieline",
-    text: "Submit your box dimensions, material preference (SBS, Duplex, Kraft, Greyboard, or Laminate), finish requirements, and quantity via our quote form, email (info@adbpack.com), or WhatsApp (+91 88825 67498)."
+    text: "Submit your box dimensions, material preference (SBS, Duplex, Kraft, Greyboard, or Laminate), finish requirements, and quantity via our quote form, email (info@adbpack.com), or WhatsApp (+91 97114 92120)."
   },
   {
     name: "Step 2: Receive Export Quotation (EXW / FOB / CIF)",
@@ -114,7 +114,7 @@ const ExportPage = () => {
               Request an Export Quotation (EXW / FOB / CIF) <ArrowRight size={18} style={{ marginLeft: '6px' }} />
             </Link>
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp-cta">
-              WhatsApp Export Desk (+91 88825 67498)
+              WhatsApp Export Desk (+91 97114 92120)
             </a>
           </div>
         </div>
@@ -355,7 +355,7 @@ const ExportPage = () => {
                 Start Export RFQ
               </Link>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp-cta">
-                WhatsApp +91 88825 67498
+                WhatsApp +91 97114 92120
               </a>
             </div>
           </div>

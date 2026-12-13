@@ -24,12 +24,12 @@ export const SITE_CONFIG = {
     postalCode: "110091",
     country: "IN",
     // Comma-separated display string (kept for existing components)
-    phone: "+91 88825 67498, +91 97114 92120",
+    phone: "+91 97114 92120, +91 88825 67498",
     phones: [
-      { display: "+91 88825 67498", e164: "+918882567498" },
-      { display: "+91 97114 92120", e164: "+919711492120" }
+      { display: "+91 97114 92120", e164: "+919711492120" },
+      { display: "+91 88825 67498", e164: "+918882567498" }
     ],
-    whatsapp: "918882567498",
+    whatsapp: "919711492120",
     email: "info@adbpack.com",
     hours: "Mon - Sat: 9:00 AM - 6:00 PM IST"
   },

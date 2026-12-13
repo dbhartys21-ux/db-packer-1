@@ -242,7 +242,7 @@ const IndustryDetails = () => {
                 rel="noopener noreferrer"
                 className="btn btn-whatsapp-cta"
               >
-                WhatsApp +91 88825 67498
+                WhatsApp +91 97114 92120
               </a>
             </div>
           </div>
