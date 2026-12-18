@@ -4,7 +4,7 @@ import { products } from '../data/products';
 import { industriesData } from '../data/industries';
 import { locationsData } from '../data/locations';
 import { SITE_CONFIG, SITE_URL, ORG_ID } from '../config/site';
-import { EXPORT_MARKETS, faqSchema, breadcrumbSchema } from '../config/schema';
+import { EXPORT_MARKETS, organizationSchema, faqSchema, breadcrumbSchema } from '../config/schema';
 import SEOHead from '../components/SEOHead';
 import './Industries.css';
 
@@ -90,6 +90,7 @@ const ExportPage = () => {
         canonicalPath="/export"
         keywords="custom packaging exporter India, packaging manufacturer India for export, import packaging boxes from India, mono carton exporter India, rigid box manufacturer India export, packaging supplier for UAE USA UK Nepal Africa"
         schema={[
+          organizationSchema(),
           serviceSchema,
           howToSchema,
           faqSchema(exportFaqs),

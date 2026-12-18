@@ -52,13 +52,13 @@ const Products = () => {
               "url": `${SITE_URL}/product/${p.id}`,
               "name": p.title,
               "item": {
-                "@type": "Product",
-                "name": p.title,
+                "@type": "Service",
+                "name": `Custom ${p.title} Manufacturing`,
                 "url": `${SITE_URL}/product/${p.id}`,
                 "image": `${SITE_URL}${p.img}`,
                 "description": p.fullDesc,
-                "brand": { "@type": "Brand", "name": "ADBPack" },
-                "manufacturer": { "@id": ORG_ID }
+                "serviceType": `${p.category} — Custom Packaging Manufacturing`,
+                "provider": { "@id": ORG_ID }
               }
             }))
           },

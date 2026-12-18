@@ -46,32 +46,38 @@ const ProductDetails = () => {
     faqs: []
   };
 
-  // JSON-LD Structured SEO Schema Markup (no Offer without price since B2B pricing is quote-based)
+  // JSON-LD Structured SEO Schema Markup (B2B custom quote-based manufacturing Service — avoids GSC invalid Product snippet errors when no fixed e-commerce price exists)
   const schemaMarkup = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    "@id": `${SITE_URL}/product/${product.id}#product`,
-    "name": product.title,
+    "@type": "Service",
+    "@id": `${SITE_URL}/product/${product.id}#service`,
+    "name": `Custom ${product.title} Manufacturing`,
+    "alternateName": product.title,
     "url": `${SITE_URL}/product/${product.id}`,
     "image": [product.img, ...product.gallery.filter(g => g !== product.img)].map(img => `${SITE_URL}${img}`),
     "description": product.fullDesc,
+    "serviceType": `${product.category} — Custom B2B Packaging Manufacturing & Export`,
+    "category": product.category,
     "brand": {
       "@type": "Brand",
       "name": "ADBPack"
     },
-    "manufacturer": {
+    "provider": {
       "@id": ORG_ID
     },
-    "category": product.category,
-    "countryOfOrigin": {
-      "@type": "Country",
-      "name": "India"
-    },
-    "additionalProperty": Object.entries(product.specifications).map(([name, value]) => ({
-      "@type": "PropertyValue",
-      "name": name,
-      "value": value
-    }))
+    "areaServed": "Worldwide",
+    "termsOfService": `${SITE_URL}/quote`,
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": `${product.title} Technical Specifications`,
+      "itemListElement": Object.entries(product.specifications).map(([name, value]) => ({
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": `${name}: ${value}`
+        }
+      }))
+    }
   };
 
   const breadcrumbSchema = buildBreadcrumbs([
