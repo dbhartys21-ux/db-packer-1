@@ -5,6 +5,13 @@ import { SITE_CONFIG, SITE_URL, SAME_AS, ORG_ID, WEBSITE_ID } from './site';
  * Google and AI engines consolidate all signals into a single business entity.
  */
 
+export const INDIA_HUBS = [
+  "Chandigarh", "New Delhi", "Noida", "Gurugram", "Faridabad", "Ghaziabad",
+  "Baddi", "Haridwar", "Mohali", "Panchkula", "Ludhiana", "Mumbai", "Pune",
+  "Ahmedabad", "Surat", "Vadodara", "Hyderabad", "Bengaluru", "Chennai",
+  "Kolkata", "Jaipur", "Indore", "Lucknow"
+];
+
 export const EXPORT_MARKETS = [
   "United States", "United Kingdom", "Canada", "Australia", "United Arab Emirates",
   "Saudi Arabia", "Qatar", "Oman", "Kuwait", "Bahrain", "Nepal", "Bhutan", "Sri Lanka",
@@ -52,6 +59,7 @@ export const organizationSchema = () => ({
   })),
   "areaServed": [
     { "@type": "Country", "name": "India" },
+    ...INDIA_HUBS.map(name => ({ "@type": "City", "name": `${name}, India` })),
     ...EXPORT_MARKETS.map(name => ({ "@type": "Country", "name": name }))
   ],
   "hasCredential": SITE_CONFIG.stats.certifications.map(c => ({
@@ -111,7 +119,10 @@ export const localBusinessSchema = () => ({
     "closes": "18:00"
   },
   "priceRange": "₹₹",
-  "areaServed": "Worldwide"
+  "areaServed": [
+    { "@type": "Country", "name": "India" },
+    ...INDIA_HUBS.map(name => ({ "@type": "City", "name": `${name}, India` }))
+  ]
 });
 
 export const faqSchema = (faqs: { q: string; a: string }[]) => ({

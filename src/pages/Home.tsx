@@ -159,10 +159,10 @@ const Home = () => {
   return (
     <div className="home-page">
       <SEOHead
-        title="ADBPack | Custom Packaging Manufacturer & Exporter India"
-        description="ISO 9001:2015 custom packaging manufacturer & exporter in New Delhi. Mono cartons, rigid boxes, corrugated shippers, pouches & labels. Free 24h quote."
+        title="ADBPack | Custom Packaging Manufacturer in India (Chandigarh & Delhi NCR)"
+        description="ISO 9001:2015, GeM & MSME custom packaging manufacturer in India (50,000 sq.ft Chandigarh plant, New Delhi office). Pan-India GST dispatch for mono cartons, rigid boxes, corrugated mailers, pouches, blisters & aluminum canisters. Call +91 97114 92120."
         canonicalPath="/"
-        keywords="custom packaging manufacturer India, packaging exporter India, packaging supplier from India, mono carton manufacturer, rigid box manufacturer, corrugated box manufacturer, pharmaceutical packaging India, cosmetic packaging manufacturer, private label packaging, packaging company Delhi"
+        keywords="custom packaging manufacturer India, mono carton manufacturer India, rigid box manufacturer India, packaging manufacturer Chandigarh, packaging company Delhi NCR, pharma packaging Baddi Haridwar, corrugated box manufacturer India, aluminum canister box India, wholesale packaging supplier India, GeM packaging manufacturer"
         schema={[organizationSchema(), websiteSchema(), localBusinessSchema(), faqSchema(faqs)]}
       />
       {/* 1. Unified Hero Section */}
@@ -190,10 +190,10 @@ const Home = () => {
               <span>ISO 9001:2015 Certified Company</span>
             </div>
             <h1>
-              <span className="sr-only">ADBPack: Custom Packaging Manufacturer &amp; Exporter from India. </span>
+              <span className="sr-only">ADBPack: ISO 9001:2015 Custom Packaging Manufacturer in India (Chandigarh Plant &amp; New Delhi Office). </span>
               SMART PACKAGING.<br />STRONGER FUTURE.
             </h1>
-            <p>ISO-certified custom packaging manufacturer &amp; exporter from India. Mono cartons, rigid boxes, corrugated boxes, pouches, blisters &amp; labels for brands across India, the Middle East, Africa, Europe &amp; North America.</p>
+            <p>ISO 9001:2015, GeM &amp; MSME certified custom packaging manufacturer in India (50,000 sq.ft Chandigarh plant, New Delhi sales office). Factory-direct mono cartons, luxury rigid boxes, corrugated mailers, barrier pouches, blisters, roll labels &amp; aluminum canisters delivered pan-India and up to Indian ports.</p>
             <div className="hero-actions">
               <Link to="/quote" className="btn btn-primary hero-btn">
                 REQUEST A QUOTE <ChevronRight size={18} style={{ marginLeft: '4px' }} />
@@ -503,6 +503,30 @@ const Home = () => {
                 <Link to="/contact" className="faq-cta-link">Talk to our packaging expert &rarr;</Link>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 10.5 Pan-India Factory-Direct Supply Network (India SEO & GEO Hub) */}
+      <section className="section" style={{ backgroundColor: 'var(--surface-1)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', maxWidth: '780px', margin: '0 auto 32px' }}>
+            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--primary-color)', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+              Pan-India B2B Supply Network • GST Billing • GeM &amp; MSME Registered
+            </span>
+            <h2 style={{ marginTop: '8px', marginBottom: '10px' }}>Factory-Direct Packaging Across Every Major Indian Industrial Hub</h2>
+            <p style={{ color: 'var(--text-light)', lineHeight: 1.65 }}>
+              Manufactured at our 50,000 sq.ft automated plant in <strong>Chandigarh</strong> with sales support from <strong>New Delhi</strong>—dispatched nationwide across all 28 states with rapid transit, free 24-hour dieline checks, and direct factory quotes on call or WhatsApp at <strong>+91 97114 92120</strong>.
+            </p>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '12px' }}>
+            <Link to="/locations/packaging-manufacturer-chandigarh-punjab" className="btn btn-secondary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>Chandigarh &amp; Punjab (Plant Hub) →</Link>
+            <Link to="/locations/packaging-manufacturer-delhi-ncr" className="btn btn-secondary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>Delhi NCR (Noida &amp; Gurugram) →</Link>
+            <Link to="/locations/pharma-packaging-manufacturer-baddi-haridwar" className="btn btn-secondary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>Baddi &amp; Haridwar Pharma →</Link>
+            <Link to="/locations/packaging-manufacturer-mumbai-pune-maharashtra" className="btn btn-secondary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>Mumbai &amp; Pune →</Link>
+            <Link to="/locations/packaging-manufacturer-ahmedabad-gujarat" className="btn btn-secondary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>Ahmedabad &amp; Gujarat →</Link>
+            <Link to="/locations/packaging-manufacturer-bengaluru-hyderabad-south-india" className="btn btn-secondary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>Bengaluru, Hyderabad &amp; Chennai →</Link>
+            <Link to="/locations/pan-india-custom-packaging-manufacturer" className="btn btn-primary" style={{ padding: '10px 18px', fontSize: '0.9rem' }}>All-India Wholesale Hub →</Link>
           </div>
         </div>
       </section>

@@ -310,6 +310,68 @@ const ProductDetails = () => {
           </div>
         </div>
 
+        {/* Pan-India Factory-Direct Supply & Instant B2B Quote Box (India SEO + CRO) */}
+        <div
+          className="india-supply-box"
+          style={{
+            marginTop: '56px',
+            padding: '32px',
+            backgroundColor: 'var(--surface-1)',
+            borderRadius: 'var(--radius-lg)',
+            border: '1px solid var(--border-color)'
+          }}
+        >
+          <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--primary-color)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+            Pan-India Factory-Direct Supply • ISO 9001:2015 • GeM &amp; MSME Registered
+          </span>
+          <h2 style={{ marginTop: '6px', marginBottom: '12px', fontSize: '1.6rem' }}>
+            Order Bulk {product.title} Across India — Direct from Our Chandigarh Plant
+          </h2>
+          <p style={{ color: 'var(--text-light)', lineHeight: 1.7, marginBottom: '18px' }}>
+            ADBPack manufactures custom {product.title.toLowerCase()} at our <strong>50,000 sq.ft automated plant in Chandigarh</strong> (sales office in New Delhi) with GST-invoiced pan-India dispatch to <strong>Chandigarh Tricity, Baddi, Haridwar, Delhi NCR, Mumbai, Pune, Ahmedabad, Surat, Hyderabad, Bengaluru, Chennai, Kolkata, and Jaipur</strong>. Pricing is customized based on dimensions, board/material specs, finishes, and order volume—call or WhatsApp our factory desk for a written quote within 2–4 business hours.
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '20px' }}>
+            <a
+              href={`tel:${SITE_CONFIG.contact.phones[0].e164}`}
+              className="btn btn-primary"
+            >
+              Call {SITE_CONFIG.contact.phones[0].display} for Factory Quote
+            </a>
+            <a
+              href={`https://wa.me/${SITE_CONFIG.contact.whatsapp}?text=${encodeURIComponent(
+                `Hi ADBPack, I need a pan-India bulk quotation for ${product.title} (MOQ: ${product.specifications.MOQ || 'Bulk'}). Please share GST pricing and lead time.`
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-secondary"
+            >
+              WhatsApp Instant Quote
+            </a>
+            <Link
+              to={`/quote?product=${encodeURIComponent(product.title)}`}
+              className="btn btn-outline"
+            >
+              Get Free 24h Dieline Check
+            </Link>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center', fontSize: '0.86rem' }}>
+            <strong style={{ color: 'var(--text-color)' }}>Major Indian Supply Hubs:</strong>
+            <Link to="/locations/packaging-manufacturer-chandigarh-punjab" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>Chandigarh &amp; Punjab</Link>
+            <span>•</span>
+            <Link to="/locations/packaging-manufacturer-delhi-ncr" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>Delhi NCR</Link>
+            <span>•</span>
+            <Link to="/locations/pharma-packaging-manufacturer-baddi-haridwar" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>Baddi &amp; Haridwar</Link>
+            <span>•</span>
+            <Link to="/locations/packaging-manufacturer-mumbai-pune-maharashtra" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>Mumbai &amp; Pune</Link>
+            <span>•</span>
+            <Link to="/locations/packaging-manufacturer-ahmedabad-gujarat" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>Ahmedabad &amp; Gujarat</Link>
+            <span>•</span>
+            <Link to="/locations/packaging-manufacturer-bengaluru-hyderabad-south-india" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>Bengaluru, Hyderabad &amp; Chennai</Link>
+            <span>•</span>
+            <Link to="/locations/pan-india-custom-packaging-manufacturer" style={{ textDecoration: 'underline', color: 'var(--primary-color)' }}>All-India Wholesale Hub</Link>
+          </div>
+        </div>
+
         {/* Product-specific FAQs for B2B buyers & AI answer engines */}
         {seo.faqs && seo.faqs.length > 0 && (
           <div className="product-faqs-section" style={{ marginTop: '60px', padding: '40px', backgroundColor: 'var(--surface-1)', borderRadius: 'var(--radius-lg)', border: '1px solid var(--border-color)' }}>

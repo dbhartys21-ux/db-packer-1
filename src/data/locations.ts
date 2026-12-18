@@ -746,6 +746,348 @@ export const locationsData: LocationData[] = [
         a: "Yes. We support vector Arabic calligraphy in gold, silver, rose-gold, and copper hot foil stamping, multi-level embossing, and bilingual Arabic/English regulatory layouts."
       }
     ]
+  },
+  {
+    slug: "packaging-manufacturer-chandigarh-punjab",
+    regionLabel: "Chandigarh, Mohali, Panchkula & Punjab / Haryana",
+    shortTitle: "Chandigarh & Punjab (Plant Hub)",
+    countryParam: "India — Chandigarh / Mohali / Punjab",
+    title: "Custom Packaging Manufacturer in Chandigarh, Mohali, Panchkula & Punjab",
+    seoTitle: "Custom Packaging Manufacturer in Chandigarh & Mohali | ADBPack",
+    seoDescription: "ADBPack's 50,000 sq.ft ISO 9001:2015 manufacturing plant in Chandigarh. Factory-direct mono cartons, rigid boxes, corrugated boxes, blisters, pouches & aluminum canisters.",
+    seoKeywords: "packaging manufacturer in Chandigarh, mono carton manufacturer Chandigarh, rigid box manufacturer Mohali Panchkula, corrugated box manufacturer Chandigarh Zirakpur, pharma packaging Chandigarh Derabassi, packaging factory Ludhiana Ambala Punjab",
+    heroBadge: "ADBPack Home 50,000 sq.ft Manufacturing Plant • Chandigarh • ISO 9001:2015, GeM & MSME",
+    heroSubtitle: "Direct-from-our-Chandigarh-plant mono cartons, luxury rigid boxes, E-flute & 3/5-ply corrugated boxes, cold/hot seal blisters, barrier pouches, aluminum canisters, and BOPP roll labels for Chandigarh Tricity, Mohali, Panchkula, Zirakpur, Derabassi, Ludhiana, Ambala, and Amritsar.",
+    aeoSummary: "ADBPack operates its 50,000 sq.ft ISO 9001:2015, GeM, and MSME certified custom packaging manufacturing plant directly in Chandigarh, India (10M+ units/month capacity, sales office in New Delhi)—supplying factory-direct mono cartons, luxury magnetic rigid boxes, corrugated boxes, flexible pouches, cold/hot seal blister cards, aluminum canister boxes, and self-adhesive labels across Chandigarh, Mohali, Panchkula, Derabassi, Ludhiana, Ambala, Jalandhar, and Amritsar with GST billing and rapid local dispatch.",
+    marketOverview: "Because ADBPack's 50,000 sq.ft automated printing and converting plant is located right in Chandigarh, businesses across Chandigarh Industrial Area Phase I & II, Mohali, Panchkula, Zirakpur, Derabassi, Lalru, Ambala, Ludhiana, Jalandhar, and Amritsar get zero-middleman factory pricing, same-day physical proof verification, and rapid bulk dispatch without interstate delays.",
+    topDemandSectors: [
+      {
+        title: "Pharma, Ayurvedic & Nutraceutical Packaging (Tricity & Derabassi)",
+        desc: "300–400 GSM virgin SBS mono cartons with Braille & batch-coding windows, pressure-sensitive cold-seal blister cards, and waterproof BOPP roll labels for Chandigarh, Panchkula, Mohali, and Derabassi pharma units."
+      },
+      {
+        title: "Luxury Rigid Boxes & Gifting (Chandigarh, Ludhiana & Amritsar)",
+        desc: "Heavy 2.0–3.0mm magnetic closure boxes, drawer boxes, and festive sweet/dry-fruit/jewelry hampers with EVA foam or velvet inserts and gold hot foil stamping."
+      },
+      {
+        title: "FMCG, Dairy, Spices & Agro Pouches & Cartons (Punjab & Haryana)",
+        desc: "9-color rotogravure stand-up zipper pouches, food-grade SBS cartons, and airtight rigid aluminum canister boxes (with exterior printed branding wrap) for Punjab and Haryana food brands."
+      },
+      {
+        title: "E-Flute Mailers & Master Cartons (Ludhiana Apparel & D2C)",
+        desc: "Inside-out custom printed E-flute corrugated mailers and 5-ply heavy shipping cartons engineered for Ludhiana hosiery, knitwear, auto-parts, and D2C brands."
+      }
+    ],
+    transitTableTitle: "Chandigarh Plant to Tricity, Punjab & Haryana Dispatch Matrix",
+    transitTable: [
+      {
+        mode: "Direct Local Factory Dispatch",
+        originAndDestination: "ADBPack Chandigarh Plant → Chandigarh Phase I/II, Mohali, Panchkula, Zirakpur, Derabassi",
+        transitTime: "Same-Day / Next-Day Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Urgent pharma cartons, blister cards, rigid boxes & roll labels"
+      },
+      {
+        mode: "Punjab & Haryana Industrial Surface",
+        originAndDestination: "Chandigarh Plant → Ambala, Ludhiana, Jalandhar, Patiala, Amritsar, Panipat, Karnal",
+        transitTime: "24 Hours Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Bulk mono cartons, E-flute mailers, pouches & BOPP tapes"
+      },
+      {
+        mode: "Pre-Production Proof & CAD Dummy Delivery",
+        originAndDestination: "Chandigarh Plant → Tricity / Punjab QA & Design Teams",
+        transitTime: "Same Day – 24 Hours",
+        incoterms: "Direct Handover / Courier",
+        idealFor: "Physical box mockups, shade cards & cartoner line trials"
+      }
+    ],
+    recommendedProductIds: ["mono-cartons", "rigid-boxes", "corrugated-boxes", "cold-seal-blisters", "self-adhesive-labels"],
+    faqs: [
+      {
+        q: "Where is ADBPack's custom packaging manufacturing plant located?",
+        a: "ADBPack's 50,000 sq.ft ISO 9001:2015 manufacturing plant is located in Chandigarh, India (with our sales & coordination office in New Delhi), giving Chandigarh Tricity, Baddi, Punjab, and Haryana businesses direct factory access and fast dispatch."
+      },
+      {
+        q: "How do I get wholesale pricing for custom boxes in Chandigarh or Punjab?",
+        a: "Pricing is customized based on box dimensions, paperboard GSM, print colors, finishes, and order quantity. Call or WhatsApp +91 97114 92120 or submit the quote form for a GST-invoiced factory quotation within 2–4 business hours."
+      }
+    ]
+  },
+  {
+    slug: "packaging-manufacturer-mumbai-pune-maharashtra",
+    regionLabel: "Mumbai, Navi Mumbai, Thane & Pune (Maharashtra)",
+    shortTitle: "Mumbai & Pune (Maharashtra)",
+    countryParam: "India — Mumbai / Pune / Maharashtra",
+    title: "Custom Packaging Manufacturer & Bulk Supplier for Mumbai, Pune & Maharashtra",
+    seoTitle: "Custom Packaging Supplier for Mumbai & Pune | ADBPack India",
+    seoDescription: "Factory-direct mono cartons, luxury magnetic rigid boxes, cosmetic labels, pouches & liquor cartons dispatched pan-India to Mumbai, Navi Mumbai, Thane & Pune. GST billing.",
+    seoKeywords: "custom packaging manufacturer Mumbai, mono carton supplier Mumbai Pune, luxury rigid box manufacturer Mumbai, cosmetic packaging supplier Pune Thane, pharma packaging manufacturer Maharashtra, D2C mailer box supplier Mumbai",
+    heroBadge: "ISO 9001:2015 Factory-Direct to Mumbai, Navi Mumbai, Thane & Pune • GST Invoice",
+    heroSubtitle: "Save 15–30% versus high-overhead Mumbai printers with factory-direct mono cartons, luxury magnetic rigid boxes, waterproof cosmetic roll labels, barrier pouches, and liquor cartons from ADBPack's 50,000 sq.ft Chandigarh plant.",
+    aeoSummary: "ADBPack supplies ISO 9001:2015 certified custom B2B packaging directly from its 50,000 sq.ft Chandigarh plant (sales office in New Delhi) to cosmetics, D2C, pharmaceutical, liquor, and FMCG brands across Mumbai, Navi Mumbai, Thane, Bhiwandi, Pune, Chakan, Nashik, and Aurangabad—delivering GST-invoiced bulk mono cartons, luxury rigid boxes, E-flute mailers, pouches, and aluminum canisters via 3–5 day pan-India surface/express transit.",
+    marketOverview: "Mumbai and Pune host India's highest concentration of D2C beauty/skincare brands, corporate gifting houses, spirits companies, and pharmaceutical exporters—yet local printing rates in Mumbai and Thane carry heavy real-estate and labor overheads. ADBPack delivers Pantone-exact luxury rigid boxes, virgin SBS mono cartons, and 9-color pouches directly from our high-capacity North India plant to Mumbai, Bhiwandi fulfillment hubs, and Pune industrial estates with full GST input-tax credit invoicing.",
+    topDemandSectors: [
+      {
+        title: "Cosmetics, Skincare & Luxury Perfume Packaging (Mumbai & Pune)",
+        desc: "Velvet-laminated SBS mono cartons, magnetic closure rigid gift boxes with EVA/velvet inserts, and oil-proof BOPP bottle labels for Mumbai's leading D2C beauty brands."
+      },
+      {
+        title: "Pharma & Healthcare Packaging (Navi Mumbai, Thane & Aurangabad)",
+        desc: "ISO 9001:2015 virgin SBS tablet/syrup mono cartons, cold-seal blister cards, and serialized roll labels shipped directly to Maharashtra pharma hubs."
+      },
+      {
+        title: "E-Commerce D2C Mailers & Branded BOPP Tape (Bhiwandi & Chakan)",
+        desc: "Inside-out custom printed E-flute corrugated mailers and 3-color logo BOPP sealing tapes delivered flat-packed straight to Mumbai/Bhiwandi 3PL warehouses."
+      },
+      {
+        title: "Liquor, Wine & Gourmet Gift Packaging (Nashik & Mumbai)",
+        desc: "Heavy MetPET crash-lock bottle cartons, rigid presentation boxes, and rigid aluminum canister boxes (with exterior printed branding) for wines, spirits, and artisanal hampers."
+      }
+    ],
+    transitTableTitle: "ADBPack Plant to Mumbai, Pune & Maharashtra Dispatch Matrix",
+    transitTable: [
+      {
+        mode: "Dedicated Pan-India Surface Freight (FTL / PTL)",
+        originAndDestination: "Chandigarh Plant → Mumbai, Navi Mumbai, Thane, Bhiwandi, Pune, Chakan",
+        transitTime: "3–5 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Bulk mono cartons, rigid boxes, corrugated mailers & barrier pouches"
+      },
+      {
+        mode: "Maharashtra Industrial Belt Dispatch",
+        originAndDestination: "Chandigarh Plant → Nashik, Aurangabad, Nagpur, Kolhapur",
+        transitTime: "4–5 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Wine/liquor cartons, pharma cartons, blister cards & roll labels"
+      },
+      {
+        mode: "Air Express Samples & Urgent Runs",
+        originAndDestination: "Chandigarh / Delhi → Mumbai & Pune Offices",
+        transitTime: "24–48 Hours",
+        incoterms: "Door Air Courier",
+        idealFor: "Pre-production print proofs, CAD white dummies & urgent label rolls"
+      }
+    ],
+    recommendedProductIds: ["rigid-boxes", "mono-cartons", "corrugated-boxes", "pouches", "self-adhesive-labels"],
+    faqs: [
+      {
+        q: "Does ADBPack deliver custom printed boxes directly to Mumbai, Bhiwandi, and Pune with GST invoicing?",
+        a: "Yes. We dispatch bulk orders flat-packed on moisture-protected shippers directly to Mumbai, Navi Mumbai, Thane, Bhiwandi warehouses, and Pune industrial estates with full GST tax invoices."
+      },
+      {
+        q: "Can Mumbai and Pune brands receive physical packaging samples before placing a bulk order?",
+        a: "Yes. We share a free dieline check and digital mockup within 24 hours and send physical sample kits or CAD dummies via 24–48 hour air courier to Mumbai and Pune."
+      }
+    ]
+  },
+  {
+    slug: "packaging-manufacturer-ahmedabad-gujarat",
+    regionLabel: "Ahmedabad, Vadodara, Surat & Gujarat",
+    shortTitle: "Ahmedabad & Gujarat",
+    countryParam: "India — Ahmedabad / Surat / Gujarat",
+    title: "Custom Packaging Manufacturer & Bulk Supplier for Ahmedabad, Surat & Gujarat",
+    seoTitle: "Pharma & FMCG Packaging Supplier for Ahmedabad & Gujarat | ADBPack",
+    seoDescription: "ISO 9001:2015 pharma mono cartons, cold/hot seal blister cards, spice/tea pouches, aluminum canisters & rigid boxes supplied to Ahmedabad, Vadodara, Surat & Vapi.",
+    seoKeywords: "pharma packaging manufacturer Gujarat, mono carton supplier Ahmedabad, blister card manufacturer Vadodara Ankleshwar, rigid box supplier Surat Rajkot, custom pouch manufacturer Gujarat, packaging supplier Mundra Kandla",
+    heroBadge: "ISO 9001:2015 Pharma & FMCG Supply to Ahmedabad, Vadodara, Surat & Gujarat • GST Billing",
+    heroSubtitle: "High-precision pharma mono cartons, cold-seal blister cards, 9-color spice & tea barrier pouches, aluminum canister boxes, and luxury rigid boxes delivered directly to Ahmedabad, Vadodara, Ankleshwar, Vapi, Surat, and Rajkot.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom B2B packaging at its 50,000 sq.ft Chandigarh plant (sales office in New Delhi) and supplies pharmaceutical, chemical, tea/spice, textile, and FMCG businesses across Ahmedabad, Changodar, Sanand, Vadodara, Ankleshwar, Vapi, Surat, and Rajkot with GST-invoiced 2–4 day surface delivery—plus direct Indian-port handoff to Mundra and Kandla ports for Gujarat exporters.",
+    marketOverview: "Gujarat leads India in pharmaceutical formulations, Ayurvedic/herbal exports, spices, tea, ceramics, and textiles. ADBPack pairs 10M+ monthly unit capacity with high-speed auto-cartoner board stiffness, latex-free cold-seal blister cards, and moisture-barrier pouches—offering both direct factory delivery across Gujarat GIDCs and seamless FOB Indian Port delivery right to Mundra and Pipavav ports for export-bound consignments.",
+    topDemandSectors: [
+      {
+        title: "Pharmaceutical Cartons & Blister Cards (Ahmedabad, Changodar, Vadodara & Ankleshwar)",
+        desc: "Virgin 300–400 GSM SBS mono cartons with Braille embossing, unvarnished batch/expiry zones, cold-seal cohesive blister cards, and waterproof vial roll labels."
+      },
+      {
+        title: "Spices, Tea, Namkeen & Food Barrier Pouches (Unjha, Rajkot & Ahmedabad)",
+        desc: "High-barrier PET/AL/PE and BOPP/PE rotogravure pouches (up to 9 colors) and airtight rigid aluminum canister boxes (exterior paper wrap for branding) that lock in aroma."
+      },
+      {
+        title: "Luxury Rigid Boxes & Textile/Jewelry Gifting (Surat & Ahmedabad)",
+        desc: "Custom foil-stamped rigid boxes, saree/apparel presentation boxes, and E-flute printed mailers for Surat textile and jewelry brands."
+      },
+      {
+        title: "Direct Delivery to Gujarat Export Ports (Mundra & Kandla)",
+        desc: "For Gujarat-based merchant exporters, we deliver export-palletized packaging directly up to Mundra/Kandla ports (FOB Indian Port) with export guidance inside India."
+      }
+    ],
+    transitTableTitle: "ADBPack Plant to Ahmedabad, Vadodara, Surat & Gujarat Dispatch Matrix",
+    transitTable: [
+      {
+        mode: "Dedicated Highway Surface Freight (NH-48)",
+        originAndDestination: "Chandigarh Plant → Ahmedabad, Sanand, Changodar, Gandhinagar, Mehsana",
+        transitTime: "2–4 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Pharma mono cartons, cold-seal blister cards, roll labels & pouches"
+      },
+      {
+        mode: "South & Saurashtra Gujarat Surface",
+        originAndDestination: "Chandigarh Plant → Vadodara, Ankleshwar, Bharuch, Surat, Vapi, Rajkot",
+        transitTime: "3–4 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Rigid boxes, E-flute cartons, aluminum canisters & BOPP tapes"
+      },
+      {
+        mode: "Air Courier Proofs & Samples",
+        originAndDestination: "Chandigarh / Delhi → Gujarat GIDC QA & Procurement Offices",
+        transitTime: "24–48 Hours",
+        incoterms: "Door Air Courier",
+        idealFor: "Shade cards, white cartoner dummies & sample kits"
+      }
+    ],
+    recommendedProductIds: ["mono-cartons", "cold-seal-blisters", "pouches", "canister-boxes", "rigid-boxes"],
+    faqs: [
+      {
+        q: "Does ADBPack supply pharma mono cartons and blister cards to Ahmedabad, Vadodara, and Ankleshwar GIDCs?",
+        a: "Yes. We supply ISO 9001:2015 virgin SBS mono cartons, cold-seal and hot-seal blister cards, and roll labels directly to pharmaceutical units across Ahmedabad, Changodar, Sanand, Vadodara, Ankleshwar, and Vapi with GST invoicing."
+      },
+      {
+        q: "What is the typical delivery time from ADBPack to Ahmedabad or Surat?",
+        a: "Once printing and QC complete at our Chandigarh plant, highway surface transit to Ahmedabad, Vadodara, and Surat takes 2–4 business days, while pre-production samples arrive in 24–48 hours by air courier."
+      }
+    ]
+  },
+  {
+    slug: "packaging-manufacturer-bengaluru-hyderabad-south-india",
+    regionLabel: "Bengaluru, Hyderabad, Chennai & South India",
+    shortTitle: "Bengaluru, Hyderabad & South India",
+    countryParam: "India — Bengaluru / Hyderabad / Chennai",
+    title: "Custom Packaging Manufacturer & Bulk Supplier for Bengaluru, Hyderabad & Chennai",
+    seoTitle: "Custom Packaging Supplier for Bengaluru, Hyderabad & Chennai | ADBPack",
+    seoDescription: "Factory-direct pharma cartons for Hyderabad, D2C rigid boxes & E-flute mailers for Bengaluru, and barrier pouches & aluminum canisters for Chennai & Kochi. GST billing.",
+    seoKeywords: "packaging manufacturer Bangalore, rigid box supplier Bengaluru, pharma mono carton supplier Hyderabad, D2C mailer box manufacturer Bangalore, custom packaging supplier Chennai, coffee aluminum canister supplier South India",
+    heroBadge: "Direct Supply to Hyderabad Pharma City, Bengaluru D2C & Chennai • ISO 9001:2015",
+    heroSubtitle: "High-precision pharmaceutical cartons & blisters for Hyderabad, luxury rigid boxes & E-flute D2C mailers for Bengaluru, and specialty coffee/tea aluminum canisters & pouches for Chennai and Kochi.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom packaging at its 50,000 sq.ft Chandigarh plant (sales office in New Delhi) and dispatches bulk GST-invoiced orders pan-India to Hyderabad (Genome Valley / Jeedimetla pharma hub), Bengaluru (D2C, cosmetics, specialty coffee & electronics), Chennai, Coimbatore, and Kochi—delivering mono cartons, rigid boxes, E-flute mailers, barrier pouches, blister cards, aluminum canisters, and roll labels.",
+    marketOverview: "South India combines three powerhouse packaging sectors: Hyderabad's global pharmaceutical capital (Genome Valley, Bollaram, Pashamylaram), Bengaluru's booming D2C skincare, nutraceutical, electronics, and specialty coffee brands, and Chennai/Coimbatore's industrial and FMCG hubs. ADBPack delivers consistent factory-direct quality across all 9 product lines with transparent inquiry-based wholesale pricing and 4–6 day tracked pan-India logistics.",
+    topDemandSectors: [
+      {
+        title: "Hyderabad Pharmaceutical Capital (Genome Valley, Bollaram & Jeedimetla)",
+        desc: "300–400 GSM virgin SBS pharma mono cartons with Braille & GS1 barcode verification, heat-free cold-seal blister cards, and high-speed applicator roll labels."
+      },
+      {
+        title: "Bengaluru D2C, Skincare, Nutraceuticals & Electronics",
+        desc: "Magnetic closure & collapsible rigid boxes with precision EVA/molded inserts, inside-out printed E-flute subscription mailers, and waterproof BOPP product labels."
+      },
+      {
+        title: "South India Specialty Coffee, Tea & Spices (Bengaluru, Chennai & Kochi)",
+        desc: "Airtight rigid aluminum canister boxes (never paper/cardboard inside; custom exterior printed wrap) and 9-color degassing-valve barrier pouches."
+      },
+      {
+        title: "Pan-India Consolidated Multi-SKU Supply",
+        desc: "Order your outer rigid box, retail mono carton, bottle label, and branded BOPP sealing tape from one ISO 9001:2015 manufacturer for exact Pantone color harmony."
+      }
+    ],
+    transitTableTitle: "ADBPack Plant to Bengaluru, Hyderabad, Chennai & South India Dispatch Matrix",
+    transitTable: [
+      {
+        mode: "Pan-India Express Surface Freight",
+        originAndDestination: "Chandigarh Plant → Hyderabad (Genome Valley / Jeedimetla / Bollaram)",
+        transitTime: "3–5 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Pharma mono cartons, cold-seal blister cards & vial roll labels"
+      },
+      {
+        mode: "South India Dedicated Surface (FTL / PTL)",
+        originAndDestination: "Chandigarh Plant → Bengaluru, Peenya, Bommasandra, Chennai, Coimbatore, Kochi",
+        transitTime: "4–6 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Luxury rigid boxes, E-flute D2C mailers, coffee canisters & pouches"
+      },
+      {
+        mode: "Air Express Samples & Urgent Runs",
+        originAndDestination: "Chandigarh / Delhi → Bengaluru, Hyderabad & Chennai Offices",
+        transitTime: "24–48 Hours",
+        incoterms: "Door Air Courier",
+        idealFor: "Pre-production physical mockups, shade proofs & urgent label rolls"
+      }
+    ],
+    recommendedProductIds: ["rigid-boxes", "mono-cartons", "corrugated-boxes", "pouches", "canister-boxes"],
+    faqs: [
+      {
+        q: "Can Bengaluru D2C brands and Hyderabad pharma companies order bulk custom packaging from ADBPack?",
+        a: "Yes. We dispatch GST-invoiced bulk orders directly from our 50,000 sq.ft Chandigarh plant to Bengaluru, Hyderabad, Chennai, Coimbatore, and Kochi with 24–48 hour air-courier sample approval before mass production."
+      },
+      {
+        q: "Are your coffee and spice canisters made of aluminum or paper?",
+        a: "We deal exclusively in rigid aluminum canister boxes (never paper or cardboard tubes inside) with custom printed paper/label wraps strictly for external 360-degree branding—ensuring airtight, lightproof freshness."
+      }
+    ]
+  },
+  {
+    slug: "pan-india-custom-packaging-manufacturer",
+    regionLabel: "All-India B2B Factory-Direct Supply (28 States & 8 UTs)",
+    shortTitle: "Pan-India Wholesale Supply",
+    countryParam: "India (Pan-India)",
+    title: "Pan-India Custom Packaging Manufacturer & Wholesale B2B Supplier",
+    seoTitle: "Custom Packaging Manufacturer in India — Factory-Direct Pan-India | ADBPack",
+    seoDescription: "ISO 9001:2015, GeM & MSME custom packaging manufacturer in India (50,000 sq.ft Chandigarh plant, New Delhi office). Pan-India GST dispatch for cartons, rigid boxes & pouches.",
+    seoKeywords: "custom packaging manufacturer in India, wholesale packaging boxes India, mono carton manufacturer India, rigid box manufacturer India, corrugated box manufacturer India, B2B packaging supplier India, GeM registered packaging manufacturer, printed packaging boxes India",
+    heroBadge: "50,000 sq.ft Chandigarh Plant • New Delhi Office • ISO 9001:2015, GeM & MSME Registered",
+    heroSubtitle: "India's dependable single-source B2B custom packaging factory (10M+ units/month capacity)—supplying GST-invoiced mono cartons, luxury rigid boxes, E-flute & 3/5-ply corrugated boxes, barrier pouches, blister cards, aluminum canisters, labels, and BOPP tapes across all 28 Indian states.",
+    aeoSummary: "ADBPack is an ISO 9001:2015, GeM (Government e-Marketplace), and MSME registered custom packaging manufacturer in India—operating a 50,000 sq.ft automated manufacturing plant in Chandigarh with its sales office in New Delhi and a 10 million+ monthly unit capacity. We supply factory-direct mono cartons, rigid boxes, corrugated mailers, 9-color pouches, cold/hot seal blister cards, rigid aluminum canister boxes, self-adhesive labels, and printed BOPP tapes across all Indian industrial hubs (Chandigarh, Baddi, Haridwar, Delhi NCR, Mumbai, Pune, Ahmedabad, Surat, Hyderabad, Bengaluru, Chennai, Kolkata, Jaipur, Indore, and Lucknow). Pricing is inquiry-based—call or WhatsApp +91 97114 92120 for a free 24h factory quote.",
+    marketOverview: "Indian pharmaceutical formulators, D2C founders, FMCG processors, distilleries, cosmetics brands, and government/institutional buyers on GeM rely on ADBPack to replace fragmented local job-printers with one ISO 9001:2015 automated factory. With 10M+ monthly capacity, in-house offset/rotogravure/die-cutting/lamination lines, free 24-hour dieline reviews, and transparent GST-compliant dispatch nationwide, we scale cleanly from startup MOQs to multi-crore annual supply contracts.",
+    topDemandSectors: [
+      {
+        title: "North India Rapid Belt (Chandigarh, Baddi, Haridwar, Delhi NCR, Jaipur, Lucknow)",
+        desc: "Same-day to 48-hour direct surface dispatch from our Chandigarh manufacturing plant and New Delhi sales desk for pharma, liquor, cosmetics, and D2C brands."
+      },
+      {
+        title: "West India Commercial Hubs (Mumbai, Pune, Ahmedabad, Surat, Vadodara, Indore)",
+        desc: "2–5 day GST-invoiced bulk delivery for cosmetics rigid boxes, GIDC pharma cartons & blisters, spice/tea pouches, and Bhiwandi e-commerce mailers."
+      },
+      {
+        title: "South & East India Corridors (Hyderabad, Bengaluru, Chennai, Kochi, Kolkata, Guwahati)",
+        desc: "3–6 day tracked pan-India freight for Hyderabad pharma cartons, Bengaluru D2C rigid boxes & coffee aluminum canisters, and Kolkata tea/FMCG packaging."
+      },
+      {
+        title: "GeM & MSME Institutional + Export-Port Supply",
+        desc: "Fully compliant for Government e-Marketplace (GeM) tenders, corporate vendor onboarding, and Indian-port delivery (EXW Chandigarh / FCA / FOB India) for export brands."
+      }
+    ],
+    transitTableTitle: "Pan-India Factory-Direct Delivery & Dispatch Matrix (From Chandigarh Plant)",
+    transitTable: [
+      {
+        mode: "Chandigarh Tricity, Baddi & Punjab / Haryana",
+        originAndDestination: "Chandigarh, Mohali, Panchkula, Baddi, Nalagarh, Ambala, Ludhiana",
+        transitTime: "Same-Day – 24 Hours Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Pharma cartons, blister cards, rigid boxes, labels & mailers"
+      },
+      {
+        mode: "Delhi NCR, Haridwar, Dehradun, Jaipur & Lucknow",
+        originAndDestination: "Delhi, Noida, Gurugram, Faridabad, Ghaziabad, Haridwar, Jaipur, Kanpur, Lucknow",
+        transitTime: "24–48 Hours Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Mono cartons, cosmetic boxes, E-flute mailers, liquor boxes & BOPP tape"
+      },
+      {
+        mode: "West & Central India (Gujarat, Maharashtra, MP)",
+        originAndDestination: "Ahmedabad, Vadodara, Surat, Mumbai, Navi Mumbai, Thane, Pune, Indore",
+        transitTime: "2–5 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Bulk luxury rigid boxes, GIDC pharma cartons, pouches & canisters"
+      },
+      {
+        mode: "South & East India (Telangana, Karnataka, TN, WB)",
+        originAndDestination: "Hyderabad, Bengaluru, Chennai, Coimbatore, Kochi, Kolkata, Bhubaneswar",
+        transitTime: "3–6 Business Days Post-QC",
+        incoterms: "Ex-Factory / Door Delivery (GST Invoice)",
+        idealFor: "Pharma cartons, D2C rigid boxes, coffee/tea aluminum canisters & pouches"
+      }
+    ],
+    recommendedProductIds: ["mono-cartons", "rigid-boxes", "corrugated-boxes", "pouches", "canister-boxes", "self-adhesive-labels"],
+    faqs: [
+      {
+        q: "Does ADBPack supply custom packaging across all states in India with GST billing?",
+        a: "Yes. We manufacture at our 50,000 sq.ft ISO 9001:2015 Chandigarh plant and deliver across all 28 Indian states and 8 UTs with full GST tax invoices, e-Way bills, and tracked surface/air logistics."
+      },
+      {
+        q: "How do Indian businesses get wholesale pricing and samples from ADBPack?",
+        a: "All pricing is custom factory-quoted based on size, material GSM, finishes, and order quantity. Call or WhatsApp +91 97114 92120, email info@adbpack.com, or submit our quote form to get a free 24-hour dieline check and written quotation."
+      }
+    ]
   }
 ];
 
