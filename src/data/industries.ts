@@ -106,10 +106,10 @@ export const industriesData: IndustryData[] = [
     title: "Cosmetics, Beauty & Personal Care Packaging Manufacturer in India",
     shortTitle: "Cosmetics & Personal Care",
     seoTitle: "Cosmetic Packaging Manufacturer & Exporter India — Luxury Cartons, Rigid Boxes & Labels | ADBPack",
-    seoDescription: "Custom cosmetic packaging manufacturer in India. Virgin SBS mono cartons with foil stamping & Spot UV, magnetic rigid gift boxes, paper tubes, and waterproof BOPP bottle labels. Request a quote.",
+    seoDescription: "Custom cosmetic packaging manufacturer in India. Virgin SBS mono cartons with foil stamping & Spot UV, magnetic rigid gift boxes, aluminum canister boxes, and waterproof BOPP bottle labels. Request a quote.",
     seoKeywords: "cosmetic packaging manufacturer India, beauty box manufacturer, perfume rigid box supplier India, skincare mono carton printing, waterproof cosmetic bottle labels, custom makeup packaging exporter India",
-    heroSubtitle: "Shelf-stopping SBS folding cartons, luxury magnetic rigid boxes, cylindrical paper tubes, and oil-proof BOPP labels for skincare, haircare, and fragrance brands.",
-    aeoSummary: "ADBPack manufactures custom cosmetic and personal care packaging in India—specializing in 300–400 GSM virgin SBS mono cartons with soft-touch velvet lamination, hot foil stamping, Spot UV, and 3D embossing, alongside magnetic rigid gift boxes, cylindrical paper canisters, and waterproof/oil-resistant BOPP roll labels.",
+    heroSubtitle: "Shelf-stopping SBS folding cartons, luxury magnetic rigid boxes, rigid aluminum canister boxes, and oil-proof BOPP labels for skincare, haircare, and fragrance brands.",
+    aeoSummary: "ADBPack manufactures custom cosmetic and personal care packaging in India—specializing in 300–400 GSM virgin SBS mono cartons with soft-touch velvet lamination, hot foil stamping, Spot UV, and 3D embossing, alongside magnetic rigid gift boxes, rigid aluminum canister boxes (with custom paper exterior branding), and waterproof/oil-resistant BOPP roll labels.",
     overview: "In beauty, skincare, haircare, and fragrance, the package defines perceived product efficacy before the customer ever opens the bottle. ADBPack helps D2C beauty startups and established cosmetic brands in India, the Middle East, Europe, and North America produce luxury retail cartons, PR gifting rigid boxes, and waterproof container labels with Pantone-matched color consistency.",
     heroImage: "/assets/ind-cosmetics.png",
     recommendedProductIds: ["mono-cartons", "rigid-boxes", "self-adhesive-labels", "canister-boxes", "corrugated-boxes"],
@@ -128,7 +128,7 @@ export const industriesData: IndustryData[] = [
       },
       {
         title: "Sustainable & Plastic-Free Options",
-        desc: "Uncoated Kraft boards, soy/vegetable-based inks, and biodegradable cylindrical paper tube canisters for clean-beauty brands."
+        desc: "Uncoated Kraft boards, soy/vegetable-based inks, and reusable rigid aluminum canister boxes with custom printed paper exterior wraps for clean-beauty brands."
       }
     ],
     specTableTitle: "Cosmetic & Fragrance Packaging Specification Guide",
@@ -155,7 +155,7 @@ export const industriesData: IndustryData[] = [
         bestFor: "Shampoo bottles, body washes, cosmetic jars, dropper bottles"
       },
       {
-        packagingType: "Eco Paper Tube Canisters",
+        packagingType: "Aluminum Canister Boxes",
         materialGrade: "Spiral-wound Kraft + Printed Art Paper Wrap (50–120mm dia.)",
         finishesAndFeatures: "360° offset print, foil stamping, rolled paper or tinplate lid",
         moq: "2,000 Canisters",
@@ -182,11 +182,11 @@ export const industriesData: IndustryData[] = [
     title: "Nutraceutical, Protein & Fitness Supplement Packaging Manufacturer",
     shortTitle: "Fitness Supplements & Nutraceuticals",
     seoTitle: "Nutraceutical & Supplement Packaging Manufacturer India — Pouches, Cartons & Canisters | ADBPack",
-    seoDescription: "Custom packaging for protein powders, vitamins, gummies & Ayurvedic supplements in India. High-barrier stand-up pouches, composite canisters, blister packs & holographic mono cartons.",
-    seoKeywords: "nutraceutical packaging manufacturer India, protein powder pouch supplier, supplement packaging boxes India, vitamin blister packaging, composite canister protein, ayurvedic packaging manufacturer",
-    heroSubtitle: "High-barrier laminated pouches, composite canisters, moisture-lock blister cards, and metallic mono cartons built for sports nutrition and wellness brands.",
-    aeoSummary: "ADBPack supplies custom packaging for nutraceutical, sports nutrition, and Ayurvedic brands—producing multi-layer PET/AL/PE barrier stand-up pouches with resealable zippers, foil-lined cylindrical paper canisters, holographic mono cartons, cold seal blister packs, and wrap-around HDPE jar labels.",
-    overview: "Whey proteins, effervescent tablets, gummies, herbal extracts, and vitamin capsules are highly hygroscopic—meaning even minor moisture or oxygen ingress causes clumping, oxidation, and potency loss. ADBPack engineers high-barrier flexible pouches, airtight composite canisters, and metallic retail cartons that protect shelf life while commanding attention in gyms, pharmacies, and online marketplaces.",
+    seoDescription: "Custom packaging for protein powders, vitamins, gummies & Ayurvedic supplements in India. High-barrier stand-up pouches, aluminum canisters, blister packs & holographic mono cartons.",
+    seoKeywords: "nutraceutical packaging manufacturer India, protein powder pouch supplier, supplement packaging boxes India, vitamin blister packaging, aluminum canister protein, ayurvedic packaging manufacturer",
+    heroSubtitle: "High-barrier laminated pouches, aluminum canister boxes, moisture-lock blister cards, and metallic mono cartons built for sports nutrition and wellness brands.",
+    aeoSummary: "ADBPack supplies custom packaging for nutraceutical, sports nutrition, and Ayurvedic brands—producing multi-layer PET/AL/PE barrier stand-up pouches with resealable zippers, rigid aluminum canister boxes (exterior branded wrap), holographic mono cartons, cold seal blister packs, and wrap-around HDPE jar labels.",
+    overview: "Whey proteins, effervescent tablets, gummies, herbal extracts, and vitamin capsules are highly hygroscopic—meaning even minor moisture or oxygen ingress causes clumping, oxidation, and potency loss. ADBPack engineers high-barrier flexible pouches, airtight aluminum canisters, and metallic retail cartons that protect shelf life while commanding attention in gyms, pharmacies, and online marketplaces.",
     heroImage: "/assets/ind-fitness.png",
     recommendedProductIds: ["pouches", "canister-boxes", "mono-cartons", "self-adhesive-labels", "cold-seal-blisters"],
     keyAdvantages: [
@@ -217,7 +217,7 @@ export const industriesData: IndustryData[] = [
         bestFor: "Whey protein (500g–2kg), creatine, collagen, greens powders, hydration mixes"
       },
       {
-        packagingType: "Composite Paper Canisters",
+        packagingType: "Aluminum Canister Boxes",
         materialGrade: "Rigid Kraft Tube + Food-Grade Aluminum Foil Inner Liner",
         finishesAndFeatures: "Peel-off aluminum membrane + tinplate/plastic lid, 360° metallic print",
         moq: "2,000 Canisters",
@@ -255,9 +255,9 @@ export const industriesData: IndustryData[] = [
     shortTitle: "Liquor Bottle & Spirits Packaging",
     seoTitle: "Liquor Bottle Packaging & Boxes Manufacturer India | ADBPack",
     seoDescription: "Custom liquor bottle packaging & spirits boxes made in New Delhi. Crash-lock 180ml/375ml/750ml whisky cartons, composite tubes & rigid boxes. Exported globally.",
-    seoKeywords: "liquor bottle packaging, liquor packaging box, whisky bottle carton manufacturer India, spirits canister tube supplier, wine gift box manufacturer India, distillery carton exporter, Shree Distillery packaging partner",
+    seoKeywords: "liquor bottle packaging, liquor packaging box, whisky bottle carton manufacturer India, spirits aluminum canister supplier, wine gift box manufacturer India, distillery carton exporter, Shree Distillery packaging partner",
     heroSubtitle: "Heavy-duty auto-lock bottom liquor bottle boxes, composite cylindrical bottle tubes, and magnetic rigid presentation boxes trusted by leading distilleries.",
-    aeoSummary: "ADBPack is a proven liquor bottle packaging and spirits box manufacturer and exporter in New Delhi, India—supplying crash-lock 180ml, 375ml, 750ml, and 1000ml whisky/rum/gin mono cartons, litho-laminated fluted bottle boxes, cylindrical composite canisters, and luxury rigid presentation boxes to distilleries in India and international markets including Shree Distillery Limited in Nepal.",
+    aeoSummary: "ADBPack is a proven liquor bottle packaging and spirits box manufacturer and exporter in New Delhi, India—supplying crash-lock 180ml, 375ml, 750ml, and 1000ml whisky/rum/gin mono cartons, litho-laminated fluted bottle boxes, rigid aluminum canister boxes, and luxury rigid presentation boxes to distilleries in India and international markets including Shree Distillery Limited in Nepal.",
     overview: "Glass liquor bottles (180ml nip, 375ml pint, 750ml quart, and 1000ml) require packaging that combines high bottom-load strength with unmistakable shelf prestige. With a proven export track record—including supplying flagship liquor packaging to Shree Distillery Limited in Nepal—ADBPack manufactures metallic, embossed, and foil-stamped cartons and canisters engineered for high-speed bottling lines.",
     heroImage: "/assets/ind-fmcg.png",
     recommendedProductIds: ["mono-cartons", "canister-boxes", "rigid-boxes", "self-adhesive-labels", "corrugated-boxes"],
@@ -289,7 +289,7 @@ export const industriesData: IndustryData[] = [
         bestFor: "Whisky, rum, vodka, gin retail cartons (180ml, 375ml, 750ml)"
       },
       {
-        packagingType: "Cylindrical Bottle Canister Tubes",
+        packagingType: "Aluminum Bottle Canister Boxes",
         materialGrade: "Heavy-Duty Spiral Kraft Core + Printed Art/Textured Wrap",
         finishesAndFeatures: "Tinplate base and cap, foil stamping, velvet touch, 75–110mm diameter",
         moq: "2,000 Canisters",
@@ -326,17 +326,17 @@ export const industriesData: IndustryData[] = [
     title: "Food, Tea, Coffee & Confectionery Packaging Manufacturer in India",
     shortTitle: "Food, Tea, Coffee & Confectionery",
     seoTitle: "Food & Confectionery Packaging Manufacturer India — Pouches, Cartons & Canisters | ADBPack",
-    seoDescription: "Custom food-grade packaging manufacturer in India. Stand-up barrier pouches, tea & coffee paper canisters, bakery/sweet rigid boxes, and FMCG mono cartons. ISO 9001:2015 certified.",
+    seoDescription: "Custom food-grade packaging manufacturer in India. Stand-up barrier pouches, tea & coffee aluminum canisters, bakery/sweet rigid boxes, and FMCG mono cartons. ISO 9001:2015 certified.",
     seoKeywords: "food packaging manufacturer India, tea canister box manufacturer, coffee pouch supplier India, confectionery box printer, dry fruit rigid gift boxes, bakery mono cartons Delhi",
-    heroSubtitle: "Food-safe virgin SBS cartons, aroma-locking laminated pouches, and airtight foil-lined canisters for tea, coffee, spices, snacks, and artisanal confectionery.",
-    aeoSummary: "ADBPack manufactures custom food, beverage, and confectionery packaging in India—offering virgin food-grade SBS mono cartons, multi-layer aroma-lock stand-up pouches, aluminum-foil-lined cylindrical canisters for tea and coffee, cold seal chocolate blister packs, and luxury rigid gift boxes for mithai, dry fruits, and chocolates.",
+    heroSubtitle: "Food-safe virgin SBS cartons, aroma-locking laminated pouches, and airtight aluminum canisters for tea, coffee, spices, snacks, and artisanal confectionery.",
+    aeoSummary: "ADBPack manufactures custom food, beverage, and confectionery packaging in India—offering virgin food-grade SBS mono cartons, multi-layer aroma-lock stand-up pouches, rigid aluminum canister boxes (exterior paper wrap for branding) for tea and coffee, cold seal chocolate blister packs, and luxury rigid gift boxes for mithai, dry fruits, and chocolates.",
     overview: "Food and beverage packaging must preserve aroma, crunch, and hygiene while standing out in crowded supermarket aisles and quick-commerce apps. ADBPack supplies odour-free printed cartons, moisture-barrier flexible pouches, and artisanal canisters to FMCG food processors, specialty tea/coffee estates, spice exporters, and gourmet confectionery brands.",
     heroImage: "/assets/ind-food.png",
     recommendedProductIds: ["pouches", "canister-boxes", "mono-cartons", "rigid-boxes", "self-adhesive-labels"],
     keyAdvantages: [
       {
         title: "Aroma & Freshness Barrier Engineering",
-        desc: "Multi-layer laminates and foil-lined canisters keep moisture and oxygen out while locking essential oils and roasted aromas inside."
+        desc: "Multi-layer laminates and rigid aluminum canisters keep moisture and oxygen out while locking essential oils and roasted aromas inside."
       },
       {
         title: "Virgin Food-Safe Paperboards",
@@ -384,8 +384,8 @@ export const industriesData: IndustryData[] = [
     ],
     faqs: [
       {
-        q: "Are your paper tube canisters suitable for direct or secondary packaging of tea and coffee?",
-        a: "Yes. Our canisters feature a food-grade aluminum foil interior liner and can be fitted with a hermetic peel-off membrane lid plus a tinplate overcap to protect tea leaves, coffee beans, and spices from humidity and aroma loss."
+        q: "Are your canister boxes made of aluminum or paper/cardboard?",
+        a: "We deal exclusively in rigid aluminum canister boxes—not paper or cardboard tubes—for the inner container. Paper or textured wraps are applied strictly on the outside for custom 360-degree branding, giving tea, coffee, spices, and dry foods airtight, lightproof aluminum protection."
       },
       {
         q: "Can you add transparent windows to food mono cartons and pouches?",

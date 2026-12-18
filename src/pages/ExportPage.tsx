@@ -108,7 +108,7 @@ const ExportPage = () => {
           </div>
           <h1>Custom Packaging Manufacturing &amp; Indian-Port Export Supply</h1>
           <p className="industry-hero-sub">
-            Source factory-direct mono cartons, luxury rigid boxes, corrugated shippers, barrier pouches, blister cards, paper canisters, and roll labels from our 50,000 sq.ft automated plant in Chandigarh—delivered up to your chosen Indian port or airport with full India-side export guidance.
+            Source factory-direct mono cartons, luxury rigid boxes, corrugated shippers, barrier pouches, blister cards, aluminum canisters, and roll labels from our 50,000 sq.ft automated plant in Chandigarh—delivered up to your chosen Indian port or airport with full India-side export guidance.
           </p>
           <div className="industry-hero-actions">
             <Link to="/quote" className="btn btn-primary">
@@ -147,7 +147,7 @@ const ExportPage = () => {
                   <PackageCheck size={20} color="var(--primary-color)" />
                   <h3 style={{ margin: 0 }}>Flexible Mid-Market MOQs</h3>
                 </div>
-                <p>Start from 1,000 luxury rigid boxes, 2,000 mono carton sheets, 2,000 paper canisters, or 5,000 pouches/labels—ideal for growing D2C and mid-market international brands.</p>
+                <p>Start from 1,000 luxury rigid boxes, 2,000 mono carton sheets, 2,000 aluminum canisters, or 5,000 pouches/labels—ideal for growing D2C and mid-market international brands.</p>
               </div>
               <div className="industry-adv-card">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
@@ -203,7 +203,7 @@ const ExportPage = () => {
                     <td>2 CBM – 15 CBM (1–8 Pallets)</td>
                     <td>12–28 Days (Buyer Freight Forwarder)</td>
                     <td>EXW Chandigarh / FOB Indian Port (Mundra / Nhava Sheva / ICD)</td>
-                    <td>1,000–5,000 rigid boxes, canister tubes, or mixed-SKU orders</td>
+                    <td>1,000–5,000 rigid boxes, aluminum canisters, or mixed-SKU orders</td>
                   </tr>
                   <tr>
                     <td><strong>20ft / 40ft HQ Full Container Load (FCL)</strong></td>

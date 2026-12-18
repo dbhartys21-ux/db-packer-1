@@ -416,8 +416,8 @@ export const glossaryTerms: GlossaryTerm[] = [
     relatedProduct: { label: "Cold Seal Blisters", path: "/product/cold-seal-blisters" }
   },
   {
-    term: "Composite Paper Canister",
-    definition: "Spiral-wound rigid kraft paper tube lined with food-grade aluminum foil and fitted with tinplate, plastic, or paper lids for tea, coffee, spices, cosmetics, and liquor bottles.",
+    term: "Aluminum Canister Box",
+    definition: "Rigid cylindrical aluminum canister container (not paper or cardboard inside) engineered for airtight, lightproof product protection, paired with custom printed art or textured paper wrap strictly for external 360-degree branding.",
     relatedProduct: { label: "Canister Boxes", path: "/product/canister-boxes" }
   },
   {

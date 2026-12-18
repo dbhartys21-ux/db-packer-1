@@ -68,7 +68,7 @@ export const organizationSchema = () => ({
     "Flexible pouch packaging",
     "Cold seal and hot seal blister packaging",
     "Self-adhesive label printing",
-    "Paper tube canister packaging",
+    "Aluminum canister box packaging",
     "Pharmaceutical packaging",
     "Cosmetic packaging",
     "Export packaging"

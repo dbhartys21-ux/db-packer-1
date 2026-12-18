@@ -306,42 +306,43 @@ export const products: Product[] = [
     id: "canister-boxes",
     title: "Canister Boxes",
     category: "Boxes",
-    desc: "Cylindrical composite cans for premium packaging of tea, coffee, and gifts.",
-    fullDesc: "Composite canister boxes (paper tubes) offer a unique and premium packaging alternative to traditional square boxes. Ideal for dry foods, cosmetics, and promotional items, providing a distinct shelf appeal.",
+    desc: "Rigid aluminum canister boxes with custom printed exterior branding for tea, coffee, cosmetics, and gifts.",
+    fullDesc: "We deal exclusively in rigid aluminum canister boxes—not paper or cardboard tubes—for the inner product container. Paper or specialty wraps are used strictly for external design and 360-degree branding, never for the inside structure holding your product. Ideal for tea, coffee, spices, dry foods, cosmetics, nutraceuticals, and luxury gifts.",
     img: "/assets/adb-canister.png",
     gallery: ["/assets/adb-canister.png", "/assets/canister_gallery_1.png", "/assets/canister_gallery_2.png", "/assets/canister-gallery-4.png"],
     showcaseImages: ["/assets/canister-feature-1.png", "/assets/canister-feature-2.png", "/assets/canister-feature-3.png"],
     showcaseFeatures: [
       {
-        title: "Premium Cylindrical Design",
-        description: "Stand out on the shelf with unique paper tube canister packaging. Perfect for premium teas, coffees, cosmetics, and luxury gifts.",
-        highlights: ["Distinctive shelf appeal", "Sturdy paper construction", "Food-safe inner linings"]
+        title: "100% Rigid Aluminum Body (No Paper/Cardboard Inside)",
+        description: "Unlike cardboard or paper tubes, our canisters are manufactured exclusively with a rigid aluminum body to hold your product safely with zero moisture absorption or crushing.",
+        highlights: ["Aluminum canister body only—not paper or cardboard inside", "Food-safe, rust-resistant & crush-proof construction", "Reusable metallic prestige on retail shelves"]
       },
       {
-        title: "Airtight & Secure",
-        description: "Designed to keep your products fresh. Our canisters can be fitted with aluminum foils, easy-peel lids, and secure caps for maximum protection.",
-        highlights: ["Moisture and odor barriers", "Metal or plastic caps", "Tamper-evident sealing"]
+        title: "Airtight & Lightproof Product Protection",
+        description: "Engineered to preserve aroma, flavor, and potency. Rigid aluminum walls paired with secure aluminum/tinplate lids provide superior moisture, oxygen, and UV light barriers.",
+        highlights: ["100% lightproof & moisture-blocking aluminum wall", "Secure metal slip-on, screw, or sealable lids", "Ideal for tea, coffee, spices, supplements & cosmetics"]
       },
       {
-        title: "Bespoke Branding",
-        description: "Wrap your brand around a 360-degree canvas. We provide high-quality label wrapping and direct printing with luxury finishes.",
-        highlights: ["360-degree printable surface", "Foil stamping and embossing", "Matte and gloss lamination"]
+        title: "Custom 360° External Branding & Design Wrap",
+        description: "Paper, art paper, or textured wraps are applied strictly on the outside for vibrant 360-degree brand storytelling—never touching or forming the inner product chamber.",
+        highlights: ["Paper/art wrap used strictly for external branding", "Hot foil stamping, spot UV & embossing on exterior wrap", "Matte, gloss, and soft-touch velvet exterior lamination"]
       }
     ],
     features: [
-      "Unique cylindrical shape",
-      "Eco-friendly paper construction",
-      "Airtight inner lining options available",
-      "Custom printed outer label",
-      "Metal, plastic, or paper lid options"
+      "Rigid aluminum canister body only (not paper or cardboard inside)",
+      "Paper/specialty wrap used strictly for external design & branding",
+      "Airtight, lightproof & moisture-resistant metal protection",
+      "360-degree custom printed exterior branding with luxury finishes",
+      "Secure aluminum or tinplate lid options"
     ],
     specifications: {
       "MOQ": "2000 Canisters",
-      "Paper Quality": "Kraft Board, Art Paper Wrap, Textured Paper",
-      "Standard Finishes": "Matt Lamination, Gloss Lamination, Velvet Lamination",
-      "Value-adding Finishes": "Foil Stamping, Spot UV, Embossing, Debossing",
+      "Canister Body Material": "Rigid Aluminum Only (Not Paper or Cardboard Inside)",
+      "Exterior Branding Material": "Art Paper, Textured Paper, or Custom Label Wrap (External Design Only)",
+      "Standard Finishes (Exterior)": "Matt Lamination, Gloss Lamination, Velvet Lamination",
+      "Value-adding Finishes (Exterior)": "Foil Stamping, Spot UV, Embossing, Debossing",
       "Diameter": "Customizable (50mm - 150mm)",
-      "Lid Type": "Tinplate, Plastic, Paper cap"
+      "Lid Type": "Aluminum / Tinplate Cap or Airtight Seal Lid"
     }
   },
   {

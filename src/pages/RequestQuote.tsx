@@ -17,7 +17,7 @@ const mapParamToProduct = (raw: string | null): string => {
   if (l.includes('pouch')) return 'Flexible Pouches';
   if (l.includes('blister')) return 'Cold / Hot Seal Blisters';
   if (l.includes('label')) return 'Self Adhesive Labels';
-  if (l.includes('canister') || l.includes('tube')) return 'Canister Boxes / Paper Tubes';
+  if (l.includes('canister') || l.includes('tube') || l.includes('aluminum')) return 'Aluminum Canister Boxes';
   if (l.includes('tape')) return 'Promotional Tapes';
   return 'Other Custom Packaging';
 };
@@ -410,7 +410,7 @@ const RequestQuote = () => {
                         <option value="Flexible Pouches">Flexible Pouches</option>
                         <option value="Cold / Hot Seal Blisters">Cold / Hot Seal Blister Packaging</option>
                         <option value="Self Adhesive Labels">Self Adhesive Labels</option>
-                        <option value="Canister Boxes / Paper Tubes">Canister Boxes / Paper Tubes</option>
+                        <option value="Aluminum Canister Boxes">Aluminum Canister Boxes</option>
                         <option value="Promotional Tapes">Promotional Tapes</option>
                         <option value="Other Custom Packaging">Other Custom Packaging</option>
                       </select>

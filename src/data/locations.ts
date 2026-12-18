@@ -51,7 +51,7 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "Dates, Chocolates & Gourmet Gift Boxes",
-        desc: "Food-grade foil-lined paper canisters and partitioned rigid hamper boxes engineered for Ramadan, Eid, and luxury corporate gifting across all seven Emirates."
+        desc: "Food-grade rigid aluminum canister boxes (with custom exterior branding wrap) and partitioned rigid hamper boxes engineered for Ramadan, Eid, and luxury corporate gifting across all seven Emirates."
       },
       {
         title: "Rapid 8–12 Day Jebel Ali Sea & 3–4 Day Air Delivery",
@@ -79,7 +79,7 @@ export const locationsData: LocationData[] = [
         originAndDestination: "ICD Tughlakabad / Mundra → Jebel Ali Port",
         transitTime: "10–14 Days",
         incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
-        idealFor: "1,000–5,000 rigid boxes, paper canisters, or mixed-SKU cosmetic packaging"
+        idealFor: "1,000–5,000 rigid boxes, aluminum canisters, or mixed-SKU cosmetic packaging"
       },
       {
         mode: "20ft / 40ft HQ Full Container (FCL)",
@@ -101,7 +101,7 @@ export const locationsData: LocationData[] = [
       },
       {
         q: "What is the minimum order quantity for luxury rigid boxes shipped to the UAE?",
-        a: "Our MOQ for custom rigid boxes is 1,000 boxes, 2,000 sheets for mono cartons, 2,000 units for paper tube canisters, and 5,000 units for pouches or roll labels."
+        a: "Our MOQ for custom rigid boxes is 1,000 boxes, 2,000 sheets for mono cartons, 2,000 units for aluminum canister boxes, and 5,000 units for pouches or roll labels."
       }
     ]
   },
@@ -125,7 +125,7 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "Virgin Recyclable SBS/FBB & Sustainable Packaging",
-        desc: "100% recyclable Kraft corrugated shippers, virgin white SBS/FBB folding cartons, and plastic-free composite paper canisters tailored for European and North American sustainability mandates."
+        desc: "100% recyclable Kraft corrugated shippers, virgin white SBS/FBB folding cartons, and reusable rigid aluminum canister boxes (with custom exterior paper wrap) tailored for European and North American markets."
       },
       {
         title: "Free 24-Hour Dieline Review & Physical DHL Samples",
@@ -207,7 +207,7 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "Himalayan Tea, Coffee & Spice Export Packaging",
-        desc: "Airtight foil-lined cylindrical paper canisters and high-barrier stand-up pouches engineered to help Nepali tea and spice brands command premium export pricing globally."
+        desc: "Airtight rigid aluminum canister boxes (with custom exterior branding wrap) and high-barrier stand-up pouches engineered to help Nepali tea and spice brands command premium export pricing globally."
       },
       {
         title: "Fast Dispatch from Chandigarh Plant to Indian Border Port",
@@ -270,7 +270,7 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "Dates, Coffee (Qahwa) & Confectionery Packaging",
-        desc: "Food-grade aluminum-lined cylindrical canisters, aroma-lock zipper pouches, and gold-foiled rigid assortment boxes."
+        desc: "Food-grade rigid aluminum canister boxes, aroma-lock zipper pouches, and gold-foiled rigid assortment boxes."
       },
       {
         title: "SFDA & GCC Bilingual Labeling Readiness",
@@ -467,7 +467,7 @@ export const locationsData: LocationData[] = [
     topDemandSectors: [
       {
         title: "Wine, Craft Gin & Spirits Presentation Packaging",
-        desc: "Heavy 400–450 GSM MetPET mono cartons, spiral-wound composite canisters, and foil-stamped rigid gift boxes engineered for 750ml bottles shipped across NSW, Victoria, South Australia, and NZ."
+        desc: "Heavy 400–450 GSM MetPET mono cartons, rigid aluminum canister boxes, and foil-stamped rigid gift boxes engineered for 750ml bottles shipped across NSW, Victoria, South Australia, and NZ."
       },
       {
         title: "Nutraceutical, Protein & Specialty Coffee Pouches",
@@ -619,7 +619,7 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "Nutraceutical, Wellness & Pet Supplement Packaging",
-        desc: "High-barrier stand-up zipper pouches, moisture-sealed composite paper canisters, and tamper-evident mono cartons engineered for retail and Amazon.ca fulfillment."
+        desc: "High-barrier stand-up zipper pouches, moisture-sealed rigid aluminum canister boxes, and tamper-evident mono cartons engineered for retail and Amazon.ca fulfillment."
       },
       {
         title: "Luxury Cosmetic & Holiday Gift Rigid Boxes",
@@ -658,7 +658,7 @@ export const locationsData: LocationData[] = [
         originAndDestination: "Mundra / Nhava Sheva → Port of Vancouver",
         transitTime: "30–38 Days",
         incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
-        idealFor: "FCL & LCL supplement pouches, paper canisters & retail cartons"
+        idealFor: "FCL & LCL supplement pouches, aluminum canisters & retail cartons"
       }
     ],
     recommendedProductIds: ["mono-cartons", "rigid-boxes", "pouches", "corrugated-boxes", "canister-boxes"],
@@ -669,7 +669,7 @@ export const locationsData: LocationData[] = [
       },
       {
         q: "What are the MOQs for exporting custom boxes from India to Canada?",
-        a: "MOQs start at 1,000 units for luxury rigid boxes, 2,000 sheets for printed mono cartons or E-flute mailers, 2,000 units for paper canisters, and 5,000 units for barrier pouches or roll labels."
+        a: "MOQs start at 1,000 units for luxury rigid boxes, 2,000 sheets for printed mono cartons or E-flute mailers, 2,000 units for aluminum canister boxes, and 5,000 units for barrier pouches or roll labels."
       }
     ]
   },
@@ -693,7 +693,7 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "Dates, Sweets, Coffee & Ramadan Gift Canisters",
-        desc: "Food-grade aluminum-lined composite paper canisters and multi-compartment rigid gift boxes engineered for luxury dates, Arabic sweets, saffron, and specialty coffee."
+        desc: "Food-grade rigid aluminum canister boxes (exterior branded wrap) and multi-compartment rigid gift boxes engineered for luxury dates, Arabic sweets, saffron, and specialty coffee."
       },
       {
         title: "GCC Food, Bakery & Pharmaceutical Cartons",

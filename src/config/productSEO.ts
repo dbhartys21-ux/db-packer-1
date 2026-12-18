@@ -142,17 +142,17 @@ export const productSEO: Record<string, {
     ]
   },
   "canister-boxes": {
-    title: "Canister Box Packaging & Eco Paper Tubes India | ADBPack",
-    description: "Custom cylindrical canister box packaging & eco-friendly paper tubes for tea, coffee, spices, cosmetics & liquor bottles. Airtight foil-lined (MOQ 2,000).",
-    keywords: "canister box, canister box packaging, eco friendly tube packaging, paper tube packaging exporter, composite can manufacturer India, tea coffee canister packaging, cosmetic paper tube supplier, cylindrical gift box manufacturer",
+    title: "Aluminum Canister Box Packaging Manufacturer India | ADBPack",
+    description: "Custom rigid aluminum canister boxes (not paper/cardboard inside) with 360° printed exterior branding wraps for tea, coffee, spices, cosmetics & liquor. MOQ 2,000.",
+    keywords: "aluminum canister box, aluminum canister box packaging, metal canister manufacturer India, custom branded aluminum canisters, tea coffee aluminum canister packaging, cosmetic aluminum canister supplier, cylindrical gift canister India",
     faqs: [
       {
-        q: "Are paper tube canisters airtight and food-safe?",
-        a: "Yes. Our composite canisters can be lined with food-grade aluminum foil barriers and sealed with peel-off membrane lids plus tinplate or plastic overcaps to keep tea, coffee, spices, dry fruits, and nutritional powders fresh."
+        q: "Are ADBPack canister boxes made of aluminum or paper/cardboard?",
+        a: "We deal exclusively in rigid aluminum canister boxes—never paper or cardboard tubes—for the inner container holding your product. Art paper or textured wraps are used strictly on the exterior for custom 360-degree design and branding."
       },
       {
-        q: "What diameters and heights can ADBPack customize?",
-        a: "We manufacture custom diameters from 50mm to 150mm and custom heights to match your fill weight or bottle dimensions, with 360-degree printed wraps, foil stamping, embossing, and velvet lamination. MOQ starts at 2,000 canisters."
+        q: "What diameters, heights, and branding finishes are available?",
+        a: "We manufacture rigid aluminum canisters in custom diameters from 50mm to 150mm and custom heights to match your fill weight or bottle dimensions, paired with custom printed exterior paper wraps featuring foil stamping, embossing, and velvet lamination. MOQ starts at 2,000 canisters."
       }
     ]
   },

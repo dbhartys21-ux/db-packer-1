@@ -37,9 +37,9 @@ const Products = () => {
     <div className="products-page-container">
       <SEOHead
         title="Custom Packaging Products Catalog — Cartons, Rigid Boxes, Pouches & Labels | ADBPack India"
-        description="Browse ADBPack's B2B & export packaging catalog: custom mono cartons, luxury rigid boxes, corrugated boxes, stand-up pouches, cold/hot seal blisters, self-adhesive labels, paper canisters & branded tapes."
+        description="Browse ADBPack's B2B & export packaging catalog: custom mono cartons, luxury rigid boxes, corrugated boxes, stand-up pouches, cold/hot seal blisters, self-adhesive labels, aluminum canisters & branded tapes."
         canonicalPath="/products"
-        keywords="packaging products India, custom packaging catalog, wholesale packaging manufacturer India, mono cartons, rigid boxes, corrugated boxes, stand up pouches, blister cards, self adhesive labels, paper canisters"
+        keywords="packaging products India, custom packaging catalog, wholesale packaging manufacturer India, mono cartons, rigid boxes, corrugated boxes, stand up pouches, blister cards, self adhesive labels, aluminum canisters"
         schema={[
           organizationSchema(),
           {
