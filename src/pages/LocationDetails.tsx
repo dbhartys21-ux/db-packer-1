@@ -124,7 +124,7 @@ const LocationDetails = () => {
           <div style={{ marginTop: '56px' }}>
             <h2>{loc.transitTableTitle}</h2>
             <p style={{ color: 'var(--text-light)', marginBottom: '12px' }}>
-              Estimated transit times and supported Incoterms from ADBPack's New Delhi manufacturing plant:
+              Manufactured at ADBPack&apos;s Chandigarh plant. For international orders, ADBPack delivers within India up to your chosen Indian port, airport, or ICD (EXW Chandigarh / FCA / FOB Indian Port) and assists with Indian export preparation &amp; forwarder handoff—from the Indian port onward, the buyer or their freight forwarder continues international shipping and destination customs:
             </p>
             <div className="aeo-table-wrapper">
               <table className="aeo-spec-table">

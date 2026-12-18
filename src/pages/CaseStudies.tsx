@@ -48,7 +48,7 @@ const CaseStudies = () => {
           </div>
           <h1>B2B &amp; Global Export Packaging Case Studies</h1>
           <p className="industry-hero-sub">
-            Real structural engineering, print decoration, and international logistics solutions delivered from our 50,000 sq.ft automated New Delhi plant across spirits, pharmaceuticals, and luxury cosmetics.
+            Real structural engineering, print decoration, and export-ready packaging solutions manufactured at our 50,000 sq.ft automated Chandigarh plant and delivered across India up to Indian ports/airports.
           </p>
           <div className="industry-hero-actions">
             <Link to="/quote" className="btn btn-primary">
@@ -66,7 +66,7 @@ const CaseStudies = () => {
           <div className="aeo-answer-box">
             <span className="aeo-answer-label">Verified Client Portfolio &amp; Manufacturing Proof</span>
             <p>
-              <strong>ADBPack</strong> (founded 2018 by Latika Upadhyay) operates an ISO 9001:2015, GeM, and MSME certified 50,000 sq.ft facility in New Delhi producing <strong>10 million+ units monthly</strong>. Our packaging is trusted by <strong>Shree Distillery Limited (Nepal), HairSmart Inc., Delbruk, Farmacos, Primus</strong>, and pharmaceutical, cosmetic, liquor, and D2C brands across India and worldwide.
+              <strong>ADBPack</strong> (founded 2018 by Latika Upadhyay) operates an ISO 9001:2015, GeM, and MSME certified 50,000 sq.ft manufacturing plant in <strong>Chandigarh, India</strong> (with sales office in New Delhi) producing <strong>10 million+ units monthly</strong>. Our packaging is trusted by <strong>Shree Distillery Limited (Nepal), HairSmart Inc., Delbruk, Farmacos, Primus</strong>, and leading Indian and international brands—with direct delivery across India up to Indian ports (EXW / FCA / FOB India) and export guidance inside India.
             </p>
           </div>
 

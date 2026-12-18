@@ -25,7 +25,7 @@ export const organizationSchema = () => ({
     "url": SITE_CONFIG.logo
   },
   "image": `${SITE_URL}/facility.png`,
-  "description": "ADBPack is an ISO 9001:2015 certified custom packaging manufacturer and exporter based in New Delhi, India. It produces mono cartons, rigid boxes, corrugated boxes, flexible pouches, cold and hot seal blisters, self-adhesive labels, canister boxes and printed tapes for pharmaceutical, cosmetic, FMCG, food, nutraceutical, liquor and D2C brands in India and worldwide.",
+  "description": "ADBPack is an ISO 9001:2015 certified custom packaging manufacturer with a 50,000 sq.ft manufacturing plant in Chandigarh, India and sales office in New Delhi, India. It produces mono cartons, rigid boxes, corrugated boxes, flexible pouches, cold and hot seal blisters, self-adhesive labels, canister boxes and printed tapes for Indian and global brands—delivering across India and up to Indian seaports/airports (EXW Chandigarh / FCA / FOB Indian Port) with export guidance inside India.",
   "foundingDate": SITE_CONFIG.foundingYear,
   "founder": {
     "@type": "Person",

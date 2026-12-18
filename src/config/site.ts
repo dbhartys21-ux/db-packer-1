@@ -14,11 +14,13 @@ export const SITE_CONFIG = {
   foundingYear: "2018",
   founder: "Latika Upadhyay",
   contact: {
-    // No public street address: area-level only (service-area business)
+    // Manufacturing plant in Chandigarh; sales office area-level in New Delhi (no public street address)
+    manufacturingLocation: "Chandigarh, India",
     address: [
       "Trilokpuri,",
       "New Delhi, India"
     ],
+    exportScope: "Manufacturing in Chandigarh, India. Direct delivery & logistics support within India up to Indian factory, ICD, airport, or seaport (EXW Chandigarh / FCA / FOB Indian Port). We assist international buyers with export guidance and documentation prep inside India; onward ocean/air freight and destination clearance from the Indian port are handled by the buyer or their freight forwarder.",
     locality: "New Delhi",
     region: "Delhi",
     postalCode: "110091",

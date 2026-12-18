@@ -10,24 +10,24 @@ import './Industries.css';
 
 const exportFaqs = [
   {
-    q: "Which countries does ADBPack export custom packaging to?",
-    a: "ADBPack exports custom printed mono cartons, rigid boxes, corrugated boxes, flexible pouches, blister cards, paper canisters, and roll labels from New Delhi, India to Nepal, Bhutan, Sri Lanka, Bangladesh, UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Oman, Kuwait, Kenya, Nigeria, South Africa, the United Kingdom, Germany, Netherlands, France, the United States, Canada, and Australia."
+    q: "How far does ADBPack deliver for international export orders?",
+    a: "ADBPack manufactures at our 50,000 sq.ft ISO 9001:2015 plant in Chandigarh, India and delivers strictly within India up to your chosen Indian factory gate, ICD, airport, or seaport (EXW Chandigarh / FCA Indian Airport or ICD / FOB Indian Port such as Mundra, Nhava Sheva, ICD Ludhiana, ICD Tughlakabad, or IGI Airport). From the Indian port onward, the buyer or their nominated freight forwarder continues international shipping and destination customs clearance. We gladly assist and guide you on export preparation steps inside India."
   },
   {
-    q: "What Incoterms and shipping methods do you support for international orders?",
-    a: "We support EXW (New Delhi), FOB (ICD Tughlakabad / Mundra / Nhava Sheva), CIF, and door-to-door air/sea freight. Urgent orders and pre-production physical samples ship via DHL, FedEx, or Aramex air express (3–6 business days), while bulk volume orders ship via LCL or 20ft/40ft FCL ocean freight."
+    q: "What Incoterms and Indian port handoff options do you support?",
+    a: "We support EXW (Chandigarh Plant), FCA (Indian Airport / ICD), and FOB (Indian Seaport — Mundra, Nhava Sheva, or Inland Container Depot). Our physical delivery and logistics support remain within India up to the Indian port; we also assist international buyers with export guidance, HS codes, Commercial Invoice, Packing List, and handover to their freight forwarder/CHA in India."
   },
   {
     q: "How does ADBPack protect paperboard packaging from moisture during ocean freight?",
-    a: "All export shipments are packed inside heavy-duty 5-ply high-ECT master corrugated cartons with internal poly-bag moisture liners, silica gel desiccant packs, corner edge-board protectors, stretch-film wrapping, and ISPM-15 heat-treated fumigated pallets."
+    a: "All export-ready consignments are packed inside heavy-duty 5-ply high-ECT master corrugated cartons with internal poly-bag moisture liners, silica gel desiccant packs, corner edge-board protectors, stretch-film wrapping, and ISPM-15 heat-treated fumigated pallets prior to Indian port handover."
   },
   {
-    q: "Can we receive physical pre-production samples in our country before mass production?",
-    a: "Yes. We provide 3D digital mockups, die-line templates, and physical pre-production samples shipped via international air courier (DHL/FedEx) so your team can verify structural fit, board GSM, and print finishes before bulk manufacturing begins."
+    q: "Can we review physical pre-production samples before mass production?",
+    a: "Yes. We provide 3D digital mockups, die-line templates, and physical pre-production samples dispatched from our Chandigarh plant to your Indian representative/courier pickup or freight forwarder so your team can verify structural fit, board GSM, and print finishes before bulk manufacturing begins."
   },
   {
     q: "Why should international brands source packaging from India instead of local or Chinese suppliers?",
-    a: "Sourcing from ADBPack in India delivers 30–50% cost savings compared to Western domestic printers, competitive duty rates across many trade corridors, English-first engineering communication, lower minimum order quantities (starting at 1,000 rigid boxes or 2,000 carton sheets), and ISO 9001:2015 certified quality."
+    a: "Sourcing from ADBPack's Chandigarh manufacturing plant delivers 30–50% cost savings compared to Western domestic printers, competitive duty rates across many trade corridors, English-first engineering communication, lower minimum order quantities (starting at 1,000 rigid boxes or 2,000 carton sheets), and ISO 9001:2015 certified quality."
   }
 ];
 
@@ -37,20 +37,20 @@ const exportSteps = [
     text: "Submit your box dimensions, material preference (SBS, Duplex, Kraft, Greyboard, or Laminate), finish requirements, and quantity via our quote form, email (info@adbpack.com), or WhatsApp (+91 97114 92120)."
   },
   {
-    name: "Step 2: Receive Export Quotation (EXW / FOB / CIF)",
-    text: "Within 24 hours, our export desk provides a transparent B2B quotation along with flat-pack master carton counts, gross weight, and CBM volume calculations."
+    name: "Step 2: Receive Export Quotation (EXW Chandigarh / FCA / FOB India)",
+    text: "Within 24 hours, our export desk provides a transparent B2B quotation up to our Chandigarh plant or your preferred Indian port/airport along with flat-pack master carton counts, gross weight, and CBM volume calculations."
   },
   {
     name: "Step 3: Structural CAD & Physical Sample Approval",
-    text: "Our engineers verify your artwork on the exact dieline, share digital proofs, and courier physical samples via DHL/FedEx if required."
+    text: "Our engineers verify your artwork on the exact dieline, share digital proofs, and prepare physical samples for inspection or pickup by your nominated courier/agent in India."
   },
   {
-    name: "Step 4: ISO 9001:2015 Mass Production & QC",
-    text: "Your packaging is printed and converted at our 50,000 sq.ft New Delhi plant with multi-stage quality inspection for color ΔE, crease stiffness, and bond strength."
+    name: "Step 4: ISO 9001:2015 Mass Production & QC in Chandigarh",
+    text: "Your packaging is printed and converted at our 50,000 sq.ft Chandigarh manufacturing plant with multi-stage quality inspection for color ΔE, crease stiffness, and bond strength."
   },
   {
-    name: "Step 5: Export Palletization, Customs & Global Dispatch",
-    text: "Finished goods are moisture-wrapped, packed in 5-ply export shippers on ISPM-15 pallets, and dispatched with Commercial Invoice, Packing List, Certificate of Origin, and Bill of Lading / Airway Bill."
+    name: "Step 5: Export Palletization & Handover at Indian Port",
+    text: "Finished goods are moisture-wrapped, packed in 5-ply export shippers on ISPM-15 pallets, and delivered up to the designated Indian port, airport, or ICD with export guidance & documentation support inside India—from the Indian port onward, your freight forwarder continues international transit and destination customs."
   }
 ];
 
@@ -85,8 +85,8 @@ const ExportPage = () => {
   return (
     <div className="industry-page-container">
       <SEOHead
-        title="Custom Packaging Exporter India — Mono Cartons, Rigid Boxes, Pouches & Labels | ADBPack"
-        description="Import custom printed packaging directly from ADBPack's 50,000 sq.ft ISO 9001:2015 plant in New Delhi, India. Mono cartons, rigid boxes, corrugated boxes, pouches & labels exported to UAE, USA, UK, Europe, Africa & Nepal."
+        title="Custom Packaging Manufacturer & Indian-Port Export Supply | ADBPack (Chandigarh, India)"
+        description="Manufactured at ADBPack's 50,000 sq.ft ISO 9001:2015 Chandigarh plant. Custom mono cartons, rigid boxes, corrugated boxes, pouches & labels delivered up to Indian ports (EXW / FCA / FOB India) with export guidance."
         canonicalPath="/export"
         keywords="custom packaging exporter India, packaging manufacturer India for export, import packaging boxes from India, mono carton exporter India, rigid box manufacturer India export, packaging supplier for UAE USA UK Nepal Africa"
         schema={[
@@ -104,15 +104,15 @@ const ExportPage = () => {
       <section className="industry-hero">
         <div className="container">
           <div className="industry-hero-badge">
-            <Globe size={16} /> Exporting from New Delhi, India to 20+ Countries • ISO 9001:2015 Certified
+            <Globe size={16} /> Manufactured in Chandigarh, India • Delivered up to Indian Ports (EXW / FCA / FOB India) • ISO 9001:2015
           </div>
-          <h1>Custom Packaging Manufacturer &amp; Global Exporter from India</h1>
+          <h1>Custom Packaging Manufacturing &amp; Indian-Port Export Supply</h1>
           <p className="industry-hero-sub">
-            Source factory-direct mono cartons, luxury rigid boxes, corrugated shippers, barrier pouches, blister cards, paper canisters, and roll labels from our 50,000 sq.ft automated plant in New Delhi—engineered for seamless international freight.
+            Source factory-direct mono cartons, luxury rigid boxes, corrugated shippers, barrier pouches, blister cards, paper canisters, and roll labels from our 50,000 sq.ft automated plant in Chandigarh—delivered up to your chosen Indian port or airport with full India-side export guidance.
           </p>
           <div className="industry-hero-actions">
             <Link to="/quote" className="btn btn-primary">
-              Request an Export Quotation (EXW / FOB / CIF) <ArrowRight size={18} style={{ marginLeft: '6px' }} />
+              Request an Export Quotation (EXW / FCA / FOB India) <ArrowRight size={18} style={{ marginLeft: '6px' }} />
             </Link>
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp-cta">
               WhatsApp Export Desk (+91 97114 92120)
@@ -125,9 +125,9 @@ const ExportPage = () => {
         <div className="container">
           {/* AEO Direct Summary */}
           <div className="aeo-answer-box">
-            <span className="aeo-answer-label">Global Export Capability Summary</span>
+            <span className="aeo-answer-label">Manufacturing &amp; Export Support Scope (Up to Indian Port Only)</span>
             <p>
-              <strong>ADBPack</strong> is an ISO 9001:2015, GeM, and MSME certified custom packaging manufacturer and exporter in New Delhi, India, producing <strong>10 million+ packaging units monthly</strong> across a 50,000 sq.ft facility. We supply flat-packed and palletized custom packaging via air and ocean freight (EXW, FOB, CIF, DDP) to brands in the <strong>Middle East (UAE, Saudi Arabia, Qatar, Oman), South Asia (Nepal, Sri Lanka, Bangladesh), Africa, Europe, the UK, North America, and Australia</strong>.
+              <strong>ADBPack</strong> is an ISO 9001:2015, GeM, and MSME certified custom packaging manufacturer operating a <strong>50,000 sq.ft automated manufacturing plant in Chandigarh, India</strong> (with sales office in New Delhi) and producing <strong>10 million+ packaging units monthly</strong>. For international buyers in the <strong>Middle East, South Asia (Nepal), Africa, Europe, UK, North America, and Australia</strong>, we deliver export-packed consignments strictly within India up to your chosen Indian factory gate, ICD, airport, or seaport (<strong>EXW Chandigarh / FCA / FOB Indian Port</strong>). We guide you on export preparation steps inside India, while your freight forwarder or logistics partner continues onward international shipping and destination customs from the Indian port.
             </p>
           </div>
 
@@ -159,65 +159,65 @@ const ExportPage = () => {
               <div className="industry-adv-card">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
                   <FileCheck size={20} color="var(--primary-color)" />
-                  <h3 style={{ margin: 0 }}>Complete Export Documentation</h3>
+                  <h3 style={{ margin: 0 }}>India-Side Export Guidance &amp; Port Handoff</h3>
                 </div>
-                <p>Full support for HS code classification (Chapter 48 &amp; 39), Commercial Invoice, Packing List, Certificate of Origin, Test Reports, and BL/AWB coordination.</p>
+                <p>We guide international buyers on export readiness inside India—HS codes (Chapter 48 &amp; 39), Commercial Invoice, Packing List, export palletization, and smooth handover to your freight forwarder/CHA at the Indian port. Our direct support covers up to the Indian port only.</p>
               </div>
             </div>
           </div>
 
           {/* Export Logistics & Freight Matrix Table */}
           <div style={{ marginTop: '56px' }}>
-            <h2>International Freight, Container &amp; Incoterms Matrix</h2>
+            <h2>Indian Port Handoff, Container &amp; Incoterms Matrix</h2>
             <p style={{ color: 'var(--text-light)', marginBottom: '12px' }}>
-              Choose the shipping mode that matches your launch timeline and order volume from ICD Tughlakabad (New Delhi), Mundra Port, Nhava Sheva, or IGI Airport:
+              Manufactured at our Chandigarh plant and delivered within India up to ICD Ludhiana, ICD Tughlakabad (New Delhi), Mundra Port, Nhava Sheva, or IGI Airport—from the Indian port onward, the buyer or their freight forwarder continues international transit:
             </p>
             <div className="aeo-table-wrapper">
               <table className="aeo-spec-table">
                 <thead>
                   <tr>
-                    <th>Shipping Mode</th>
+                    <th>Shipping Mode (Buyer Onward)</th>
                     <th>Typical Volume / Load</th>
-                    <th>Estimated Transit Time</th>
-                    <th>Supported Incoterms</th>
+                    <th>Typical International Transit (Buyer Carrier)</th>
+                    <th>ADBPack Delivery Terms (Up to India Port)</th>
                     <th>Best Suited For</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Air Express Courier (DHL / FedEx / Aramex)</strong></td>
+                    <td><strong>Courier / Air Express Pickup</strong></td>
                     <td>Samples &amp; 50 kg – 500 kg</td>
-                    <td>3–6 Business Days Worldwide</td>
-                    <td>DAP / DDP Door-to-Door</td>
+                    <td>3–6 Business Days Worldwide (via Buyer Courier)</td>
+                    <td>EXW Chandigarh / FCA Indian Airport</td>
                     <td>Pre-production samples, urgent product launches, high-value labels &amp; folding cartons</td>
                   </tr>
                   <tr>
-                    <td><strong>Air Cargo Freight (DEL Airport)</strong></td>
+                    <td><strong>Air Cargo Handoff (DEL / IXC Airport)</strong></td>
                     <td>500 kg – 3,000 kg (Palletized)</td>
-                    <td>5–8 Business Days</td>
-                    <td>EXW / FCA / CIP</td>
+                    <td>5–8 Business Days (Buyer Air Carrier)</td>
+                    <td>EXW Chandigarh / FCA Indian Airport</td>
                     <td>Mid-sized pharma, cosmetic &amp; nutraceutical carton runs</td>
                   </tr>
                   <tr>
-                    <td><strong>LCL Ocean Freight (Consolidated)</strong></td>
+                    <td><strong>LCL Ocean Handoff (Consolidated)</strong></td>
                     <td>2 CBM – 15 CBM (1–8 Pallets)</td>
-                    <td>12–28 Days (Port-Dependent)</td>
-                    <td>FOB / CIF / DDP</td>
+                    <td>12–28 Days (Buyer Freight Forwarder)</td>
+                    <td>EXW Chandigarh / FOB Indian Port (Mundra / Nhava Sheva / ICD)</td>
                     <td>1,000–5,000 rigid boxes, canister tubes, or mixed-SKU orders</td>
                   </tr>
                   <tr>
                     <td><strong>20ft / 40ft HQ Full Container Load (FCL)</strong></td>
                     <td>28 CBM (20ft) / 68 CBM (40ft HQ)</td>
-                    <td>10–30 Days (GCC: 7–12d, EU/UK: 22–28d, US: 28–35d)</td>
-                    <td>FOB / CIF</td>
+                    <td>10–30 Days (Buyer Shipping Line)</td>
+                    <td>EXW Chandigarh / FOB Indian Port (Mundra / Nhava Sheva / ICD)</td>
                     <td>High-volume mono cartons, corrugated boxes, liquor packaging &amp; flexible pouches</td>
                   </tr>
                   <tr>
-                    <td><strong>Cross-Border Road Freight (South Asia)</strong></td>
+                    <td><strong>Cross-Border Road Handoff (South Asia)</strong></td>
                     <td>FTL / Part-Load Truck</td>
-                    <td>4–7 Days</td>
-                    <td>EXW / CIP / Delivered</td>
-                    <td>Direct factory dispatches to Nepal, Bhutan &amp; Bangladesh</td>
+                    <td>4–7 Days (via Indian Border / Buyer CHA)</td>
+                    <td>EXW Chandigarh / Delivery to Indian Border Port</td>
+                    <td>Dispatches headed to Nepal, Bhutan &amp; Bangladesh borders</td>
                   </tr>
                 </tbody>
               </table>

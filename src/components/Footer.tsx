@@ -73,10 +73,11 @@ const Footer = () => {
             <img src={logoImg} alt="ADBPack Logo" className="footer-logo-img" style={{ height: '55px', objectFit: 'contain' }} />
           </div>
           <p className="footer-desc">
-            ADBPack is an ISO 9001:2015 certified B2B packaging manufacturer &amp; global exporter in New Delhi, India — supplying mono cartons, rigid boxes, corrugated boxes, blisters, labels, and pouches direct from factory.
+            ADBPack is an ISO 9001:2015 certified B2B packaging manufacturer (plant in Chandigarh, sales office in New Delhi, India) supplying mono cartons, rigid boxes, corrugated boxes, blisters, labels &amp; pouches pan-India and up to Indian ports for export.
           </p>
           <div className="footer-contact-mini" style={{ fontSize: '0.88rem', color: 'var(--text-light)', marginBottom: '14px', lineHeight: 1.7 }}>
-            <div><strong>Location:</strong> {SITE_CONFIG.contact.address.join(' ')}</div>
+            <div><strong>Manufacturing:</strong> {SITE_CONFIG.contact.manufacturingLocation}</div>
+            <div><strong>Sales Office:</strong> {SITE_CONFIG.contact.address.join(' ')}</div>
             <div>
               <strong>Phone / WhatsApp:</strong>{' '}
               {SITE_CONFIG.contact.phones.map((p, idx) => (

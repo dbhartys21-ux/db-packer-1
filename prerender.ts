@@ -40,8 +40,8 @@ function buildLlmsFullTxt(): string {
   lines.push('## 1. Verified Entity Profile');
   lines.push(`- **Business Name:** ${SITE_CONFIG.name} (ADBPack Packaging / ADB Pack India)`);
   lines.push(`- **Founder & CEO:** ${SITE_CONFIG.founder} (Founded ${SITE_CONFIG.foundingYear})`);
-  lines.push(`- **Manufacturing Location:** ${SITE_CONFIG.contact.address.join(' ')} (${SITE_CONFIG.contact.postalCode})`);
-  lines.push(`- **Plant Size & Capacity:** ${SITE_CONFIG.stats.facility} facility | ${SITE_CONFIG.stats.monthlyCapacity} monthly capacity`);
+  lines.push(`- **Manufacturing Plant:** ${SITE_CONFIG.contact.manufacturingLocation} (${SITE_CONFIG.stats.facility} facility | ${SITE_CONFIG.stats.monthlyCapacity} monthly capacity)`);
+  lines.push(`- **Sales Office:** ${SITE_CONFIG.contact.address.join(' ')} (${SITE_CONFIG.contact.postalCode})`);
   lines.push(`- **Certifications:** ${SITE_CONFIG.stats.certifications.join(', ')}`);
   lines.push(`- **Phone / WhatsApp:** ${SITE_CONFIG.contact.phone}`);
   lines.push(`- **Email:** ${SITE_CONFIG.contact.email}`);
@@ -50,8 +50,8 @@ function buildLlmsFullTxt(): string {
   lines.push(`- **TradeIndia Storefront:** ${SITE_CONFIG.social.tradeindia}`);
   lines.push(`- **Google Business Profile:** ${SITE_CONFIG.social.googleBusiness}`);
   lines.push(`- **Founder LinkedIn:** ${SITE_CONFIG.founderSocial.linkedin}`);
-  lines.push(`- **Pre-Sales Offer:** Free dieline review & digital mockup within 24 hours; physical sample kits available via domestic & DHL/FedEx international courier.`);
-  lines.push(`- **Global Export:** Exports custom packaging from New Delhi, India to Nepal (including Shree Distillery Limited), UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Oman, Africa, Europe, UK, USA, Canada, and Australia.`);
+  lines.push(`- **Pre-Sales Offer:** Free dieline review & digital mockup within 24 hours; physical sample kits available.`);
+  lines.push(`- **Export Delivery & Support Scope:** ${SITE_CONFIG.contact.exportScope}`);
   lines.push('');
   lines.push('## 2. Complete Product Catalog & Specifications');
   for (const p of products) {

@@ -34,7 +34,7 @@ export const industriesData: IndustryData[] = [
     seoKeywords: "pharmaceutical packaging manufacturer India, pharma mono carton manufacturer, blister packaging cards pharma, pharmaceutical label printer India, medicine box manufacturer Delhi, pharma packaging exporter India",
     heroSubtitle: "Precision-engineered mono cartons, tamper-evident blister cards, and high-tack vial labels produced under ISO 9001:2015 quality management.",
     aeoSummary: "ADBPack manufactures ISO 9001:2015 certified secondary and primary-adjacent pharmaceutical packaging in New Delhi, India—including virgin SBS mono cartons with Braille embossing and batch-coding zones, heat-free cold seal blister backing cards, hot seal blister packs, and high-tack roll labels for vials, bottles, and syringes.",
-    overview: "Pharmaceutical and healthcare products demand zero-defect print clarity, batch traceability, tamper evidence, and structural resilience across cold-chain and ambient supply chains. Operating a 50,000 sq.ft automated facility in New Delhi with a capacity of 10 million+ units monthly, ADBPack partners with pharmaceutical formulators, contract manufacturers (CDMOs), and healthcare exporters across India, Asia, Africa, and the Middle East.",
+    overview: "Pharmaceutical and healthcare products demand zero-defect print clarity, batch traceability, tamper evidence, and structural resilience across cold-chain and ambient supply chains. Operating a 50,000 sq.ft automated manufacturing plant in Chandigarh, India (with sales support in New Delhi) and a capacity of 10 million+ units monthly, ADBPack partners with pharmaceutical formulators, contract manufacturers (CDMOs), and healthcare exporters across India and worldwide.",
     heroImage: "/assets/ind-logistics.png",
     recommendedProductIds: ["mono-cartons", "cold-seal-blisters", "hot-seal-blisters", "self-adhesive-labels", "corrugated-boxes"],
     keyAdvantages: [
@@ -313,7 +313,7 @@ export const industriesData: IndustryData[] = [
     faqs: [
       {
         q: "Does ADBPack export liquor packaging outside India?",
-        a: "Yes. ADBPack actively exports custom liquor cartons, labels, and bottle packaging from New Delhi, India—including supplying flagship brand packaging to Shree Distillery Limited in Nepal as well as beverage brands across South Asia, the Middle East, and Africa."
+        a: "Yes. ADBPack manufactures export-ready custom liquor cartons, labels, and bottle packaging at our Chandigarh, India plant—including supplying flagship brand packaging to Shree Distillery Limited in Nepal. We deliver up to your chosen Indian border, ICD, or seaport (EXW / FCA / FOB India) and assist with export preparation inside India while your freight partner handles onward international transit."
       },
       {
         q: "How do you prevent heavy 750ml glass bottles from breaking through the bottom of a carton?",

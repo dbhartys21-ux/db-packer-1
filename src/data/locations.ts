@@ -37,8 +37,8 @@ export const locationsData: LocationData[] = [
     seoDescription: "Import luxury rigid boxes, perfume/oud cartons, dates canisters & food pouches from India to Dubai & UAE. 8–12 day sea transit to Jebel Ali. Free 24h mockup.",
     seoKeywords: "packaging exporter India to UAE, custom box supplier Dubai, rigid box manufacturer India for UAE, perfume oud box supplier Dubai, mono carton exporter Jebel Ali, Arabic printing packaging India",
     heroBadge: "8–12 Days Sea Freight to Jebel Ali • Arabic & English Printing • ISO 9001:2015",
-    heroSubtitle: "Direct-from-factory luxury rigid boxes, foil-stamped perfume & oud cartons, airtight dates/tea canisters, and waterproof BOPP labels exported from New Delhi to Dubai, Abu Dhabi, Sharjah, and Ajman.",
-    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to brands across Dubai, Abu Dhabi, Sharjah, and the UAE—supporting Arabic/English bilingual offset printing, luxury magnetic rigid boxes for perfumes and oud, food-grade canisters for dates and confectionery, and 8–12 day sea freight to Jebel Ali Port.",
+    heroSubtitle: "Direct-from-factory luxury rigid boxes, foil-stamped perfume & oud cartons, airtight dates/tea canisters, and waterproof BOPP labels manufactured at our Chandigarh plant and delivered up to Indian ports/airports (EXW / FCA / FOB India) for buyers in Dubai, Abu Dhabi, Sharjah, and Ajman.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom packaging at its 50,000 sq.ft plant in Chandigarh, India (with sales office in New Delhi) for brands in Dubai, Abu Dhabi, Sharjah, and the UAE—delivering export-ready goods up to Indian ports/airports (EXW Chandigarh / FCA / FOB Indian Port) and guiding buyers on India-side export steps while their freight forwarder manages onward 8–12 day sea transit to Jebel Ali.",
     marketOverview: "Short ocean transit between India's west-coast ports (Mundra / Nhava Sheva) and Jebel Ali Port makes ADBPack a faster, 30–45% more cost-effective manufacturing alternative to local UAE box fabricators and long-lead Chinese factories. Whether you are a Dubai fragrance house, gourmet dates & chocolate brand, cosmetics distributor, or F&B exporter, our 50,000 sq.ft automated plant delivers Pantone-accurate luxury finishes with moisture-proof export palletization.",
     topDemandSectors: [
       {
@@ -64,28 +64,28 @@ export const locationsData: LocationData[] = [
         mode: "Air Express (DHL / FedEx / Aramex)",
         originAndDestination: "New Delhi (DEL) → Dubai / Abu Dhabi / Sharjah Door",
         transitTime: "3–4 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "Pre-production samples, physical mockups, urgent label & small carton runs"
       },
       {
         mode: "Air Cargo Freight",
         originAndDestination: "IGI Airport (DEL) → DXB / DWC / AUH",
         transitTime: "4–6 Business Days",
-        incoterms: "EXW / FCA / CIP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer carrier continues)",
         idealFor: "Seasonal Ramadan/Eid rigid box launches & mid-volume perfume cartons"
       },
       {
         mode: "LCL Consolidated Ocean Freight",
         originAndDestination: "ICD Tughlakabad / Mundra → Jebel Ali Port",
         transitTime: "10–14 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "1,000–5,000 rigid boxes, paper canisters, or mixed-SKU cosmetic packaging"
       },
       {
         mode: "20ft / 40ft HQ Full Container (FCL)",
         originAndDestination: "Mundra / Nhava Sheva → Jebel Ali / Khalifa Port",
         transitTime: "8–12 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Bulk FMCG mono cartons, corrugated master shippers & high-volume pouches"
       }
     ],
@@ -112,12 +112,12 @@ export const locationsData: LocationData[] = [
     countryParam: "USA / UK / Europe",
     title: "Custom Packaging Exporter from India to USA, UK & Europe",
     seoTitle: "Custom Packaging Exporter India to USA, UK & EU | ADBPack",
-    seoDescription: "Save 30–50% sourcing custom SBS mono cartons, rigid boxes, barrier pouches & labels from India to USA, UK & Europe. FOB/CIF shipping, HS 4819.20, free 24h dieline check.",
+    seoDescription: "Save 30–50% sourcing custom SBS mono cartons, rigid boxes, barrier pouches & labels from India to USA, UK & Europe. EXW Chandigarh / FOB Indian Port, HS 4819.20, free 24h dieline check.",
     seoKeywords: "packaging supplier India for USA, custom box exporter India to UK Europe, India alternative to China packaging, SBS folding carton exporter USA, rigid box manufacturer India for US brands",
     heroBadge: "30–50% Cost Savings vs. Local Printers • China+1 Sourcing • ISO 9001:2015",
     heroSubtitle: "Diversify your packaging supply chain with direct-from-factory SBS mono cartons, luxury rigid boxes, E-flute D2C mailers, and barrier pouches exported from India to North America, the UK, and the European Union.",
-    aeoSummary: "ADBPack is an ISO 9001:2015 certified Indian custom packaging manufacturer exporting virgin SBS folding cartons (HS 4819.20), magnetic rigid boxes, multi-layer barrier pouches, E-flute D2C mailers, and waterproof roll labels to brands in the USA, Canada, UK, Germany, France, and the Netherlands—delivering 30–50% landed cost savings via FOB/CIF sea and air freight.",
-    marketOverview: "North American and European D2C, cosmetics, nutraceutical, specialty tea/coffee, and pharmaceutical brands increasingly choose India under China+1 supply chain strategies. Operating a 50,000 sq.ft automated plant in New Delhi with English-first engineering communication, ADBPack produces retail-ready and Amazon FBA-compliant packaging packed on ISPM-15 heat-treated pallets with full export documentation.",
+    aeoSummary: "ADBPack is an ISO 9001:2015 certified Indian custom packaging manufacturer exporting virgin SBS folding cartons (HS 4819.20), magnetic rigid boxes, multi-layer barrier pouches, E-flute D2C mailers, and waterproof roll labels to brands in the USA, Canada, UK, Germany, France, and the Netherlands—delivering 30–50% landed cost savings delivered up to Indian ports (EXW Chandigarh / FCA / FOB Indian Port) with export guidance inside India while the buyer continues onward transit.",
+    marketOverview: "North American and European D2C, cosmetics, nutraceutical, specialty tea/coffee, and pharmaceutical brands increasingly choose India under China+1 supply chain strategies. Operating a 50,000 sq.ft automated manufacturing plant in Chandigarh (with sales coordination in New Delhi) and English-first engineering communication, ADBPack produces retail-ready and Amazon FBA-compliant packaging packed on ISPM-15 heat-treated pallets with full export documentation.",
     topDemandSectors: [
       {
         title: "30–50% Landed Cost Advantage (China+1 Ready)",
@@ -142,28 +142,28 @@ export const locationsData: LocationData[] = [
         mode: "Air Express Samples & Urgent Runs",
         originAndDestination: "New Delhi (DEL) → USA / UK / EU Door (DHL / FedEx)",
         transitTime: "4–6 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "Pre-production structural samples, urgent label rolls & fast launches"
       },
       {
         mode: "Ocean Freight — UK & Europe",
         originAndDestination: "Mundra / Nhava Sheva → Felixstowe, Rotterdam, Hamburg, Antwerp",
         transitTime: "22–28 Days",
-        incoterms: "FOB / CIF / DDP",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Cosmetic SBS cartons, tea/coffee canisters, D2C mailers & rigid gift sets"
       },
       {
         mode: "Ocean Freight — US East & Gulf Coast",
         originAndDestination: "Mundra / Nhava Sheva → New York/NJ, Savannah, Houston",
         transitTime: "28–34 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Supplement pouches, folding cartons, pharma boxes & retail rigid boxes"
       },
       {
         mode: "Ocean Freight — US West Coast",
         originAndDestination: "Mundra / Nhava Sheva → Los Angeles / Long Beach",
         transitTime: "30–38 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "High-volume FCL container loads for Amazon FBA & California D2C brands"
       }
     ],
@@ -190,12 +190,12 @@ export const locationsData: LocationData[] = [
     countryParam: "Nepal",
     title: "Custom Packaging Manufacturer & Exporter from India to Nepal",
     seoTitle: "Packaging Manufacturer & Exporter from India to Nepal | ADBPack",
-    seoDescription: "Trusted packaging supplier from New Delhi to Nepal (including Shree Distillery Limited). 4–6 day direct road dispatch for liquor cartons, pharma boxes, pouches & labels.",
+    seoDescription: "Trusted packaging manufacturer in Chandigarh, India supplying Nepal brands (including Shree Distillery Limited). Export-ready dispatch up to the Indian border/port for liquor cartons, pharma boxes & labels.",
     seoKeywords: "packaging exporter India to Nepal, liquor carton supplier Nepal, pharma mono carton manufacturer for Nepal, custom box supplier Kathmandu Birgunj, Shree Distillery packaging partner",
-    heroBadge: "4–6 Days Direct Road Dispatch from New Delhi • Trusted by Shree Distillery, Nepal",
-    heroSubtitle: "Proven cross-border packaging partner for Nepali distilleries, pharmaceutical companies, FMCG brands, and tea/spice exporters—direct from our New Delhi plant with fast customs-cleared road freight.",
-    aeoSummary: "ADBPack is a proven custom packaging exporter from New Delhi, India to Nepal—trusted by Shree Distillery Limited for flagship liquor packaging—supplying metallic crash-lock liquor cartons, pharmaceutical mono cartons, blister cards, waterproof bottle roll labels, and flexible pouches via 4–6 day cross-border road freight.",
-    marketOverview: "Because ADBPack's 50,000 sq.ft manufacturing plant is located in New Delhi, we offer one of the fastest land-border transit corridors into Kathmandu, Birgunj, Biratnagar, Pokhara, and Bhairahawa. We already handle recurring cross-border export supply for flagship Nepali brands such as Shree Distillery Limited, delivering zero-defect print quality and smooth India-Nepal customs documentation.",
+    heroBadge: "Manufactured in Chandigarh, India • Delivered up to Indian Border / Port • Trusted by Shree Distillery, Nepal",
+    heroSubtitle: "Proven cross-border packaging partner for Nepali distilleries, pharmaceutical companies, FMCG brands, and tea/spice exporters—direct from our Chandigarh manufacturing plant with delivery up to the Indian border/port and India-side export guidance so your logistics partner can complete Nepal transit.",
+    aeoSummary: "ADBPack is a proven custom packaging manufacturer (50,000 sq.ft plant in Chandigarh, sales office in New Delhi)—trusted by Shree Distillery Limited in Nepal—delivering metallic crash-lock liquor cartons, pharmaceutical mono cartons, blister cards, waterproof bottle roll labels, and flexible pouches up to the Indian border/port (EXW Chandigarh / FOB India) with export guidance inside India.",
+    marketOverview: "With ADBPack's 50,000 sq.ft manufacturing plant in Chandigarh (and sales office in New Delhi), we deliver export-packed consignments up to the Indian border port (Raxaul / Sunauli) or Indian ICD for smooth handover to your Nepal transport/CHA partner, while guiding you on India-side export preparation.",
     topDemandSectors: [
       {
         title: "Distillery, Liquor & Beverage Packaging (Proven Partner)",
@@ -210,7 +210,7 @@ export const locationsData: LocationData[] = [
         desc: "Airtight foil-lined cylindrical paper canisters and high-barrier stand-up pouches engineered to help Nepali tea and spice brands command premium export pricing globally."
       },
       {
-        title: "Direct 4–6 Day Road Freight from New Delhi",
+        title: "Fast Dispatch from Chandigarh Plant to Indian Border Port",
         desc: "Full-truckload (FTL) and part-load dispatches via Raxaul–Birgunj, Sonauli–Bhairahawa, and Jogbani borders with complete Indian export / LC documentation."
       }
     ],
@@ -220,21 +220,21 @@ export const locationsData: LocationData[] = [
         mode: "Full Truck Load (FTL) Road Freight",
         originAndDestination: "New Delhi → Birgunj / Bhairahawa / Kathmandu / Pokhara",
         transitTime: "4–6 Days",
-        incoterms: "EXW / CIP / Delivered Border",
+        incoterms: "EXW Chandigarh / Delivery up to Indian Border Port",
         idealFor: "High-volume distillery cartons, corrugated shippers & FMCG runs"
       },
       {
         mode: "Part-Load Consolidated Truck",
         originAndDestination: "New Delhi → Kathmandu / Biratnagar",
         transitTime: "5–7 Days",
-        incoterms: "EXW / CIP",
+        incoterms: "EXW Chandigarh / Delivery up to Indian Border Port",
         idealFor: "Mid-sized pharma cartons, roll labels, pouches & tea canisters"
       },
       {
         mode: "Air Express (DEL → KTM)",
         originAndDestination: "New Delhi → Tribhuvan Intl. Airport / Kathmandu Door",
         transitTime: "2–3 Business Days",
-        incoterms: "DAP / Airport-to-Airport",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer continues)",
         idealFor: "Pre-production samples, urgent labels & product launch batches"
       }
     ],
@@ -245,8 +245,8 @@ export const locationsData: LocationData[] = [
         a: "Yes. Shree Distillery Limited (Nepal) procures flagship liquor packaging materials from ADBPack India and has publicly endorsed our product quality and delivery reliability."
       },
       {
-        q: "How fast can ADBPack deliver bulk packaging from New Delhi to Kathmandu or Birgunj?",
-        a: "Direct road freight from our New Delhi facility to major Nepal borders (Birgunj / Bhairahawa) and Kathmandu typically takes 4–6 days once production is completed."
+        q: "How does ADBPack deliver bulk packaging from India for Kathmandu or Birgunj buyers?",
+        a: "We manufacture at our Chandigarh plant and deliver within India up to the Indian border port (Raxaul / Sunauli) or your chosen Indian transport hub (EXW Chandigarh / Indian Border Delivery), providing export guidance inside India so your forwarder can complete onward Nepal transit smoothly."
       }
     ]
   },
@@ -260,8 +260,8 @@ export const locationsData: LocationData[] = [
     seoDescription: "ISO 9001:2015 packaging manufacturer exporting custom rigid boxes, perfume cartons, food canisters & pouches from India to Riyadh, Jeddah, Dammam, Doha & Muscat.",
     seoKeywords: "packaging exporter India to Saudi Arabia, custom boxes supplier Riyadh Jeddah Dammam, rigid box manufacturer Qatar Oman Kuwait, Arabic packaging printing India",
     heroBadge: "10–15 Days to Dammam / Jeddah / Hamad Port • Arabic/English Print • ISO 9001:2015",
-    heroSubtitle: "Factory-direct luxury rigid boxes, foil-stamped fragrance cartons, food-grade canisters, and barrier pouches exported from New Delhi to Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain.",
-    aeoSummary: "ADBPack manufactures and exports custom B2B packaging from New Delhi, India to Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha), Oman (Muscat), Kuwait, and Bahrain—offering bilingual Arabic/English offset printing, luxury fragrance rigid boxes, dates & confectionery canisters, and 10–15 day sea freight to major GCC ports.",
+    heroSubtitle: "Factory-direct luxury rigid boxes, foil-stamped fragrance cartons, food-grade canisters, and barrier pouches manufactured in Chandigarh, India and delivered up to Indian ports/airports (EXW / FCA / FOB India) for buyers in Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain.",
+    aeoSummary: "ADBPack manufactures and manufactures custom B2B packaging at its Chandigarh, India plant (sales office in New Delhi) for buyers in Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain—delivering up to Indian ports/airports (EXW Chandigarh / FCA / FOB Indian Port) with India-side export guidance while the buyer's forwarder continues onward GCC sea/air shipping.",
     marketOverview: "Across Saudi Arabia's rapidly expanding Vision 2030 retail, cosmetics, hospitality, and F&B sectors—as well as Qatar, Oman, Kuwait, and Bahrain—brands need dependable, high-capacity packaging factories. ADBPack combines 10M+ monthly unit capacity with luxury tactile finishes (velvet lamination, gold foil, 3D embossing) and moisture-protected container packing suited for Gulf climates.",
     topDemandSectors: [
       {
@@ -287,21 +287,21 @@ export const locationsData: LocationData[] = [
         mode: "Air Express (DHL / FedEx / Aramex)",
         originAndDestination: "New Delhi → Riyadh, Jeddah, Doha, Muscat, Kuwait City",
         transitTime: "3–5 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "Physical samples, mockups & urgent high-value roll labels"
       },
       {
         mode: "Ocean Freight — Eastern GCC",
         originAndDestination: "Mundra / Nhava Sheva → Dammam, Hamad (Doha), Sohar, Khalifa Bin Salman",
         transitTime: "10–14 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Rigid gift boxes, mono cartons, tea/dates canisters & pouches"
       },
       {
         mode: "Ocean Freight — Red Sea (Western KSA)",
         originAndDestination: "Mundra / Nhava Sheva → Jeddah Islamic Port",
         transitTime: "12–16 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Bulk FMCG cartons, pharmaceutical boxes & 5-ply master shippers"
       }
     ],
@@ -313,7 +313,7 @@ export const locationsData: LocationData[] = [
       },
       {
         q: "Which GCC ports do you ship container and palletized orders to?",
-        a: "We regularly quote FOB India or CIF to Dammam, Jeddah, Jebel Ali, Hamad Port (Doha), Sohar/Muscat, Shuwaikh (Kuwait), and Bahrain."
+        a: "We deliver within India up to your chosen Indian port or airport—quoting EXW Chandigarh, FCA Indian Airport/ICD, or FOB Indian Port (Mundra / Nhava Sheva)—and assist with Indian export guidance while your freight forwarder handles onward shipping to Dammam, Jeddah, Jebel Ali, Doha, Muscat, Kuwait, or Bahrain."
       }
     ]
   },
@@ -328,7 +328,7 @@ export const locationsData: LocationData[] = [
     seoKeywords: "packaging manufacturer Delhi NCR, mono carton manufacturer Noida, rigid box manufacturer Gurugram, corrugated box supplier Faridabad Ghaziabad, printing packaging company New Delhi",
     heroBadge: "50,000 Sq.Ft Plant in New Delhi • Fast Delivery Across Noida, Gurugram, Faridabad & Ghaziabad",
     heroSubtitle: "Direct-from-factory custom mono cartons, luxury rigid boxes, printed E-flute D2C mailers, barrier pouches, and roll labels with rapid sampling and dedicated NCR dispatch.",
-    aeoSummary: "ADBPack operates a 50,000 sq.ft ISO 9001:2015, GeM, and MSME certified custom packaging manufacturing plant in New Delhi, serving pharmaceutical, cosmetic, D2C, food, and industrial businesses across Delhi, Noida, Greater Noida, Gurugram, Manesar, Faridabad, Ghaziabad, and pan-India with a 10 million+ monthly unit capacity.",
+    aeoSummary: "ADBPack operates a 50,000 sq.ft ISO 9001:2015, GeM, and MSME certified custom packaging manufacturing plant in Chandigarh with dedicated sales & dispatch support in New Delhi—serving pharmaceutical, cosmetic, D2C, food, and industrial businesses across Delhi, Noida, Greater Noida, Gurugram, Manesar, Faridabad, Ghaziabad, Chandigarh Tricity, and pan-India with a 10 million+ monthly unit capacity.",
     marketOverview: "Working directly with a New Delhi factory eliminates broker markups and makes structural prototyping, Pantone shade matching, and repeat JIT (just-in-time) deliveries across NCR industrial hubs effortless. From D2C skincare startups in Gurugram and electronics/cosmetic brands in Noida to FMCG plants in Faridabad and Ghaziabad, ADBPack handles everything from dieline engineering to final dispatch under one roof.",
     topDemandSectors: [
       {
@@ -376,7 +376,7 @@ export const locationsData: LocationData[] = [
     faqs: [
       {
         q: "Which industrial areas in Delhi NCR does ADBPack deliver to directly?",
-        a: "We dispatch directly from New Delhi to Okhla, Bawana, Patparganj, Naraina, Noida Sectors 1–142, Greater Noida Ecotech, Gurugram Udyog Vihar & IMT Manesar, Faridabad, and Ghaziabad."
+        a: "Manufactured at our Chandigarh plant and coordinated via our New Delhi sales office, we deliver directly across Okhla, Bawana, Patparganj, Naraina, Noida Sectors 1–142, Greater Noida Ecotech, Gurugram Udyog Vihar & IMT Manesar, Faridabad, and Ghaziabad."
       },
       {
         q: "How quickly can I get a written quote for custom boxes in Delhi NCR?",
@@ -391,12 +391,12 @@ export const locationsData: LocationData[] = [
     countryParam: "India — Baddi / Haridwar",
     title: "Pharmaceutical & FMCG Packaging Manufacturer for Baddi & Haridwar",
     seoTitle: "Pharma Packaging Supplier for Baddi & Haridwar | ADBPack",
-    seoDescription: "ISO 9001:2015 pharma mono cartons, cold/hot seal blister cards & vial roll labels dispatched in 24–48h from New Delhi to Baddi, Nalagarh, Haridwar & Dehradun.",
+    seoDescription: "ISO 9001:2015 pharma mono cartons, cold/hot seal blister cards & vial roll labels manufactured at our Chandigarh plant—minutes from Baddi, Nalagarh, Haridwar & Dehradun.",
     seoKeywords: "pharma packaging manufacturer Baddi, mono carton supplier Haridwar, pharmaceutical carton manufacturer Himachal Pradesh, blister card supplier Baddi, pharma label printer Uttarakhand",
     heroBadge: "24–48 Hour Dispatch to Baddi, Nalagarh, Haridwar & Dehradun • ISO 9001:2015",
     heroSubtitle: "Auto-cartoner-ready virgin SBS medicine cartons, cohesive cold-seal blister cards, heat-seal blister packs, and high-tack vial roll labels built for North India's pharmaceutical and nutraceutical manufacturing corridor.",
-    aeoSummary: "ADBPack supplies ISO 9001:2015 certified pharmaceutical and FMCG packaging from its 50,000 sq.ft New Delhi plant to contract manufacturers (CDMOs) and pharma units in Baddi, Nalagarh, Parwanoo (Himachal Pradesh), Haridwar, Roorkee, and Dehradun (Uttarakhand)—offering 24–48 hour surface delivery for mono cartons, blister cards, and roll labels.",
-    marketOverview: "Baddi and Haridwar represent Asia's largest concentration of pharmaceutical, Ayurvedic, nutraceutical, and personal-care formulation plants. Packaging delays stall entire batch releases. ADBPack's 10M+ monthly unit production capacity, high-precision crease control for automatic cartoning machines, and direct overnight highway access from New Delhi give Baddi and Haridwar plants dependable secondary packaging continuity.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified pharmaceutical and FMCG packaging at its 50,000 sq.ft Chandigarh plant (with sales office in New Delhi)—ideally located right next to Baddi, Nalagarh, and Parwanoo (Himachal Pradesh) and directly connected to Haridwar, Roorkee, and Dehradun (Uttarakhand) for rapid surface delivery of mono cartons, blister cards, and roll labels.",
+    marketOverview: "Baddi and Haridwar represent Asia's largest concentration of pharmaceutical, Ayurvedic, nutraceutical, and personal-care formulation plants. Packaging delays stall entire batch releases. ADBPack's 10M+ monthly unit production capacity, high-precision crease control for automatic cartoning machines, and proximity of our Chandigarh manufacturing plant (under 2 hours to Baddi and direct highway access to Haridwar) give Himachal & Uttarakhand pharma plants dependable secondary packaging continuity.",
     topDemandSectors: [
       {
         title: "Auto-Cartoner Ready Medicine Mono Cartons",
@@ -412,28 +412,28 @@ export const locationsData: LocationData[] = [
       },
       {
         title: "24–48 Hour North India Pharma Logistics",
-        desc: "Direct highway connectivity from New Delhi to Baddi–Barotiwala–Nalagarh (BBN) and SIDCUL Haridwar / Selaqui Dehradun with batch QC inspection reports."
+        desc: "Immediate proximity from our Chandigarh manufacturing plant to Baddi–Barotiwala–Nalagarh (BBN) and direct highway connectivity to SIDCUL Haridwar / Selaqui Dehradun with batch QC inspection reports."
       }
     ],
     transitTableTitle: "New Delhi to Baddi & Haridwar Pharma Dispatch Matrix",
     transitTable: [
       {
         mode: "Dedicated Pharma Highway Surface",
-        originAndDestination: "New Delhi → SIDCUL Haridwar, Roorkee, Selaqui (Dehradun)",
+        originAndDestination: "Chandigarh Plant → SIDCUL Haridwar, Roorkee, Selaqui (Dehradun)",
         transitTime: "18–24 Hours Post-QC",
         incoterms: "Ex-Factory / Door Delivery",
         idealFor: "Pharma mono cartons, FMCG cartons, roll labels & 5-ply shippers"
       },
       {
         mode: "Dedicated Himachal Pharma Surface",
-        originAndDestination: "New Delhi → Baddi, Barotiwala, Nalagarh, Parwanoo, Solan",
+        originAndDestination: "Chandigarh Plant → Baddi, Barotiwala, Nalagarh, Parwanoo, Solan",
         transitTime: "24–36 Hours Post-QC",
         incoterms: "Ex-Factory / Door Delivery",
         idealFor: "Tablet strip cartons, syrup boxes, cold/hot seal blister cards & labels"
       },
       {
         mode: "Urgent Sample & Batch Courier",
-        originAndDestination: "New Delhi → Baddi / Haridwar QA Labs",
+        originAndDestination: "Chandigarh Plant → Baddi / Haridwar QA Labs",
         transitTime: "24 Hours",
         incoterms: "Door Courier",
         idealFor: "Shade cards, pre-production carton dummies & machine-trial batches"
@@ -461,8 +461,8 @@ export const locationsData: LocationData[] = [
     seoDescription: "Import FSC-aligned mono cartons, luxury rigid boxes, stand-up pouches & wine/spirits canisters from India to Sydney, Melbourne, Brisbane & Auckland. Free 24h quote.",
     seoKeywords: "packaging exporter India to Australia, custom box supplier Sydney Melbourne, mono carton manufacturer India for Australia, rigid box exporter New Zealand, stand up pouch supplier Australia, wine bottle packaging Australia",
     heroBadge: "India–Australia ECTA Trade Advantage • Direct to Sydney, Melbourne & Auckland • ISO 9001:2015",
-    heroSubtitle: "Factory-direct mono cartons, flat-collapsible luxury rigid boxes, high-barrier coffee & supplement pouches, and wine/spirits canisters exported from New Delhi to Australia and New Zealand.",
-    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to brands in Sydney, Melbourne, Brisbane, Perth, and Auckland—leveraging India–Australia ECTA tariff benefits to deliver 30–45% savings on mono cartons (HS 4819.20), flat-collapsible rigid boxes, stand-up barrier pouches, and wine/spirits canisters with ISPM-15 export palletization.",
+    heroSubtitle: "Factory-direct mono cartons, flat-collapsible luxury rigid boxes, high-barrier coffee & supplement pouches, and wine/spirits canisters manufactured at our Chandigarh, India plant and delivered up to Indian ports/airports (EXW / FCA / FOB India) for buyers in Australia and New Zealand.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom packaging at its 50,000 sq.ft Chandigarh, India plant for brands in Sydney, Melbourne, Brisbane, Perth, and Auckland—delivering ISPM-15 export-palletized orders up to Indian ports/airports (EXW Chandigarh / FCA / FOB Indian Port) with India-side export guidance while the buyer's freight forwarder continues onward ocean/air transit.",
     marketOverview: "Australian and New Zealand consumer brands in wellness, specialty coffee, craft wine & spirits, skincare, and e-commerce face steep local printing costs and long lead times. Under the India–Australia Economic Cooperation and Trade Agreement (ECTA), importing custom printed paperboard cartons, rigid gift boxes, and flexible barrier pouches from ADBPack combines duty competitiveness with English-first structural engineering and reliable ISPM-15 phytosanitary export compliance.",
     topDemandSectors: [
       {
@@ -488,28 +488,28 @@ export const locationsData: LocationData[] = [
         mode: "Air Express (DHL / FedEx)",
         originAndDestination: "New Delhi (DEL) → Sydney / Melbourne / Brisbane / Auckland",
         transitTime: "4–6 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "Pre-production physical mockups, sample kits & urgent label rolls"
       },
       {
         mode: "Air Cargo Freight",
         originAndDestination: "IGI Airport (DEL) → SYD / MEL / BNE / AKL",
         transitTime: "6–8 Business Days",
-        incoterms: "EXW / FCA / CIP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer carrier continues)",
         idealFor: "Urgent retail launches, cosmetic cartons & high-value rigid boxes"
       },
       {
         mode: "LCL Consolidated Ocean Freight",
         originAndDestination: "Nhava Sheva / Mundra → Sydney / Melbourne / Auckland",
         transitTime: "24–32 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "1,000–5,000 collapsible rigid boxes, canisters & mixed-SKU orders"
       },
       {
         mode: "20ft / 40ft HQ Full Container (FCL)",
         originAndDestination: "Mundra / Nhava Sheva → Port Botany / Melbourne / Tauranga",
         transitTime: "20–28 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "High-volume mono cartons, E-flute D2C mailers & food pouches"
       }
     ],
@@ -536,7 +536,7 @@ export const locationsData: LocationData[] = [
     seoKeywords: "packaging exporter India to Africa, pharma carton supplier Kenya Nigeria, blister card exporter Africa, mono carton manufacturer India for Mombasa Lagos, FMCG pouch supplier South Africa Ghana",
     heroBadge: "Direct to Mombasa, Lagos, Durban & Dar es Salaam • Pharma & FMCG Export • ISO 9001:2015",
     heroSubtitle: "High-volume pharmaceutical mono cartons, cold/hot seal blister cards, waterproof roll labels, laminated FMCG pouches, and export corrugated cartons shipped from India to East, West, and Southern Africa.",
-    aeoSummary: "ADBPack is an ISO 9001:2015 certified custom packaging exporter in New Delhi, India supplying pharmaceutical, OTC healthcare, spirits, and FMCG brands across Kenya (Mombasa/Nairobi), Nigeria (Lagos), South Africa (Durban/Johannesburg), Ghana, Tanzania, and Uganda with virgin SBS pharma cartons, blister cards, barrier pouches, and high-ECT master shippers.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom packaging at its Chandigarh, India plant (sales office in New Delhi) for pharmaceutical, OTC healthcare, spirits, and FMCG buyers across Kenya, Nigeria, South Africa, Ghana, Tanzania, and Uganda—delivering export-packed orders up to Indian ports/airports (EXW Chandigarh / FCA / FOB Indian Port) with export guidance inside India with virgin SBS pharma cartons, blister cards, barrier pouches, and high-ECT master shippers.",
     marketOverview: "Rapidly expanding pharmaceutical formulation plants, beverage bottlers, cosmetics brands, and FMCG packagers across Kenya, Nigeria, South Africa, Ghana, Tanzania, and Ethiopia rely on Indian converters for consistent virgin paperboard quality and multi-color offset precision. ADBPack's 10M+ monthly unit capacity and moisture-barrier export wrapping protect packaging through tropical sea transit into Mombasa, Apapa/Tin Can Island (Lagos), Tema, Dar es Salaam, and Durban.",
     topDemandSectors: [
       {
@@ -562,28 +562,28 @@ export const locationsData: LocationData[] = [
         mode: "Air Express (DHL / FedEx / Aramex)",
         originAndDestination: "New Delhi (DEL) → Nairobi / Lagos / Johannesburg / Accra",
         transitTime: "4–6 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "QA carton dummies, physical print proofs & urgent label samples"
       },
       {
         mode: "Air Cargo Freight",
         originAndDestination: "IGI Airport (DEL) → NBO / LOS / JNB / ACC / DAR",
         transitTime: "5–8 Business Days",
-        incoterms: "EXW / FCA / CIP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer carrier continues)",
         idealFor: "Urgent pharmaceutical batch cartons & blister backing cards"
       },
       {
         mode: "20ft / 40ft Ocean Freight (East Africa)",
         originAndDestination: "Mundra / Nhava Sheva → Mombasa / Dar es Salaam",
         transitTime: "12–18 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Bulk pharma mono cartons, pouches & corrugated master boxes"
       },
       {
         mode: "20ft / 40ft Ocean Freight (West & Southern Africa)",
         originAndDestination: "Mundra / Nhava Sheva → Lagos (Apapa) / Tema / Durban",
         transitTime: "24–35 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Container-load FMCG cartons, labels, canisters & liquor boxes"
       }
     ],
@@ -609,8 +609,8 @@ export const locationsData: LocationData[] = [
     seoDescription: "Import bilingual English/French mono cartons, luxury rigid boxes, nutraceutical pouches & E-flute mailers from India to Toronto, Vancouver & Montreal. Free 24h mockup.",
     seoKeywords: "packaging exporter India to Canada, custom boxes supplier Toronto Vancouver, bilingual English French packaging India, rigid box exporter Canada, nutraceutical carton manufacturer Canada, India vs China packaging Canada",
     heroBadge: "Bilingual EN/FR Pre-Press • China+1 India Sourcing • ISO 9001:2015 Certified",
-    heroSubtitle: "Bilingual English/French custom mono cartons, flat-collapsible luxury rigid boxes, barrier supplement pouches, and E-flute D2C mailer boxes exported from New Delhi to Toronto, Vancouver, Montreal, and Calgary.",
-    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to Canadian brands in Toronto, Vancouver, Montreal, and Calgary—supporting bilingual English/French regulatory typography, flat-collapsible magnetic rigid boxes, Health Canada-ready supplement cartons and pouches, and low-MOQ China+1 factory pricing.",
+    heroSubtitle: "Bilingual English/French custom mono cartons, flat-collapsible luxury rigid boxes, barrier supplement pouches, and E-flute D2C mailer boxes manufactured at our Chandigarh, India plant and delivered up to Indian ports/airports (EXW / FCA / FOB India) for buyers in Toronto, Vancouver, Montreal, and Calgary.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom packaging at its Chandigarh, India plant for Canadian brands in Toronto, Vancouver, Montreal, and Calgary—delivering export-ready orders up to Indian ports/airports (EXW Chandigarh / FCA / FOB Indian Port) with India-side export guidance while your freight forwarder handles onward Canada transit.",
     marketOverview: "Canadian D2C, nutraceutical, beauty, gourmet food, and cannabis-adjacent wellness brands are rapidly diversifying away from high-tariff supply chains toward ISO-certified Indian packaging plants. ADBPack delivers Pantone-exact bilingual English/French print verification, 100% recyclable SBS/Kraft boards, and flat-packed container optimization directly to the Ports of Vancouver, Montreal, and Prince Rupert.",
     topDemandSectors: [
       {
@@ -636,28 +636,28 @@ export const locationsData: LocationData[] = [
         mode: "Air Express (DHL / FedEx)",
         originAndDestination: "New Delhi (DEL) → Toronto / Vancouver / Montreal / Calgary",
         transitTime: "4–6 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "Pre-production dieline samples, physical mockups & urgent label rolls"
       },
       {
         mode: "Air Cargo Freight",
         originAndDestination: "IGI Airport (DEL) → YYZ / YVR / YUL",
         transitTime: "6–9 Business Days",
-        incoterms: "EXW / FCA / CIP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer carrier continues)",
         idealFor: "Urgent retail launches, holiday gift rigid boxes & promo runs"
       },
       {
         mode: "Ocean Freight — East Coast (Montreal / Toronto Rail)",
         originAndDestination: "Mundra / Nhava Sheva → Port of Montreal / Toronto ICD",
         transitTime: "28–36 Days",
-        incoterms: "FOB / CIF / DDP",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Bulk mono cartons, collapsible rigid boxes & E-flute mailers"
       },
       {
         mode: "Ocean Freight — West Coast (Vancouver)",
         originAndDestination: "Mundra / Nhava Sheva → Port of Vancouver",
         transitTime: "30–38 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "FCL & LCL supplement pouches, paper canisters & retail cartons"
       }
     ],
@@ -683,8 +683,8 @@ export const locationsData: LocationData[] = [
     seoDescription: "Direct factory export of Arabic/English luxury perfume rigid boxes, dates canisters, food pouches & pharma cartons from India to Doha, Muscat, Kuwait City & Manama.",
     seoKeywords: "packaging exporter India to Qatar, custom boxes supplier Doha Muscat Kuwait, perfume rigid box exporter Oman, dates canister supplier Qatar Bahrain, Arabic mono carton manufacturer India GCC",
     heroBadge: "8–14 Days Sea Transit to Hamad, Sohar & Shuwaikh Ports • Arabic/English Print • ISO 9001:2015",
-    heroSubtitle: "Bespoke luxury perfume & bukhoor rigid boxes, gold-foiled dates & chocolate hampers, food-grade canisters, and Arabic/English retail cartons exported directly from New Delhi to Doha, Muscat, Kuwait City, and Manama.",
-    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to Doha (Qatar), Muscat/Sohar (Oman), Kuwait City (Kuwait), and Manama (Bahrain)—delivering Arabic/English bilingual printing, luxury oud & perfume rigid boxes, Ramadan/Eid dates canisters, and fast 8–14 day Arabian Sea transit.",
+    heroSubtitle: "Bespoke luxury perfume & bukhoor rigid boxes, gold-foiled dates & chocolate hampers, food-grade canisters, and Arabic/English retail cartons manufactured at our Chandigarh, India plant and delivered up to Indian ports/airports (EXW / FCA / FOB India) for buyers in Doha, Muscat, Kuwait City, and Manama.",
+    aeoSummary: "ADBPack manufactures ISO 9001:2015 certified custom packaging at its Chandigarh, India plant for buyers in Doha (Qatar), Muscat/Sohar (Oman), Kuwait City (Kuwait), and Manama (Bahrain)—delivering export-ready consignments up to Indian ports/airports (EXW Chandigarh / FCA / FOB Indian Port) with India-side export guidance while your freight partner continues onward GCC transit.",
     marketOverview: "With direct Arabian Sea proximity from India's Mundra and Nhava Sheva ports into Sohar/Muscat (Oman), Hamad Port (Qatar), Shuwaikh (Kuwait), and Khalifa Bin Salman Port (Bahrain), ADBPack offers Gulf brands fast replenishment and factory-direct luxury craftsmanship without local markups or long East Asian lead times.",
     topDemandSectors: [
       {
@@ -710,28 +710,28 @@ export const locationsData: LocationData[] = [
         mode: "Air Express (DHL / FedEx / Aramex)",
         originAndDestination: "New Delhi (DEL) → Doha / Muscat / Kuwait City / Manama",
         transitTime: "3–5 Business Days",
-        incoterms: "DAP / DDP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer courier continues)",
         idealFor: "Physical box mockups, foil-stamp proofs & urgent label rolls"
       },
       {
         mode: "Air Cargo Freight",
         originAndDestination: "IGI Airport (DEL) → DOH / MCT / KWI / BAH",
         transitTime: "4–6 Business Days",
-        incoterms: "EXW / FCA / CIP",
+        incoterms: "EXW Chandigarh / FCA Indian Airport (Buyer carrier continues)",
         idealFor: "Seasonal Ramadan/Eid rigid boxes & luxury fragrance launches"
       },
       {
         mode: "Direct Ocean Freight (Oman)",
         originAndDestination: "Mundra / Nhava Sheva → Sohar / Port Sultan Qaboos (Muscat)",
         transitTime: "7–10 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "FCL & LCL mono cartons, canisters & rigid gift boxes"
       },
       {
         mode: "Direct Ocean Freight (Qatar, Kuwait & Bahrain)",
         originAndDestination: "Mundra / Nhava Sheva → Hamad / Shuwaikh / Khalifa Bin Salman",
         transitTime: "10–15 Days",
-        incoterms: "FOB / CIF",
+        incoterms: "EXW Chandigarh / FOB Indian Port (Buyer continues from Indian port)",
         idealFor: "Bulk luxury boxes, FMCG cartons, pouches & master shippers"
       }
     ],
@@ -739,7 +739,7 @@ export const locationsData: LocationData[] = [
     faqs: [
       {
         q: "How quickly can ADBPack deliver custom perfume rigid boxes to Doha, Muscat, or Kuwait City?",
-        a: "Production takes 10–15 business days after sample approval, followed by 3–5 days via air express or 7–15 days via direct ocean freight from Mundra/Nhava Sheva to Oman, Qatar, Kuwait, or Bahrain."
+        a: "Production at our Chandigarh plant takes 10–15 business days after sample approval, followed by Indian domestic delivery up to your chosen Indian port or airport (EXW Chandigarh / FCA / FOB Indian Port); from the Indian port onward, your freight forwarder manages air (3–5 days) or ocean (7–15 days) transit to Oman, Qatar, Kuwait, or Bahrain."
       },
       {
         q: "Do you handle custom Arabic calligraphy foil stamping and GCC labeling?",

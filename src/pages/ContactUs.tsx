@@ -282,8 +282,13 @@ const ContactUs = () => {
                 <li style={{ display: 'flex', gap: '15px' }}>
                   <MapPin size={24} className="detail-icon" style={{ color: 'var(--primary-color)', flexShrink: 0, marginTop: '3px' }} />
                   <div>
-                    <h4 style={{ fontSize: '1rem', fontWeight: '700', marginBottom: '5px', color: 'var(--text-color)' }}>Manufacturing Location</h4>
-                    <p style={{ fontSize: '0.92rem', color: 'var(--text-light)', margin: 0 }}>{SITE_CONFIG.contact.address.join(' ')}</p>
+                    <h4 style={{ fontSize: '1rem', fontWeight: '700', marginBottom: '5px', color: 'var(--text-color)' }}>Manufacturing &amp; Office Locations</h4>
+                    <p style={{ fontSize: '0.92rem', color: 'var(--text-light)', margin: '0 0 4px 0' }}>
+                      <strong>Manufacturing Plant:</strong> {SITE_CONFIG.contact.manufacturingLocation}
+                    </p>
+                    <p style={{ fontSize: '0.92rem', color: 'var(--text-light)', margin: 0 }}>
+                      <strong>Sales Office:</strong> {SITE_CONFIG.contact.address.join(' ')}
+                    </p>
                   </div>
                 </li>
                 <li style={{ display: 'flex', gap: '15px' }}>

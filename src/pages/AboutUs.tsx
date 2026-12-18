@@ -11,17 +11,17 @@ const AboutUs = () => {
   const timelineMilestones = [
     { year: "2018", title: "Company Founded", desc: "ADBPack was established with a small production unit, serving local manufacturing businesses with corrugated solutions." },
     { year: "2020", title: "ISO 9001 Certification & Expansion", desc: "Obtained ISO 9001:2015 registration and expanded production facility to 20,000 sq.ft to support large retail clients." },
-    { year: "2023", title: "State-of-the-Art facility", desc: "Inaugurated a fully-equipped 50,000 sq.ft manufacturing plant with modern offset printing and automated carton lines." },
+    { year: "2023", title: "State-of-the-Art Chandigarh Facility", desc: "Inaugurated a fully-equipped 50,000 sq.ft manufacturing plant in Chandigarh, India with modern offset printing and automated carton lines." },
     { year: "2026", title: "B2B E-Procurement", desc: "Registered on GeM (Government e Marketplace) and rolled out customized flexible pouches and adhesive label production lines." }
   ];
 
   return (
     <div className="page-container about-page-container">
       <SEOHead
-        title="About ADBPack — ISO 9001:2015 Packaging Manufacturer & Exporter in New Delhi, India"
-        description="Founded in 2018 by Latika Upadhyay, ADBPack is an ISO 9001:2015 certified B2B packaging manufacturer & exporter in New Delhi with a 50,000 sq.ft plant and 10M+ monthly unit capacity."
+        title="About ADBPack — ISO 9001:2015 Packaging Manufacturer (Chandigarh & New Delhi, India)"
+        description="Founded in 2018 by Latika Upadhyay, ADBPack operates a 50,000 sq.ft ISO 9001:2015 manufacturing plant in Chandigarh (with sales office in New Delhi) producing 10M+ units/month."
         canonicalPath="/about"
-        keywords="packaging company Delhi, ISO certified packaging manufacturer India, packaging exporter India, about ADBPack, Latika Upadhyay ADBPack"
+        keywords="packaging manufacturer Chandigarh, packaging company Delhi, ISO certified packaging manufacturer India, packaging exporter India, about ADBPack, Latika Upadhyay ADBPack"
         schema={[
           organizationSchema(),
           {
@@ -63,7 +63,7 @@ const AboutUs = () => {
                 Founded on the principles of quality and reliability, ADBPack has grown to become a leading provider of innovative packaging solutions. We understand that packaging is more than just a box or a wrap; it is the first impression of your product, the safeguard during transit, and a reflection of your brand's commitment to quality.
               </p>
               <p>
-                Our team of experienced professionals works closely with clients across diverse industries to develop customized packaging strategies that not only protect their products but also optimize their supply chain efficiency and reduce environmental impact.
+                Our team of experienced professionals works closely with clients across diverse industries—manufacturing at our 50,000 sq.ft automated plant in Chandigarh, India with sales &amp; dispatch coordination from New Delhi. For international buyers, we deliver export-ready packaging across India up to your chosen Indian port or airport (EXW / FCA / FOB India) and guide you through Indian export preparation while your freight forwarder handles onward international transit.
               </p>
             </motion.div>
             <motion.div

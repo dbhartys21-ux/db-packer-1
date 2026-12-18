@@ -125,7 +125,7 @@ const IndustryDetails = () => {
           <div style={{ marginTop: '56px' }}>
             <h2>{industry.specTableTitle}</h2>
             <p style={{ color: 'var(--text-light)', marginBottom: '12px' }}>
-              Compare material grades, value-adding finishes, and minimum order quantities (MOQ) engineered at our New Delhi plant:
+              Compare material grades, value-adding finishes, and minimum order quantities (MOQ) engineered at our Chandigarh manufacturing plant:
             </p>
             <div className="aeo-table-wrapper">
               <table className="aeo-spec-table">

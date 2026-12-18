@@ -23,7 +23,7 @@ export const productSEO: Record<string, {
       },
       {
         q: "Can ADBPack supply mono cartons for international export orders?",
-        a: "Yes. ADBPack exports custom folding cartons from India to brands in the Middle East, Europe, North America, Africa, and South Asia. Cartons are shipped flat-packed, shrink-wrapped, and palletized in export-grade master shippers."
+        a: "Yes. ADBPack manufactures export-ready folding cartons at our Chandigarh, India plant for brands targeting the Middle East, Europe, North America, Africa, and South Asia. Cartons are shipped flat-packed, shrink-wrapped, and palletized up to your chosen Indian port or airport (EXW Chandigarh / FCA / FOB Indian Port), with export guidance inside India so your freight forwarder can continue onward international transit."
       }
     ]
   },
@@ -38,7 +38,7 @@ export const productSEO: Record<string, {
       },
       {
         q: "Does ADBPack supply custom luxury rigid boxes across New Delhi NCR and worldwide?",
-        a: "Yes. From our 50,000 sq.ft ISO 9001:2015 plant in New Delhi, we supply direct factory rigid gift and cosmetic boxes across Delhi NCR (Okhla, Noida, Gurugram, Faridabad, Ghaziabad), pan-India, and export flat-collapsible and assembled rigid boxes to UAE, UK, Europe, USA, and Nepal."
+        a: "Yes. From our 50,000 sq.ft ISO 9001:2015 manufacturing plant in Chandigarh (with sales support in New Delhi), we supply direct factory rigid gift and cosmetic boxes across Delhi NCR (Okhla, Noida, Gurugram, Faridabad, Ghaziabad), Chandigarh Tricity, pan-India, and deliver export-packed collapsible or assembled rigid boxes up to Indian ports/airports (EXW / FCA / FOB India) for international buyers."
       },
       {
         q: "Do you provide custom inserts inside rigid boxes?",
