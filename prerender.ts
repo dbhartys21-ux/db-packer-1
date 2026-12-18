@@ -5,6 +5,7 @@ import { products } from './src/data/products.ts';
 import { industriesData } from './src/data/industries.ts';
 import { locationsData } from './src/data/locations.ts';
 import { resourceGuides, glossaryTerms } from './src/data/resources.ts';
+import { caseStudiesData } from './src/data/caseStudies.ts';
 import { productSEO } from './src/config/productSEO.ts';
 import { SITE_CONFIG, SITE_URL } from './src/config/site.ts';
 
@@ -18,12 +19,14 @@ const routes = [
   '/industries',
   '/export',
   '/resources',
+  '/case-studies',
   '/quote',
   '/contact',
   ...products.map((p) => `/product/${p.id}`),
   ...industriesData.map((i) => `/industries/${i.slug}`),
   ...locationsData.map((l) => `/locations/${l.slug}`),
-  ...resourceGuides.map((g) => `/resources/${g.slug}`)
+  ...resourceGuides.map((g) => `/resources/${g.slug}`),
+  ...caseStudiesData.map((c) => `/case-studies/${c.slug}`)
 ];
 
 function buildLlmsFullTxt(): string {
@@ -116,6 +119,17 @@ function buildLlmsFullTxt(): string {
     lines.push(`- **${t.term}:** ${t.definition}`);
   }
   lines.push('');
+  lines.push(`## 6. Verified B2B & Export Case Studies (${SITE_URL}/case-studies)`);
+  for (const cs of caseStudiesData) {
+    lines.push('');
+    lines.push(`### ${cs.title} (${SITE_URL}/case-studies/${cs.slug})`);
+    lines.push(cs.aeoSummary);
+    lines.push('');
+    for (const row of cs.deliverablesTable) {
+      lines.push(`- **${row.parameter}:** ${row.specification}`);
+    }
+  }
+  lines.push('');
   return lines.join('\n');
 }
 
@@ -172,9 +186,9 @@ ${routes
     const priority =
       url === '/'
         ? '1.0'
-        : url === '/products' || url === '/industries' || url === '/export' || url === '/resources'
+        : url === '/products' || url === '/industries' || url === '/export' || url === '/resources' || url === '/case-studies'
         ? '0.9'
-        : url.startsWith('/product/') || url.startsWith('/industries/') || url.startsWith('/locations/')
+        : url.startsWith('/product/') || url.startsWith('/industries/') || url.startsWith('/locations/') || url.startsWith('/case-studies/')
         ? '0.85'
         : url.startsWith('/resources/')
         ? '0.8'

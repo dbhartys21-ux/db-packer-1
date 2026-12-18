@@ -115,9 +115,13 @@ const Footer = () => {
             <li><Link to="/products">Products Catalog</Link></li>
             <li><Link to="/industries">Industries We Serve</Link></li>
             <li><Link to="/export">Global Export Desk</Link></li>
+            <li><Link to="/case-studies">Export Case Studies</Link></li>
             <li><Link to="/resources">CBM Calculator &amp; Guides</Link></li>
             <li><Link to="/locations/packaging-exporter-uae-dubai">UAE &amp; Dubai Export</Link></li>
             <li><Link to="/locations/packaging-exporter-usa-uk-europe">USA, UK &amp; Europe Export</Link></li>
+            <li><Link to="/locations/packaging-exporter-australia-new-zealand">Australia &amp; NZ Export</Link></li>
+            <li><Link to="/locations/packaging-exporter-canada">Canada Export</Link></li>
+            <li><Link to="/locations/packaging-exporter-africa-kenya-nigeria">Africa Export</Link></li>
             <li><Link to="/locations/packaging-manufacturer-delhi-ncr">Delhi NCR Factory</Link></li>
             <li><Link to="/about">About Us</Link></li>
             <li><Link to="/quote">Request Quote</Link></li>

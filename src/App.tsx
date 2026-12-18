@@ -14,6 +14,8 @@ import ExportPage from './pages/ExportPage';
 import LocationDetails from './pages/LocationDetails';
 import Resources from './pages/Resources';
 import GuideDetails from './pages/GuideDetails';
+import CaseStudies from './pages/CaseStudies';
+import CaseStudyDetails from './pages/CaseStudyDetails';
 import NotFound from './pages/NotFound';
 import ScrollToTop from './components/ScrollToTop';
 import FloatingWidgets from './components/FloatingWidgets';
@@ -37,6 +39,8 @@ export function AppRoutes() {
           <Route path="/locations/:slug" element={<LocationDetails />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/resources/:slug" element={<GuideDetails />} />
+          <Route path="/case-studies" element={<CaseStudies />} />
+          <Route path="/case-studies/:slug" element={<CaseStudyDetails />} />
           <Route path="/quote" element={<RequestQuote />} />
           <Route path="/contact" element={<ContactUs />} />
           <Route path="*" element={<NotFound />} />

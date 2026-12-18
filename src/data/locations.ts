@@ -450,6 +450,302 @@ export const locationsData: LocationData[] = [
         a: "Yes. We manufacture pharma mono cartons with dedicated unvarnished zones for thermal/inkjet/laser batch & expiry printing, Braille embossing, and high-contrast GS1/2D DataMatrix barcodes."
       }
     ]
+  },
+  {
+    slug: "packaging-exporter-australia-new-zealand",
+    regionLabel: "Australia & New Zealand Export Corridor",
+    shortTitle: "Australia & New Zealand",
+    countryParam: "Australia / New Zealand",
+    title: "Custom Packaging Manufacturer & Exporter from India to Australia & New Zealand",
+    seoTitle: "Packaging Exporter from India to Australia & NZ | ADBPack",
+    seoDescription: "Import FSC-aligned mono cartons, luxury rigid boxes, stand-up pouches & wine/spirits canisters from India to Sydney, Melbourne, Brisbane & Auckland. Free 24h quote.",
+    seoKeywords: "packaging exporter India to Australia, custom box supplier Sydney Melbourne, mono carton manufacturer India for Australia, rigid box exporter New Zealand, stand up pouch supplier Australia, wine bottle packaging Australia",
+    heroBadge: "India–Australia ECTA Trade Advantage • Direct to Sydney, Melbourne & Auckland • ISO 9001:2015",
+    heroSubtitle: "Factory-direct mono cartons, flat-collapsible luxury rigid boxes, high-barrier coffee & supplement pouches, and wine/spirits canisters exported from New Delhi to Australia and New Zealand.",
+    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to brands in Sydney, Melbourne, Brisbane, Perth, and Auckland—leveraging India–Australia ECTA tariff benefits to deliver 30–45% savings on mono cartons (HS 4819.20), flat-collapsible rigid boxes, stand-up barrier pouches, and wine/spirits canisters with ISPM-15 export palletization.",
+    marketOverview: "Australian and New Zealand consumer brands in wellness, specialty coffee, craft wine & spirits, skincare, and e-commerce face steep local printing costs and long lead times. Under the India–Australia Economic Cooperation and Trade Agreement (ECTA), importing custom printed paperboard cartons, rigid gift boxes, and flexible barrier pouches from ADBPack combines duty competitiveness with English-first structural engineering and reliable ISPM-15 phytosanitary export compliance.",
+    topDemandSectors: [
+      {
+        title: "Wine, Craft Gin & Spirits Presentation Packaging",
+        desc: "Heavy 400–450 GSM MetPET mono cartons, spiral-wound composite canisters, and foil-stamped rigid gift boxes engineered for 750ml bottles shipped across NSW, Victoria, South Australia, and NZ."
+      },
+      {
+        title: "Nutraceutical, Protein & Specialty Coffee Pouches",
+        desc: "Food-grade PET/AL/PE and recyclable mono-material stand-up zipper pouches with one-way degassing valves and high-definition rotogravure or digital prototype runs."
+      },
+      {
+        title: "Flat-Collapsible Rigid Boxes for E-Commerce & Skincare",
+        desc: "Ships completely flat to cut ocean and air CBM freight costs by up to 65% while assembling in seconds into heavy 2.0–2.5mm magnetic closure luxury boxes."
+      },
+      {
+        title: "Biosecurity-Ready ISPM-15 Export Palletization",
+        desc: "Heat-treated ISPM-15 pallets, moisture-barrier inner poly liners, and complete Certificate of Origin / packing list documentation ready for Australian Border Force & MPI clearance."
+      }
+    ],
+    transitTableTitle: "India to Australia & New Zealand Freight & Transit Matrix",
+    transitTable: [
+      {
+        mode: "Air Express (DHL / FedEx)",
+        originAndDestination: "New Delhi (DEL) → Sydney / Melbourne / Brisbane / Auckland",
+        transitTime: "4–6 Business Days",
+        incoterms: "DAP / DDP",
+        idealFor: "Pre-production physical mockups, sample kits & urgent label rolls"
+      },
+      {
+        mode: "Air Cargo Freight",
+        originAndDestination: "IGI Airport (DEL) → SYD / MEL / BNE / AKL",
+        transitTime: "6–8 Business Days",
+        incoterms: "EXW / FCA / CIP",
+        idealFor: "Urgent retail launches, cosmetic cartons & high-value rigid boxes"
+      },
+      {
+        mode: "LCL Consolidated Ocean Freight",
+        originAndDestination: "Nhava Sheva / Mundra → Sydney / Melbourne / Auckland",
+        transitTime: "24–32 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "1,000–5,000 collapsible rigid boxes, canisters & mixed-SKU orders"
+      },
+      {
+        mode: "20ft / 40ft HQ Full Container (FCL)",
+        originAndDestination: "Mundra / Nhava Sheva → Port Botany / Melbourne / Tauranga",
+        transitTime: "20–28 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "High-volume mono cartons, E-flute D2C mailers & food pouches"
+      }
+    ],
+    recommendedProductIds: ["rigid-boxes", "mono-cartons", "pouches", "canister-boxes", "corrugated-boxes"],
+    faqs: [
+      {
+        q: "Does ADBPack provide ISPM-15 heat-treated pallets and ECTA export documentation for Australia?",
+        a: "Yes. Every ocean and palletized shipment to Australia and New Zealand is packed on certified ISPM-15 heat-treated pallets with moisture-proof wrapping, Commercial Invoice, Packing List, HS 4819.20 classification, and Certificate of Origin support."
+      },
+      {
+        q: "How can Australian brands minimize shipping costs on luxury rigid boxes from India?",
+        a: "Ordering collapsible (fold-flat) magnetic rigid boxes cuts packed volume by up to 65% compared to pre-assembled boxes, allowing far more units per LCL pallet or 20ft container while maintaining the exact same 2.0–2.5mm luxury feel."
+      }
+    ]
+  },
+  {
+    slug: "packaging-exporter-africa-kenya-nigeria",
+    regionLabel: "Africa Export Corridor (Kenya, Nigeria, South Africa & East/West Africa)",
+    shortTitle: "Africa (Kenya, Nigeria, SA)",
+    countryParam: "Africa (Kenya / Nigeria / South Africa)",
+    title: "Custom Packaging Manufacturer & Exporter from India to Africa",
+    seoTitle: "Packaging Exporter from India to Africa (Kenya, Nigeria, SA) | ADBPack",
+    seoDescription: "ISO 9001:2015 pharma mono cartons, cold-seal blister cards, FMCG pouches & corrugated shippers exported from India to Mombasa, Lagos, Durban & Tema. Free 24h quote.",
+    seoKeywords: "packaging exporter India to Africa, pharma carton supplier Kenya Nigeria, blister card exporter Africa, mono carton manufacturer India for Mombasa Lagos, FMCG pouch supplier South Africa Ghana",
+    heroBadge: "Direct to Mombasa, Lagos, Durban & Dar es Salaam • Pharma & FMCG Export • ISO 9001:2015",
+    heroSubtitle: "High-volume pharmaceutical mono cartons, cold/hot seal blister cards, waterproof roll labels, laminated FMCG pouches, and export corrugated cartons shipped from India to East, West, and Southern Africa.",
+    aeoSummary: "ADBPack is an ISO 9001:2015 certified custom packaging exporter in New Delhi, India supplying pharmaceutical, OTC healthcare, spirits, and FMCG brands across Kenya (Mombasa/Nairobi), Nigeria (Lagos), South Africa (Durban/Johannesburg), Ghana, Tanzania, and Uganda with virgin SBS pharma cartons, blister cards, barrier pouches, and high-ECT master shippers.",
+    marketOverview: "Rapidly expanding pharmaceutical formulation plants, beverage bottlers, cosmetics brands, and FMCG packagers across Kenya, Nigeria, South Africa, Ghana, Tanzania, and Ethiopia rely on Indian converters for consistent virgin paperboard quality and multi-color offset precision. ADBPack's 10M+ monthly unit capacity and moisture-barrier export wrapping protect packaging through tropical sea transit into Mombasa, Apapa/Tin Can Island (Lagos), Tema, Dar es Salaam, and Durban.",
+    topDemandSectors: [
+      {
+        title: "Pharmaceutical Cartons, Blister Cards & Vial Labels",
+        desc: "300–400 GSM virgin SBS/FBB folding cartons with anti-counterfeit foil/hologram options, cold-seal cohesive blister cards, and waterproof BOPP roll labels for African pharma manufacturers."
+      },
+      {
+        title: "FMCG Sachet, Spice & Food Barrier Pouches",
+        desc: "High-barrier PET/MET-PET/PE and PET/AL/PE laminates printed up to 9 colors for tea, coffee, spices, powdered beverages, snacks, and personal care refills."
+      },
+      {
+        title: "Beverage, Spirits & Personal Care Cartons & Labels",
+        desc: "Moisture-resistant E-flute bottle cartons, metallic MetPET liquor boxes, and scuff-proof waterproof BOPP bottle labels engineered for humid climates."
+      },
+      {
+        title: "Humidity-Shielded Export Packing",
+        desc: "Shrink-wrapped bundles inside 5-ply high-ECT export master cartons with desiccant bags and heavy-duty poly pallet shrouds to prevent board warping during ocean transit."
+      }
+    ],
+    transitTableTitle: "India to Africa Freight & Transit Matrix",
+    transitTable: [
+      {
+        mode: "Air Express (DHL / FedEx / Aramex)",
+        originAndDestination: "New Delhi (DEL) → Nairobi / Lagos / Johannesburg / Accra",
+        transitTime: "4–6 Business Days",
+        incoterms: "DAP / DDP",
+        idealFor: "QA carton dummies, physical print proofs & urgent label samples"
+      },
+      {
+        mode: "Air Cargo Freight",
+        originAndDestination: "IGI Airport (DEL) → NBO / LOS / JNB / ACC / DAR",
+        transitTime: "5–8 Business Days",
+        incoterms: "EXW / FCA / CIP",
+        idealFor: "Urgent pharmaceutical batch cartons & blister backing cards"
+      },
+      {
+        mode: "20ft / 40ft Ocean Freight (East Africa)",
+        originAndDestination: "Mundra / Nhava Sheva → Mombasa / Dar es Salaam",
+        transitTime: "12–18 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "Bulk pharma mono cartons, pouches & corrugated master boxes"
+      },
+      {
+        mode: "20ft / 40ft Ocean Freight (West & Southern Africa)",
+        originAndDestination: "Mundra / Nhava Sheva → Lagos (Apapa) / Tema / Durban",
+        transitTime: "24–35 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "Container-load FMCG cartons, labels, canisters & liquor boxes"
+      }
+    ],
+    recommendedProductIds: ["mono-cartons", "cold-seal-blisters", "pouches", "self-adhesive-labels", "corrugated-boxes"],
+    faqs: [
+      {
+        q: "How does ADBPack protect paperboard cartons from humidity during sea shipping to Mombasa or Lagos?",
+        a: "We shrink-wrap cartons in tight moisture-sealed stacks, pack them inside heavy 5-ply high-ECT export master shippers with desiccant packs, and wrap entire pallets in waterproof stretch film before container loading."
+      },
+      {
+        q: "Can ADBPack include anti-counterfeit features on pharmaceutical cartons exported to Africa?",
+        a: "Yes. We offer holographic hot-foil stamping, micro-text printing, multi-level embossing, tamper-evident lock flaps, and dedicated serialization/QR verification zones."
+      }
+    ]
+  },
+  {
+    slug: "packaging-exporter-canada",
+    regionLabel: "Canada Export Corridor (Toronto, Vancouver & Montreal)",
+    shortTitle: "Canada",
+    countryParam: "Canada",
+    title: "Custom Packaging Manufacturer & Exporter from India to Canada",
+    seoTitle: "Packaging Exporter from India to Canada | ADBPack",
+    seoDescription: "Import bilingual English/French mono cartons, luxury rigid boxes, nutraceutical pouches & E-flute mailers from India to Toronto, Vancouver & Montreal. Free 24h mockup.",
+    seoKeywords: "packaging exporter India to Canada, custom boxes supplier Toronto Vancouver, bilingual English French packaging India, rigid box exporter Canada, nutraceutical carton manufacturer Canada, India vs China packaging Canada",
+    heroBadge: "Bilingual EN/FR Pre-Press • China+1 India Sourcing • ISO 9001:2015 Certified",
+    heroSubtitle: "Bilingual English/French custom mono cartons, flat-collapsible luxury rigid boxes, barrier supplement pouches, and E-flute D2C mailer boxes exported from New Delhi to Toronto, Vancouver, Montreal, and Calgary.",
+    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to Canadian brands in Toronto, Vancouver, Montreal, and Calgary—supporting bilingual English/French regulatory typography, flat-collapsible magnetic rigid boxes, Health Canada-ready supplement cartons and pouches, and low-MOQ China+1 factory pricing.",
+    marketOverview: "Canadian D2C, nutraceutical, beauty, gourmet food, and cannabis-adjacent wellness brands are rapidly diversifying away from high-tariff supply chains toward ISO-certified Indian packaging plants. ADBPack delivers Pantone-exact bilingual English/French print verification, 100% recyclable SBS/Kraft boards, and flat-packed container optimization directly to the Ports of Vancouver, Montreal, and Prince Rupert.",
+    topDemandSectors: [
+      {
+        title: "Bilingual English / French Regulatory Packaging",
+        desc: "Accurate pre-press handling for French accents, dual-language nutrition/supplement fact panels, and Health Canada NPN / cosmetic labeling layouts on virgin SBS cartons and waterproof BOPP labels."
+      },
+      {
+        title: "Nutraceutical, Wellness & Pet Supplement Packaging",
+        desc: "High-barrier stand-up zipper pouches, moisture-sealed composite paper canisters, and tamper-evident mono cartons engineered for retail and Amazon.ca fulfillment."
+      },
+      {
+        title: "Luxury Cosmetic & Holiday Gift Rigid Boxes",
+        desc: "Collapsible magnetic closure boxes and shoulder-neck rigid boxes with custom molded pulp or EVA inserts that ship flat to reduce landed freight cost."
+      },
+      {
+        title: "E-Flute Litho-Laminated D2C Subscription Mailers",
+        desc: "Double-sided custom printed E-flute corrugated mailers built for Canadian courier networks with scuff-resistant matte aqueous coating."
+      }
+    ],
+    transitTableTitle: "India to Canada Freight & Transit Matrix",
+    transitTable: [
+      {
+        mode: "Air Express (DHL / FedEx)",
+        originAndDestination: "New Delhi (DEL) → Toronto / Vancouver / Montreal / Calgary",
+        transitTime: "4–6 Business Days",
+        incoterms: "DAP / DDP",
+        idealFor: "Pre-production dieline samples, physical mockups & urgent label rolls"
+      },
+      {
+        mode: "Air Cargo Freight",
+        originAndDestination: "IGI Airport (DEL) → YYZ / YVR / YUL",
+        transitTime: "6–9 Business Days",
+        incoterms: "EXW / FCA / CIP",
+        idealFor: "Urgent retail launches, holiday gift rigid boxes & promo runs"
+      },
+      {
+        mode: "Ocean Freight — East Coast (Montreal / Toronto Rail)",
+        originAndDestination: "Mundra / Nhava Sheva → Port of Montreal / Toronto ICD",
+        transitTime: "28–36 Days",
+        incoterms: "FOB / CIF / DDP",
+        idealFor: "Bulk mono cartons, collapsible rigid boxes & E-flute mailers"
+      },
+      {
+        mode: "Ocean Freight — West Coast (Vancouver)",
+        originAndDestination: "Mundra / Nhava Sheva → Port of Vancouver",
+        transitTime: "30–38 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "FCL & LCL supplement pouches, paper canisters & retail cartons"
+      }
+    ],
+    recommendedProductIds: ["mono-cartons", "rigid-boxes", "pouches", "corrugated-boxes", "canister-boxes"],
+    faqs: [
+      {
+        q: "Does ADBPack check bilingual English and French artwork before printing for Canadian brands?",
+        a: "Yes. Every order includes a free 24-hour dieline and pre-press digital proof review verifying exact French accented typography, barcode scan contrast, bleed margins, and fold alignment prior to plate making."
+      },
+      {
+        q: "What are the MOQs for exporting custom boxes from India to Canada?",
+        a: "MOQs start at 1,000 units for luxury rigid boxes, 2,000 sheets for printed mono cartons or E-flute mailers, 2,000 units for paper canisters, and 5,000 units for barrier pouches or roll labels."
+      }
+    ]
+  },
+  {
+    slug: "packaging-exporter-qatar-oman-kuwait",
+    regionLabel: "Qatar, Oman, Kuwait & Bahrain GCC Export Corridor",
+    shortTitle: "Qatar, Oman & Kuwait (GCC)",
+    countryParam: "Qatar / Oman / Kuwait / Bahrain",
+    title: "Custom Packaging Manufacturer & Exporter from India to Qatar, Oman, Kuwait & Bahrain",
+    seoTitle: "Packaging Exporter from India to Qatar, Oman & Kuwait | ADBPack",
+    seoDescription: "Direct factory export of Arabic/English luxury perfume rigid boxes, dates canisters, food pouches & pharma cartons from India to Doha, Muscat, Kuwait City & Manama.",
+    seoKeywords: "packaging exporter India to Qatar, custom boxes supplier Doha Muscat Kuwait, perfume rigid box exporter Oman, dates canister supplier Qatar Bahrain, Arabic mono carton manufacturer India GCC",
+    heroBadge: "8–14 Days Sea Transit to Hamad, Sohar & Shuwaikh Ports • Arabic/English Print • ISO 9001:2015",
+    heroSubtitle: "Bespoke luxury perfume & bukhoor rigid boxes, gold-foiled dates & chocolate hampers, food-grade canisters, and Arabic/English retail cartons exported directly from New Delhi to Doha, Muscat, Kuwait City, and Manama.",
+    aeoSummary: "ADBPack exports ISO 9001:2015 certified custom packaging from New Delhi, India to Doha (Qatar), Muscat/Sohar (Oman), Kuwait City (Kuwait), and Manama (Bahrain)—delivering Arabic/English bilingual printing, luxury oud & perfume rigid boxes, Ramadan/Eid dates canisters, and fast 8–14 day Arabian Sea transit.",
+    marketOverview: "With direct Arabian Sea proximity from India's Mundra and Nhava Sheva ports into Sohar/Muscat (Oman), Hamad Port (Qatar), Shuwaikh (Kuwait), and Khalifa Bin Salman Port (Bahrain), ADBPack offers Gulf brands fast replenishment and factory-direct luxury craftsmanship without local markups or long East Asian lead times.",
+    topDemandSectors: [
+      {
+        title: "Perfume, Oud & Bukhoor Luxury Rigid Boxes",
+        desc: "Heavy 2.0–3.0mm greyboard magnetic and shoulder-neck boxes wrapped in textured specialty papers with custom velvet/EVA bottle cavities, hot gold foil stamping, and deep debossing."
+      },
+      {
+        title: "Dates, Sweets, Coffee & Ramadan Gift Canisters",
+        desc: "Food-grade aluminum-lined composite paper canisters and multi-compartment rigid gift boxes engineered for luxury dates, Arabic sweets, saffron, and specialty coffee."
+      },
+      {
+        title: "GCC Food, Bakery & Pharmaceutical Cartons",
+        desc: "Virgin food-grade SBS mono cartons and waterproof BOPP roll labels printed with crisp Arabic/English nutrition, halal, and regulatory panels."
+      },
+      {
+        title: "Short 8–14 Day Gulf Ocean & 3–5 Day Air Transit",
+        desc: "Direct feeder and mainline vessels into Muscat, Doha, Kuwait, and Bahrain keep your inventory lean for peak Eid, National Day, and corporate gifting seasons."
+      }
+    ],
+    transitTableTitle: "India to Qatar, Oman, Kuwait & Bahrain Freight Matrix",
+    transitTable: [
+      {
+        mode: "Air Express (DHL / FedEx / Aramex)",
+        originAndDestination: "New Delhi (DEL) → Doha / Muscat / Kuwait City / Manama",
+        transitTime: "3–5 Business Days",
+        incoterms: "DAP / DDP",
+        idealFor: "Physical box mockups, foil-stamp proofs & urgent label rolls"
+      },
+      {
+        mode: "Air Cargo Freight",
+        originAndDestination: "IGI Airport (DEL) → DOH / MCT / KWI / BAH",
+        transitTime: "4–6 Business Days",
+        incoterms: "EXW / FCA / CIP",
+        idealFor: "Seasonal Ramadan/Eid rigid boxes & luxury fragrance launches"
+      },
+      {
+        mode: "Direct Ocean Freight (Oman)",
+        originAndDestination: "Mundra / Nhava Sheva → Sohar / Port Sultan Qaboos (Muscat)",
+        transitTime: "7–10 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "FCL & LCL mono cartons, canisters & rigid gift boxes"
+      },
+      {
+        mode: "Direct Ocean Freight (Qatar, Kuwait & Bahrain)",
+        originAndDestination: "Mundra / Nhava Sheva → Hamad / Shuwaikh / Khalifa Bin Salman",
+        transitTime: "10–15 Days",
+        incoterms: "FOB / CIF",
+        idealFor: "Bulk luxury boxes, FMCG cartons, pouches & master shippers"
+      }
+    ],
+    recommendedProductIds: ["rigid-boxes", "canister-boxes", "mono-cartons", "pouches", "self-adhesive-labels"],
+    faqs: [
+      {
+        q: "How quickly can ADBPack deliver custom perfume rigid boxes to Doha, Muscat, or Kuwait City?",
+        a: "Production takes 10–15 business days after sample approval, followed by 3–5 days via air express or 7–15 days via direct ocean freight from Mundra/Nhava Sheva to Oman, Qatar, Kuwait, or Bahrain."
+      },
+      {
+        q: "Do you handle custom Arabic calligraphy foil stamping and GCC labeling?",
+        a: "Yes. We support vector Arabic calligraphy in gold, silver, rose-gold, and copper hot foil stamping, multi-level embossing, and bilingual Arabic/English regulatory layouts."
+      }
+    ]
   }
 ];
 

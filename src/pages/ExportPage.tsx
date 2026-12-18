@@ -314,6 +314,25 @@ const ExportPage = () => {
             </div>
           </div>
 
+          {/* Case Studies & Proof Callout */}
+          <div style={{ marginTop: '56px' }}>
+            <h3 style={{ marginBottom: '14px' }}>Verified Export &amp; B2B Packaging Case Studies</h3>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+              <Link to="/case-studies" className="btn btn-primary" style={{ padding: '8px 16px', fontSize: '0.88rem' }}>
+                All Case Studies →
+              </Link>
+              <Link to="/case-studies/shree-distillery-nepal-liquor-packaging" className="btn btn-secondary" style={{ padding: '8px 16px', fontSize: '0.88rem' }}>
+                Shree Distillery Nepal (Spirits) →
+              </Link>
+              <Link to="/case-studies/pharma-baddi-haridwar-mono-cartons-blisters" className="btn btn-secondary" style={{ padding: '8px 16px', fontSize: '0.88rem' }}>
+                Baddi &amp; Haridwar Pharma →
+              </Link>
+              <Link to="/case-studies/luxury-cosmetic-rigid-boxes-global-export" className="btn btn-secondary" style={{ padding: '8px 16px', fontSize: '0.88rem' }}>
+                Global Cosmetic Rigid Boxes →
+              </Link>
+            </div>
+          </div>
+
           {/* Industries Links */}
           <div style={{ marginTop: '56px' }}>
             <h3 style={{ marginBottom: '14px' }}>Browse Packaging by Industry Vertical</h3>
